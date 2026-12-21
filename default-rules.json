@@ -1,0 +1,15 @@
+[
+  {"type": "member", "action": "economy", "enabled": true, "value": 1, "labelVi": "", "labelEn": ""},
+  {"type": "chat", "action": "economy", "enabled": true, "value": "ME|MOI|tham gia|tôi bay", "labelVi": "", "labelEn": ""},
+  {"type": "any", "action": "business", "enabled": true, "value": 1, "labelVi": "", "labelEn": ""},
+  {"type": "like", "action": "balloons", "enabled": true, "value": 50, "labelVi": "", "labelEn": ""},
+  {"type": "roomLikes", "action": "postcards", "enabled": true, "value": 500, "labelVi": "", "labelEn": ""},
+  {"type": "coins", "action": "gold", "enabled": true, "value": 1, "labelVi": "", "labelEn": ""},
+  {"type": "coins", "action": "motorcade", "enabled": true, "value": 10, "labelVi": "", "labelEn": ""},
+  {"type": "coins", "action": "jet", "enabled": true, "value": 99, "labelVi": "", "labelEn": ""},
+  {"type": "coins", "action": "fireworks", "enabled": true, "value": 250, "labelVi": "", "labelEn": ""},
+  {"type": "roses", "action": "paper", "enabled": true, "value": 3, "labelVi": "", "labelEn": ""},
+  {"type": "roses", "action": "star", "enabled": true, "value": 5, "labelVi": "", "labelEn": ""},
+  {"type": "roses", "action": "confetti", "enabled": true, "value": 10, "labelVi": "", "labelEn": ""},
+  {"type": "follow", "action": "follow", "enabled": true, "value": 1, "labelVi": "", "labelEn": ""}
+]

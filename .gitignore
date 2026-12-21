@@ -1,0 +1,12 @@
+node_modules/
+Private/
+media/
+live-queue/
+*.bak
+*.tmp
+unins000.exe
+unins000.dat
+license.cjs
+software-api.json
+GateLive.exe
+

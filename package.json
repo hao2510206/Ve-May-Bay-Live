@@ -1,0 +1,9 @@
+{
+  "name": "ve-may-bay-live",
+  "productName": "Vé Máy Bay Live",
+  "version": "2.4.4",
+  "main": "main.cjs",
+  "dependencies": {
+    "tiktok-live-connector": "2.5.0"
+  }
+}

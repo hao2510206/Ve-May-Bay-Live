@@ -1,0 +1,5375 @@
+[
+ {
+  "code": "SIN",
+  "iso": "SG",
+  "city": "Singapore",
+  "cityVi": "Singapore",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/sin",
+  "flight": "SL 635",
+  "gate": "A9",
+  "color": "#a37b52",
+  "cue": "cue20"
+ },
+ {
+  "code": "NAS",
+  "iso": "BS",
+  "city": "Bahamas",
+  "cityVi": "Bahamas",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/nas",
+  "flight": "SL 242",
+  "gate": "B6",
+  "color": "#a37b52",
+  "cue": "cue21"
+ },
+ {
+  "code": "DXB",
+  "city": "Dubai",
+  "cityVi": "Dubai",
+  "theme": "dubai",
+  "flight": "SL 971",
+  "gate": "C9",
+  "group": "Điểm đến quen thuộc",
+  "scope": "city",
+  "color": "#a37b52",
+  "cue": "cue22"
+ },
+ {
+  "code": "HND",
+  "city": "Tokyo",
+  "cityVi": "Tokyo",
+  "theme": "tokyo",
+  "flight": "SL 408",
+  "gate": "D2",
+  "group": "Điểm đến quen thuộc",
+  "scope": "city",
+  "color": "#937d96",
+  "cue": "cue29"
+ },
+ {
+  "code": "CDG",
+  "city": "Paris",
+  "cityVi": "Paris",
+  "theme": "paris",
+  "flight": "SL 821",
+  "gate": "E4",
+  "group": "Điểm đến quen thuộc",
+  "scope": "city",
+  "color": "#647587",
+  "cue": "cue30"
+ },
+ {
+  "code": "VDO",
+  "city": "Ha Long",
+  "cityVi": "Hạ Long",
+  "theme": "halong",
+  "flight": "SL 318",
+  "gate": "F3",
+  "group": "Điểm đến quen thuộc",
+  "scope": "vn",
+  "color": "#45857d",
+  "cue": "cue31",
+  "views": [
+   {
+    "theme": "places/vdo-1",
+    "label": "Vịnh Hạ Long nhìn từ trên cao",
+    "labelEn": "Ha Long Bay from above"
+   },
+   {
+    "theme": "places/vdo-2",
+    "label": "Nhũ đá trong hang giữa vịnh",
+    "labelEn": "Limestone grotto in Ha Long Bay"
+   },
+   {
+    "theme": "places/vdo-3",
+    "label": "Thành phố Hạ Long nhìn từ trên cao",
+    "labelEn": "Ha Long city panorama"
+   },
+   {
+    "theme": "places/vdo-4",
+    "label": "Vách núi đá vôi trên vịnh Hạ Long",
+    "labelEn": "Limestone cliffs on Ha Long Bay"
+   }
+  ]
+ },
+ {
+  "code": "VN01",
+  "city": "Hanoi",
+  "cityVi": "Hà Nội",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "Hồ Gươm",
+  "detailEn": "Hoan Kiem Lake",
+  "theme": "places/vn01",
+  "flight": "SL 101",
+  "gate": "A1",
+  "color": "#647587",
+  "cue": "land-vn01",
+  "views": [
+   {
+    "theme": "places/vn01-1",
+    "label": "Hồ Gươm và Tháp Rùa",
+    "labelEn": "Turtle Tower on Hoan Kiem Lake"
+   },
+   {
+    "theme": "places/vn01-2",
+    "label": "Làng gốm Bát Tràng",
+    "labelEn": "Bat Trang pottery village"
+   },
+   {
+    "theme": "places/vn01-3",
+    "label": "Cốm làng Vòng gói lá sen",
+    "labelEn": "Young green rice wrapped in lotus leaves"
+   },
+   {
+    "theme": "places/vn01-4",
+    "label": "Cầu Long Biên",
+    "labelEn": "Long Bien Bridge"
+   }
+  ]
+ },
+ {
+  "code": "VN02",
+  "city": "Hai Phong",
+  "cityVi": "Hải Phòng",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "quần đảo Cát Bà",
+  "detailEn": "the Cat Ba islands",
+  "theme": "places/vn02",
+  "flight": "SL 102",
+  "gate": "B2",
+  "color": "#45857d",
+  "cue": "land-vn02",
+  "views": [
+   {
+    "theme": "places/vn02-1",
+    "label": "Vịnh Lan Hạ",
+    "labelEn": "Lan Ha Bay"
+   },
+   {
+    "theme": "places/vn02-2",
+    "label": "Bánh đa cua Hải Phòng",
+    "labelEn": "Hai Phong red rice noodles with crab"
+   },
+   {
+    "theme": "places/vn02-3",
+    "label": "Bãi biển Đồ Sơn và đồi thông",
+    "labelEn": "Do Son Beach"
+   },
+   {
+    "theme": "places/vn02-4",
+    "label": "Nhà hát thành phố Hải Phòng",
+    "labelEn": "Hai Phong Opera House"
+   }
+  ]
+ },
+ {
+  "code": "VN03",
+  "city": "Hue",
+  "cityVi": "Huế",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "Ngọ Môn",
+  "detailEn": "the Imperial City",
+  "theme": "places/vn03",
+  "flight": "SL 103",
+  "gate": "C3",
+  "color": "#a37b52",
+  "cue": "land-vn03",
+  "views": [
+   {
+    "theme": "places/vn03-1",
+    "label": "Chùa Thiên Mụ",
+    "labelEn": "Thien Mu Pagoda"
+   },
+   {
+    "theme": "places/vn03-2",
+    "label": "Cầu Trường Tiền",
+    "labelEn": "Truong Tien Bridge"
+   },
+   {
+    "theme": "places/vn03-3",
+    "label": "Bánh bèo chén Huế",
+    "labelEn": "Hue steamed rice cakes"
+   },
+   {
+    "theme": "places/vn03-4",
+    "label": "Lăng Minh Mạng",
+    "labelEn": "Tomb of Emperor Minh Mang"
+   }
+  ]
+ },
+ {
+  "code": "VN04",
+  "city": "Da Nang",
+  "cityVi": "Đà Nẵng",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "cầu Rồng",
+  "detailEn": "Dragon Bridge",
+  "theme": "places/vn04",
+  "flight": "SL 104",
+  "gate": "D4",
+  "color": "#937d96",
+  "cue": "land-vn04",
+  "views": [
+   {
+    "theme": "places/vn04-1",
+    "label": "Bán đảo Sơn Trà và bờ biển xanh",
+    "labelEn": "Son Tra Peninsula"
+   },
+   {
+    "theme": "places/vn04-2",
+    "label": "Ngũ Hành Sơn",
+    "labelEn": "Huyen Khong Cave in the Marble Mountains"
+   },
+   {
+    "theme": "places/vn04-3",
+    "label": "Bãi biển Mỹ Khê",
+    "labelEn": "My Khe Beach"
+   },
+   {
+    "theme": "places/vn04-4",
+    "label": "Mì Quảng tôm thịt ăn với bánh tráng mè",
+    "labelEn": "Quang noodles with shrimp and pork"
+   }
+  ]
+ },
+ {
+  "code": "VN05",
+  "city": "Ho Chi Minh City",
+  "cityVi": "Thành phố Hồ Chí Minh",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "chợ Bến Thành",
+  "detailEn": "Ben Thanh Market",
+  "theme": "places/vn05",
+  "flight": "SL 105",
+  "gate": "E5",
+  "color": "#647587",
+  "cue": "land-vn05",
+  "views": [
+   {
+    "theme": "places/vn05-1",
+    "label": "Bưu điện trung tâm Sài Gòn",
+    "labelEn": "Saigon Central Post Office"
+   },
+   {
+    "theme": "places/vn05-2",
+    "label": "Bến Nhà Rồng bên sông Sài Gòn",
+    "labelEn": "Nha Rong Wharf"
+   },
+   {
+    "theme": "places/vn05-3",
+    "label": "Cơm tấm sườn nướng",
+    "labelEn": "Broken rice with grilled pork"
+   },
+   {
+    "theme": "places/vn05-4",
+    "label": "Rừng ngập mặn Cần Giờ",
+    "labelEn": "Can Gio mangroves"
+   }
+  ]
+ },
+ {
+  "code": "VN06",
+  "city": "Can Tho",
+  "cityVi": "Cần Thơ",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "chợ nổi Cái Răng",
+  "detailEn": "Cai Rang Floating Market",
+  "theme": "places/vn06",
+  "flight": "SL 106",
+  "gate": "F6",
+  "color": "#45857d",
+  "cue": "land-vn06",
+  "views": [
+   {
+    "theme": "places/vn06-1",
+    "label": "Bến Ninh Kiều",
+    "labelEn": "Ninh Kieu Wharf"
+   },
+   {
+    "theme": "places/vn06-2",
+    "label": "Vườn ca cao Phong Điền",
+    "labelEn": "Phong Dien cacao gardens"
+   },
+   {
+    "theme": "places/vn06-3",
+    "label": "Bánh xèo Cần Thơ trong chảo bên vườn rau",
+    "labelEn": "Can Tho sizzling rice pancakes"
+   },
+   {
+    "theme": "places/vn06-4",
+    "label": "Nhà cổ Bình Thủy",
+    "labelEn": "Binh Thuy Ancient House"
+   }
+  ]
+ },
+ {
+  "code": "VN07",
+  "city": "Cao Bang",
+  "cityVi": "Cao Bằng",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "thác Bản Giốc",
+  "detailEn": "Ban Gioc Falls",
+  "theme": "places/vn07",
+  "flight": "SL 107",
+  "gate": "A7",
+  "color": "#a37b52",
+  "cue": "land-vn07",
+  "views": [
+   {
+    "theme": "places/vn07-1",
+    "label": "Động Ngườm Ngao với lớp thạch nhũ",
+    "labelEn": "Nguom Ngao Cave"
+   },
+   {
+    "theme": "places/vn07-2",
+    "label": "Núi Mắt Thần",
+    "labelEn": "Angel Eye Mountain"
+   },
+   {
+    "theme": "places/vn07-3",
+    "label": "Làng đá Khuổi Ky",
+    "labelEn": "Khuoi Ky stone village"
+   },
+   {
+    "theme": "places/vn07-4",
+    "label": "Hạt dẻ Trùng Khánh",
+    "labelEn": "Trung Khanh chestnuts"
+   }
+  ]
+ },
+ {
+  "code": "VN08",
+  "city": "Dien Bien",
+  "cityVi": "Điện Biên",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "cánh đồng Mường Thanh",
+  "detailEn": "the Muong Thanh valley",
+  "theme": "places/vn08",
+  "flight": "SL 108",
+  "gate": "B8",
+  "color": "#937d96",
+  "cue": "land-vn08",
+  "views": [
+   {
+    "theme": "places/vn08-1",
+    "label": "Đèo Pha Đin",
+    "labelEn": "Pha Din Pass"
+   },
+   {
+    "theme": "places/vn08-2",
+    "label": "Hồ Pá Khoang",
+    "labelEn": "Pa Khoang Lake"
+   },
+   {
+    "theme": "places/vn08-3",
+    "label": "Hoa ban trắng bên bản Thái",
+    "labelEn": "Mountain ebony blossoms in Dien Bien"
+   },
+   {
+    "theme": "places/vn08-4",
+    "label": "Xôi nếp nương Điện Biên trong chõ tre",
+    "labelEn": "Dien Bien upland sticky rice"
+   }
+  ]
+ },
+ {
+  "code": "VN09",
+  "city": "Ha Tinh",
+  "cityVi": "Hà Tĩnh",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "hồ Kẻ Gỗ",
+  "detailEn": "Ke Go Lake",
+  "theme": "places/vn09",
+  "flight": "SL 109",
+  "gate": "C9",
+  "color": "#647587",
+  "cue": "land-vn09",
+  "views": [
+   {
+    "theme": "places/vn09-1",
+    "label": "Đồi chè xanh Hương Sơn",
+    "labelEn": "Huong Son tea hills"
+   },
+   {
+    "theme": "places/vn09-2",
+    "label": "Bãi biển Thiên Cầm và núi ven bờ",
+    "labelEn": "Thien Cam Beach"
+   },
+   {
+    "theme": "places/vn09-3",
+    "label": "Kẹo cu đơ",
+    "labelEn": "Cu do peanut and molasses crackers"
+   },
+   {
+    "theme": "places/vn09-4",
+    "label": "Bưởi Phúc Trạch",
+    "labelEn": "Phuc Trach pomelos"
+   }
+  ]
+ },
+ {
+  "code": "VN10",
+  "city": "Lai Chau",
+  "cityVi": "Lai Châu",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "đèo Ô Quy Hồ",
+  "detailEn": "O Quy Ho Pass",
+  "theme": "places/vn10",
+  "flight": "SL 110",
+  "gate": "D1",
+  "color": "#45857d",
+  "cue": "land-vn10",
+  "views": [
+   {
+    "theme": "places/vn10-1",
+    "label": "Guồng nước Bản Bo bên suối",
+    "labelEn": "Ban Bo waterwheels"
+   },
+   {
+    "theme": "places/vn10-2",
+    "label": "Đồi chè Tân Uyên phủ sương",
+    "labelEn": "Tan Uyen tea hills"
+   },
+   {
+    "theme": "places/vn10-3",
+    "label": "Đỉnh Pu Ta Leng giữa mây",
+    "labelEn": "Pu Ta Leng summit"
+   },
+   {
+    "theme": "places/vn10-4",
+    "label": "Bản Sin Suối Hồ",
+    "labelEn": "Sin Suoi Ho village"
+   }
+  ]
+ },
+ {
+  "code": "VN11",
+  "city": "Lang Son",
+  "cityVi": "Lạng Sơn",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "núi Mẫu Sơn",
+  "detailEn": "Mau Son Mountain",
+  "theme": "places/vn11",
+  "flight": "SL 111",
+  "gate": "E2",
+  "color": "#a37b52",
+  "cue": "land-vn11",
+  "views": [
+   {
+    "theme": "places/vn11-1",
+    "label": "Thung lũng Bắc Sơn",
+    "labelEn": "Bac Son Valley"
+   },
+   {
+    "theme": "places/vn11-2",
+    "label": "Động Tam Thanh và hồ nước dưới vòm đá",
+    "labelEn": "Tam Thanh Cave"
+   },
+   {
+    "theme": "places/vn11-3",
+    "label": "Vịt quay lá mắc mật xứ Lạng",
+    "labelEn": "Lang Son roast duck"
+   },
+   {
+    "theme": "places/vn11-4",
+    "label": "Vườn na Chi Lăng trên sườn núi đá vôi",
+    "labelEn": "Chi Lang custard apples"
+   }
+  ]
+ },
+ {
+  "code": "VN12",
+  "city": "Nghe An",
+  "cityVi": "Nghệ An",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "làng Sen",
+  "detailEn": "Sen Village",
+  "theme": "places/vn12",
+  "flight": "SL 112",
+  "gate": "F3",
+  "color": "#937d96",
+  "cue": "land-vn12",
+  "views": [
+   {
+    "theme": "places/vn12-1",
+    "label": "Bãi biển Cửa Lò và đoàn thuyền về bến",
+    "labelEn": "Cua Lo Beach"
+   },
+   {
+    "theme": "places/vn12-2",
+    "label": "Đảo chè Thanh Chương nhìn từ trên cao",
+    "labelEn": "Thanh Chuong tea islands"
+   },
+   {
+    "theme": "places/vn12-3",
+    "label": "Tô cháo lươn Nghệ An",
+    "labelEn": "Nghe An eel porridge"
+   },
+   {
+    "theme": "places/vn12-4",
+    "label": "Thác Khe Kèm trong rừng Pù Mát",
+    "labelEn": "Khe Kem Waterfall"
+   }
+  ]
+ },
+ {
+  "code": "VN13",
+  "city": "Quang Ninh",
+  "cityVi": "Quảng Ninh",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "núi Yên Tử",
+  "detailEn": "Yen Tu Mountain",
+  "theme": "places/vn13",
+  "flight": "SL 113",
+  "gate": "A4",
+  "color": "#647587",
+  "cue": "land-vn13",
+  "views": [
+   {
+    "theme": "places/vn13-1",
+    "label": "Vịnh Bái Tử Long",
+    "labelEn": "Bai Tu Long Bay"
+   },
+   {
+    "theme": "places/vn13-2",
+    "label": "Bãi biển Trà Cổ",
+    "labelEn": "Tra Co Beach"
+   },
+   {
+    "theme": "places/vn13-3",
+    "label": "Ruộng bậc thang Bình Liêu",
+    "labelEn": "Binh Lieu rice terraces"
+   },
+   {
+    "theme": "places/vn13-4",
+    "label": "Chả mực Hạ Long",
+    "labelEn": "Ha Long squid cakes"
+   }
+  ]
+ },
+ {
+  "code": "VN14",
+  "city": "Thanh Hoa",
+  "cityVi": "Thanh Hóa",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "thành nhà Hồ",
+  "detailEn": "the Ho Dynasty Citadel",
+  "theme": "places/vn14",
+  "flight": "SL 114",
+  "gate": "B5",
+  "color": "#45857d",
+  "cue": "land-vn14",
+  "views": [
+   {
+    "theme": "places/vn14-1",
+    "label": "Suối cá Cẩm Lương",
+    "labelEn": "Cam Luong fish stream"
+   },
+   {
+    "theme": "places/vn14-2",
+    "label": "Hoàng hôn Pù Luông",
+    "labelEn": "Sunset in Pu Luong"
+   },
+   {
+    "theme": "places/vn14-3",
+    "label": "Bãi biển Sầm Sơn",
+    "labelEn": "Sam Son Beach"
+   },
+   {
+    "theme": "places/vn14-4",
+    "label": "Nem chua Thanh Hóa",
+    "labelEn": "Thanh Hoa fermented pork rolls"
+   }
+  ]
+ },
+ {
+  "code": "VN15",
+  "city": "Son La",
+  "cityVi": "Sơn La",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "đồi chè Mộc Châu",
+  "detailEn": "the Moc Chau tea hills",
+  "theme": "places/vn15",
+  "flight": "SL 115",
+  "gate": "C6",
+  "color": "#a37b52",
+  "cue": "land-vn15",
+  "views": [
+   {
+    "theme": "places/vn15-1",
+    "label": "Sống lưng Tà Xùa",
+    "labelEn": "Ta Xua mountain ridge"
+   },
+   {
+    "theme": "places/vn15-2",
+    "label": "Thác Dải Yếm giữa núi rừng Mộc Châu",
+    "labelEn": "Dai Yem Waterfall"
+   },
+   {
+    "theme": "places/vn15-3",
+    "label": "Thung lũng mận Nà Ka",
+    "labelEn": "Na Ka plum valley"
+   },
+   {
+    "theme": "places/vn15-4",
+    "label": "Đỉnh Pha Luông",
+    "labelEn": "Pha Luong summit"
+   }
+  ]
+ },
+ {
+  "code": "VN16",
+  "city": "Tuyen Quang",
+  "cityVi": "Tuyên Quang",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "cây đa Tân Trào",
+  "detailEn": "Tan Trao",
+  "theme": "places/vn16",
+  "flight": "SL 116",
+  "gate": "D7",
+  "color": "#937d96",
+  "cue": "land-vn16",
+  "views": [
+   {
+    "theme": "places/vn16-1",
+    "label": "Đền Pác Tạ",
+    "labelEn": "Pac Ta Temple"
+   },
+   {
+    "theme": "places/vn16-2",
+    "label": "Lán Nà Nưa",
+    "labelEn": "Na Nua bamboo hut"
+   },
+   {
+    "theme": "places/vn16-3",
+    "label": "Đình Tân Trào",
+    "labelEn": "Tan Trao communal house"
+   },
+   {
+    "theme": "places/vn16-4",
+    "label": "Chùa Thác Cái ở Hàm Yên",
+    "labelEn": "Thac Cai Pagoda in Ham Yen"
+   }
+  ]
+ },
+ {
+  "code": "VN17",
+  "city": "Lao Cai",
+  "cityVi": "Lào Cai",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "ruộng bậc thang Sa Pa",
+  "detailEn": "the Sa Pa rice terraces",
+  "theme": "places/vn17",
+  "flight": "SL 117",
+  "gate": "E8",
+  "color": "#647587",
+  "cue": "land-vn17",
+  "views": [
+   {
+    "theme": "places/vn17-1",
+    "label": "Bình minh trên đỉnh Fansipan",
+    "labelEn": "Sunrise on Fansipan"
+   },
+   {
+    "theme": "places/vn17-2",
+    "label": "Chợ phiên Bắc Hà",
+    "labelEn": "Bac Ha Sunday market"
+   },
+   {
+    "theme": "places/vn17-3",
+    "label": "Bình minh Kỳ Quan San",
+    "labelEn": "Sunrise on Ky Quan San"
+   },
+   {
+    "theme": "places/vn17-4",
+    "label": "Thắng cố ở chợ Bắc Hà",
+    "labelEn": "Thang co at Bac Ha market"
+   }
+  ]
+ },
+ {
+  "code": "VN18",
+  "city": "Thai Nguyen",
+  "cityVi": "Thái Nguyên",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "đồi chè Tân Cương",
+  "detailEn": "the Tan Cuong tea hills",
+  "theme": "places/vn18",
+  "flight": "SL 118",
+  "gate": "F9",
+  "color": "#45857d",
+  "cue": "land-vn18",
+  "views": [
+   {
+    "theme": "places/vn18-1",
+    "label": "Hồ Núi Cốc",
+    "labelEn": "Nui Coc Lake"
+   },
+   {
+    "theme": "places/vn18-2",
+    "label": "Suối Mỏ Gà ở Võ Nhai",
+    "labelEn": "Mo Ga stream in Vo Nhai"
+   },
+   {
+    "theme": "places/vn18-3",
+    "label": "Đền Đuổm",
+    "labelEn": "Duom Temple"
+   },
+   {
+    "theme": "places/vn18-4",
+    "label": "Chợ Trại Cài",
+    "labelEn": "Trai Cai market"
+   }
+  ]
+ },
+ {
+  "code": "VN19",
+  "city": "Phu Tho",
+  "cityVi": "Phú Thọ",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "đền Hùng",
+  "detailEn": "the Hung Kings Temple",
+  "theme": "places/vn19",
+  "flight": "SL 119",
+  "gate": "A1",
+  "color": "#a37b52",
+  "cue": "land-vn19",
+  "views": [
+   {
+    "theme": "places/vn19-1",
+    "label": "Đồi chè Phú Thọ",
+    "labelEn": "Phu Tho tea hills"
+   },
+   {
+    "theme": "places/vn19-2",
+    "label": "Vườn quốc gia Xuân Sơn",
+    "labelEn": "Xuan Son National Park"
+   },
+   {
+    "theme": "places/vn19-3",
+    "label": "Vườn su su Tam Đảo",
+    "labelEn": "Tam Dao chayote gardens"
+   },
+   {
+    "theme": "places/vn19-4",
+    "label": "Đền thờ Lạc Long Quân",
+    "labelEn": "Lac Long Quan Temple"
+   }
+  ]
+ },
+ {
+  "code": "VN20",
+  "city": "Bac Ninh",
+  "cityVi": "Bắc Ninh",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "hội Lim",
+  "detailEn": "the Lim Festival",
+  "theme": "places/vn20",
+  "flight": "SL 120",
+  "gate": "B2",
+  "color": "#937d96",
+  "cue": "land-vn20",
+  "views": [
+   {
+    "theme": "places/vn20-1",
+    "label": "Chùa Dâu",
+    "labelEn": "Dau Pagoda"
+   },
+   {
+    "theme": "places/vn20-2",
+    "label": "Chùa Bút Tháp",
+    "labelEn": "But Thap Pagoda"
+   },
+   {
+    "theme": "places/vn20-3",
+    "label": "Đền Đô",
+    "labelEn": "Do Temple"
+   },
+   {
+    "theme": "places/vn20-4",
+    "label": "Trò bịt mắt bắt dê ở hội Lim",
+    "labelEn": "Blindfold goat-catching at Lim Festival"
+   }
+  ]
+ },
+ {
+  "code": "VN21",
+  "city": "Hung Yen",
+  "cityVi": "Hưng Yên",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "Phố Hiến",
+  "detailEn": "Pho Hien",
+  "theme": "places/vn21",
+  "flight": "SL 121",
+  "gate": "C3",
+  "color": "#647587",
+  "cue": "land-vn21",
+  "views": [
+   {
+    "theme": "places/vn21-1",
+    "label": "Bánh tẻ Văn Giang",
+    "labelEn": "Van Giang rice dumplings"
+   },
+   {
+    "theme": "places/vn21-2",
+    "label": "Gác trống chùa Nôm",
+    "labelEn": "Drum pavilion at Nom Pagoda"
+   },
+   {
+    "theme": "places/vn21-3",
+    "label": "Chùa Chuông",
+    "labelEn": "Chuong Pagoda"
+   },
+   {
+    "theme": "places/vn21-4",
+    "label": "Đền Đa Hòa",
+    "labelEn": "Da Hoa Temple"
+   }
+  ]
+ },
+ {
+  "code": "VN22",
+  "city": "Ninh Binh",
+  "cityVi": "Ninh Bình",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "Tràng An",
+  "detailEn": "Trang An",
+  "theme": "places/vn22",
+  "flight": "SL 122",
+  "gate": "D4",
+  "color": "#45857d",
+  "cue": "land-vn22",
+  "views": [
+   {
+    "theme": "places/vn22-1",
+    "label": "Cố đô Hoa Lư",
+    "labelEn": "Hoa Lu ancient capital"
+   },
+   {
+    "theme": "places/vn22-2",
+    "label": "Tam Cốc",
+    "labelEn": "Tam Coc"
+   },
+   {
+    "theme": "places/vn22-3",
+    "label": "Vườn quốc gia Cúc Phương",
+    "labelEn": "Cuc Phuong National Park"
+   },
+   {
+    "theme": "places/vn22-4",
+    "label": "Cầu Bông Lau",
+    "labelEn": "Bong Lau Bridge"
+   }
+  ]
+ },
+ {
+  "code": "VN23",
+  "city": "Quang Tri",
+  "cityVi": "Quảng Trị",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "cầu Hiền Lương",
+  "detailEn": "Hien Luong Bridge",
+  "theme": "places/vn23",
+  "flight": "SL 123",
+  "gate": "E5",
+  "color": "#a37b52",
+  "cue": "land-vn23",
+  "views": [
+   {
+    "theme": "places/vn23-1",
+    "label": "Sông Bến Hải",
+    "labelEn": "Ben Hai River"
+   },
+   {
+    "theme": "places/vn23-2",
+    "label": "Thành cổ Quảng Trị",
+    "labelEn": "Quang Tri Citadel"
+   },
+   {
+    "theme": "places/vn23-3",
+    "label": "Cầu sắt Thạch Hãn",
+    "labelEn": "Thach Han railway bridge"
+   },
+   {
+    "theme": "places/vn23-4",
+    "label": "Quảng Bình Quan",
+    "labelEn": "Quang Binh Gate"
+   }
+  ]
+ },
+ {
+  "code": "VN24",
+  "city": "Quang Ngai",
+  "cityVi": "Quảng Ngãi",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "đảo Lý Sơn",
+  "detailEn": "Ly Son Island",
+  "theme": "places/vn24",
+  "flight": "SL 124",
+  "gate": "F6",
+  "color": "#937d96",
+  "cue": "land-vn24",
+  "views": [
+   {
+    "theme": "places/vn24-1",
+    "label": "Đảo Lý Sơn",
+    "labelEn": "Ly Son Island"
+   },
+   {
+    "theme": "places/vn24-2",
+    "label": "Chiều trên sông Đăk Bla",
+    "labelEn": "Evening on the Dak Bla River"
+   },
+   {
+    "theme": "places/vn24-3",
+    "label": "Chùa Thiên Ấn",
+    "labelEn": "Thien An Pagoda"
+   },
+   {
+    "theme": "places/vn24-4",
+    "label": "Sông Trà Khúc",
+    "labelEn": "Tra Khuc River"
+   }
+  ]
+ },
+ {
+  "code": "VN25",
+  "city": "Gia Lai",
+  "cityVi": "Gia Lai",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "Biển Hồ",
+  "detailEn": "Bien Ho Lake",
+  "theme": "places/vn25",
+  "flight": "SL 125",
+  "gate": "A7",
+  "color": "#647587",
+  "cue": "land-vn25",
+  "views": [
+   {
+    "theme": "places/vn25-1",
+    "label": "Chùa Minh Thành",
+    "labelEn": "Minh Thanh Pagoda"
+   },
+   {
+    "theme": "places/vn25-2",
+    "label": "Dãy Trường Sơn ở Mang Yang",
+    "labelEn": "Truong Son mountains at Mang Yang"
+   },
+   {
+    "theme": "places/vn25-3",
+    "label": "Quần tháp Bánh Ít",
+    "labelEn": "Banh It Cham towers"
+   },
+   {
+    "theme": "places/vn25-4",
+    "label": "Đầm Thị Nại",
+    "labelEn": "Thi Nai Lagoon"
+   }
+  ]
+ },
+ {
+  "code": "VN26",
+  "city": "Khanh Hoa",
+  "cityVi": "Khánh Hòa",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "tháp Bà Ponagar",
+  "detailEn": "the Po Nagar towers",
+  "theme": "places/vn26",
+  "flight": "SL 126",
+  "gate": "B8",
+  "color": "#45857d",
+  "cue": "land-vn26",
+  "views": [
+   {
+    "theme": "places/vn26-1",
+    "label": "Đảo Bình Ba",
+    "labelEn": "Binh Ba Island"
+   },
+   {
+    "theme": "places/vn26-2",
+    "label": "Bãi biển Bình Tiên",
+    "labelEn": "Binh Tien Beach"
+   },
+   {
+    "theme": "places/vn26-3",
+    "label": "Đàn cừu Ninh Thuận",
+    "labelEn": "Sheep herding in Ninh Thuan"
+   },
+   {
+    "theme": "places/vn26-4",
+    "label": "Chợ Phan Rang",
+    "labelEn": "Phan Rang market"
+   }
+  ]
+ },
+ {
+  "code": "VN27",
+  "city": "Lam Dong",
+  "cityVi": "Lâm Đồng",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "ga Đà Lạt",
+  "detailEn": "Da Lat railway station",
+  "theme": "places/vn27",
+  "flight": "SL 127",
+  "gate": "C9",
+  "color": "#a37b52",
+  "cue": "land-vn27",
+  "views": [
+   {
+    "theme": "places/vn27-1",
+    "label": "Dinh Bảo Đại ở Đà Lạt",
+    "labelEn": "Bao Dai Summer Palace in Da Lat"
+   },
+   {
+    "theme": "places/vn27-2",
+    "label": "Đèo Bảo Lộc",
+    "labelEn": "Bao Loc Pass"
+   },
+   {
+    "theme": "places/vn27-3",
+    "label": "Lễ hội hoa Đà Lạt",
+    "labelEn": "Da Lat flower festival"
+   },
+   {
+    "theme": "places/vn27-4",
+    "label": "Chợ Đà Lạt",
+    "labelEn": "Da Lat market"
+   }
+  ]
+ },
+ {
+  "code": "VN28",
+  "city": "Dak Lak",
+  "cityVi": "Đắk Lắk",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "hồ Lắk",
+  "detailEn": "Lak Lake",
+  "theme": "places/vn28",
+  "flight": "SL 128",
+  "gate": "D1",
+  "color": "#937d96",
+  "cue": "land-vn28",
+  "views": [
+   {
+    "theme": "places/vn28-1",
+    "label": "Chùa Khải Đoan",
+    "labelEn": "Khai Doan Pagoda"
+   },
+   {
+    "theme": "places/vn28-2",
+    "label": "Biệt điện Bảo Đại",
+    "labelEn": "Bao Dai residence"
+   },
+   {
+    "theme": "places/vn28-3",
+    "label": "Gành Đá Đĩa",
+    "labelEn": "Ganh Da Dia basalt coast"
+   },
+   {
+    "theme": "places/vn28-4",
+    "label": "Làng cà phê ở Buôn Ma Thuột",
+    "labelEn": "Coffee village in Buon Ma Thuot"
+   }
+  ]
+ },
+ {
+  "code": "VN29",
+  "city": "Dong Nai",
+  "cityVi": "Đồng Nai",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "rừng Cát Tiên",
+  "detailEn": "Cat Tien forest",
+  "theme": "places/vn29",
+  "flight": "SL 129",
+  "gate": "E2",
+  "color": "#647587",
+  "cue": "land-vn29",
+  "views": [
+   {
+    "theme": "places/vn29-1",
+    "label": "Thác Giang Điền",
+    "labelEn": "Giang Dien Waterfall"
+   },
+   {
+    "theme": "places/vn29-2",
+    "label": "Núi Chứa Chan",
+    "labelEn": "Chua Chan Mountain"
+   },
+   {
+    "theme": "places/vn29-3",
+    "label": "Chùa Đại Giác ở Biên Hòa",
+    "labelEn": "Dai Giac Pagoda in Bien Hoa"
+   },
+   {
+    "theme": "places/vn29-4",
+    "label": "Hồ Long Ẩn",
+    "labelEn": "Long An Lake"
+   }
+  ]
+ },
+ {
+  "code": "VN30",
+  "city": "Tay Ninh",
+  "cityVi": "Tây Ninh",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "núi Bà Đen",
+  "detailEn": "Ba Den Mountain",
+  "theme": "places/vn30",
+  "flight": "SL 130",
+  "gate": "F3",
+  "color": "#45857d",
+  "cue": "land-vn30",
+  "views": [
+   {
+    "theme": "places/vn30-1",
+    "label": "Tòa Thánh Tây Ninh",
+    "labelEn": "Tay Ninh Holy See"
+   },
+   {
+    "theme": "places/vn30-2",
+    "label": "Hồ Dầu Tiếng",
+    "labelEn": "Dau Tieng Lake"
+   },
+   {
+    "theme": "places/vn30-3",
+    "label": "Cáp treo núi Bà Đen",
+    "labelEn": "Ba Den mountain cableway"
+   },
+   {
+    "theme": "places/vn30-4",
+    "label": "Thành phố Tân An",
+    "labelEn": "Tan An city"
+   }
+  ]
+ },
+ {
+  "code": "VN31",
+  "city": "Vinh Long",
+  "cityVi": "Vĩnh Long",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "làng gạch Mang Thít",
+  "detailEn": "the Mang Thit brick kilns",
+  "theme": "places/vn31",
+  "flight": "SL 131",
+  "gate": "A4",
+  "color": "#a37b52",
+  "cue": "land-vn31",
+  "views": [
+   {
+    "theme": "places/vn31-1",
+    "label": "Dừa sáp Cầu Kè",
+    "labelEn": "Cau Ke wax coconuts"
+   },
+   {
+    "theme": "places/vn31-2",
+    "label": "Kênh Chợ Lách",
+    "labelEn": "Cho Lach Canal"
+   },
+   {
+    "theme": "places/vn31-3",
+    "label": "Công Thần Miếu",
+    "labelEn": "Cong Than Temple"
+   },
+   {
+    "theme": "places/vn31-4",
+    "label": "Cầu Mỹ Thuận",
+    "labelEn": "My Thuan Bridge"
+   }
+  ]
+ },
+ {
+  "code": "VN32",
+  "city": "Dong Thap",
+  "cityVi": "Đồng Tháp",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "đồng sen Tháp Mười",
+  "detailEn": "the Thap Muoi lotus fields",
+  "theme": "places/vn32",
+  "flight": "SL 132",
+  "gate": "B5",
+  "color": "#937d96",
+  "cue": "land-vn32",
+  "views": [
+   {
+    "theme": "places/vn32-1",
+    "label": "Quýt hồng Lai Vung",
+    "labelEn": "Lai Vung mandarins"
+   },
+   {
+    "theme": "places/vn32-2",
+    "label": "Đồng cỏ và chim nước Tràm Chim",
+    "labelEn": "Grassland and waterbirds in Tram Chim"
+   },
+   {
+    "theme": "places/vn32-3",
+    "label": "Nhà cổ Huỳnh Thủy Lê",
+    "labelEn": "Huynh Thuy Le Ancient House"
+   },
+   {
+    "theme": "places/vn32-4",
+    "label": "Cháo cá lóc Tiền Giang",
+    "labelEn": "Tien Giang snakehead fish porridge"
+   }
+  ]
+ },
+ {
+  "code": "VN33",
+  "city": "Ca Mau",
+  "cityVi": "Cà Mau",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "Đất Mũi",
+  "detailEn": "Dat Mui Cape",
+  "theme": "places/vn33",
+  "flight": "SL 133",
+  "gate": "C6",
+  "color": "#647587",
+  "cue": "land-vn33",
+  "views": [
+   {
+    "theme": "places/vn33-1",
+    "label": "Chợ Năm Căn",
+    "labelEn": "Nam Can market"
+   },
+   {
+    "theme": "places/vn33-2",
+    "label": "Hòn Đá Bạc",
+    "labelEn": "Da Bac Island"
+   },
+   {
+    "theme": "places/vn33-3",
+    "label": "Nhà hát Cao Văn Lầu",
+    "labelEn": "Cao Van Lau Theatre"
+   },
+   {
+    "theme": "places/vn33-4",
+    "label": "Chợ Cái Nước",
+    "labelEn": "Cai Nuoc market"
+   }
+  ]
+ },
+ {
+  "code": "VN34",
+  "city": "An Giang",
+  "cityVi": "An Giang",
+  "group": "Việt Nam · 34 tỉnh thành",
+  "scope": "vn",
+  "detailVi": "rừng tràm Trà Sư",
+  "detailEn": "Tra Su Forest",
+  "theme": "places/vn34",
+  "flight": "SL 134",
+  "gate": "D7",
+  "color": "#45857d",
+  "cue": "land-vn34",
+  "views": [
+   {
+    "theme": "places/vn34-1",
+    "label": "Búng Bình Thiên",
+    "labelEn": "Bung Binh Thien Lake"
+   },
+   {
+    "theme": "places/vn34-2",
+    "label": "Hồ Thủy Liêm trên núi Cấm",
+    "labelEn": "Thuy Liem Lake on Cam Mountain"
+   },
+   {
+    "theme": "places/vn34-3",
+    "label": "Chợ nổi Long Xuyên",
+    "labelEn": "Long Xuyen floating market"
+   },
+   {
+    "theme": "places/vn34-4",
+    "label": "Đua bò Bảy Núi",
+    "labelEn": "Bay Nui ox racing festival"
+   }
+  ]
+ },
+ {
+  "code": "VN35",
+  "city": "Ha Giang",
+  "cityVi": "Hà Giang",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "đèo Mã Pí Lèng",
+  "detailEn": "Ma Pi Leng Pass",
+  "theme": "places/vn35",
+  "flight": "SL 135",
+  "gate": "E8",
+  "color": "#a37b52",
+  "cue": "land-vn35",
+  "views": [
+   {
+    "theme": "places/vn35-1",
+    "label": "Hẻm Tu Sản",
+    "labelEn": "Tu San Canyon"
+   },
+   {
+    "theme": "places/vn35-2",
+    "label": "Ruộng bậc thang Bản Phùng",
+    "labelEn": "Ban Phung rice terraces"
+   },
+   {
+    "theme": "places/vn35-3",
+    "label": "Nhà trình tường Lũng Cẩm",
+    "labelEn": "Earthen house in Lung Cam"
+   },
+   {
+    "theme": "places/vn35-4",
+    "label": "Dốc Thẩm Mã",
+    "labelEn": "Tham Ma mountain bends"
+   }
+  ]
+ },
+ {
+  "code": "VN36",
+  "city": "Yen Bai",
+  "cityVi": "Yên Bái",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "ruộng bậc thang Mù Cang Chải",
+  "detailEn": "the Mu Cang Chai terraces",
+  "theme": "places/vn36",
+  "flight": "SL 136",
+  "gate": "F9",
+  "color": "#937d96",
+  "cue": "land-vn36",
+  "views": [
+   {
+    "theme": "places/vn36-1",
+    "label": "Đèo Khau Phạ",
+    "labelEn": "Khau Pha Pass"
+   },
+   {
+    "theme": "places/vn36-2",
+    "label": "Bản Lìm Mông",
+    "labelEn": "Lim Mong village"
+   },
+   {
+    "theme": "places/vn36-3",
+    "label": "Lao Chải ở Mù Cang Chải",
+    "labelEn": "Lao Chai in Mu Cang Chai"
+   },
+   {
+    "theme": "places/vn36-4",
+    "label": "Chè Shan tuyết",
+    "labelEn": "Shan tuyet tea"
+   }
+  ]
+ },
+ {
+  "code": "VN37",
+  "city": "Bac Kan",
+  "cityVi": "Bắc Kạn",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "hồ Ba Bể",
+  "detailEn": "Ba Be Lake",
+  "theme": "places/vn37",
+  "flight": "SL 137",
+  "gate": "A1",
+  "color": "#647587",
+  "cue": "land-vn37",
+  "views": [
+   {
+    "theme": "places/vn37-1",
+    "label": "Hát then trên hồ Ba Bể",
+    "labelEn": "Then singing on Ba Be Lake"
+   },
+   {
+    "theme": "places/vn37-2",
+    "label": "Hang động ở Ba Bể",
+    "labelEn": "A cave in Ba Be"
+   },
+   {
+    "theme": "places/vn37-3",
+    "label": "Đèo Gió Bắc Kạn",
+    "labelEn": "Gio Pass in Bac Kan"
+   },
+   {
+    "theme": "places/vn37-4",
+    "label": "Đập lúa ở Khang Ninh",
+    "labelEn": "Threshing rice in Khang Ninh"
+   }
+  ]
+ },
+ {
+  "code": "VN38",
+  "city": "Vinh Phuc",
+  "cityVi": "Vĩnh Phúc",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "Tam Đảo",
+  "detailEn": "Tam Dao",
+  "theme": "places/vn38",
+  "flight": "SL 138",
+  "gate": "B2",
+  "color": "#45857d",
+  "cue": "land-vn38",
+  "views": [
+   {
+    "theme": "places/vn38-1",
+    "label": "Tháp Bình Sơn",
+    "labelEn": "Binh Son Terracotta Tower"
+   },
+   {
+    "theme": "places/vn38-2",
+    "label": "Hồ Đại Lải",
+    "labelEn": "Dai Lai Lake"
+   },
+   {
+    "theme": "places/vn38-3",
+    "label": "Phong cảnh Tam Đảo",
+    "labelEn": "The Tam Dao highlands"
+   },
+   {
+    "theme": "places/vn38-4",
+    "label": "Thiền viện Trúc Lâm Tây Thiên",
+    "labelEn": "Truc Lam Tay Thien Monastery"
+   }
+  ]
+ },
+ {
+  "code": "VN39",
+  "city": "Hoa Binh",
+  "cityVi": "Hòa Bình",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "thung lũng Mai Châu",
+  "detailEn": "the Mai Chau valley",
+  "theme": "places/vn39",
+  "flight": "SL 139",
+  "gate": "C3",
+  "color": "#a37b52",
+  "cue": "land-vn39",
+  "views": [
+   {
+    "theme": "places/vn39-1",
+    "label": "Hồ Hòa Bình",
+    "labelEn": "Hoa Binh Lake"
+   },
+   {
+    "theme": "places/vn39-2",
+    "label": "Sông Bôi",
+    "labelEn": "Boi River"
+   },
+   {
+    "theme": "places/vn39-3",
+    "label": "Thung lũng Mai Châu",
+    "labelEn": "Mai Chau Valley"
+   },
+   {
+    "theme": "places/vn39-4",
+    "label": "Động Thác Bờ",
+    "labelEn": "Thac Bo Cave"
+   }
+  ]
+ },
+ {
+  "code": "VN40",
+  "city": "Bac Giang",
+  "cityVi": "Bắc Giang",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "vườn vải Lục Ngạn",
+  "detailEn": "the Luc Ngan lychee orchards",
+  "theme": "places/vn40",
+  "flight": "SL 140",
+  "gate": "D4",
+  "color": "#937d96",
+  "cue": "land-vn40",
+  "views": [
+   {
+    "theme": "places/vn40-1",
+    "label": "Chùa Vĩnh Nghiêm",
+    "labelEn": "Vinh Nghiem Pagoda"
+   },
+   {
+    "theme": "places/vn40-2",
+    "label": "Lăng Dinh Hương",
+    "labelEn": "Dinh Huong stone mausoleum"
+   },
+   {
+    "theme": "places/vn40-3",
+    "label": "Đình Vân Xuyên",
+    "labelEn": "Van Xuyen communal house"
+   },
+   {
+    "theme": "places/vn40-4",
+    "label": "Vải thiều Bắc Giang",
+    "labelEn": "Bac Giang lychees"
+   }
+  ]
+ },
+ {
+  "code": "VN41",
+  "city": "Thai Binh",
+  "cityVi": "Thái Bình",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "chùa Keo",
+  "detailEn": "Keo Pagoda",
+  "theme": "places/vn41",
+  "flight": "SL 141",
+  "gate": "E5",
+  "color": "#647587",
+  "cue": "land-vn41",
+  "views": [
+   {
+    "theme": "places/vn41-1",
+    "label": "Bảo tàng Thái Bình",
+    "labelEn": "Thai Binh Museum"
+   },
+   {
+    "theme": "places/vn41-2",
+    "label": "Chùa Keo",
+    "labelEn": "Keo Pagoda"
+   },
+   {
+    "theme": "places/vn41-3",
+    "label": "Đền Trần Thái Bình",
+    "labelEn": "Tran Temple in Thai Binh"
+   },
+   {
+    "theme": "places/vn41-4",
+    "label": "Thánh đường giáo xứ An Lập",
+    "labelEn": "An Lap parish church"
+   }
+  ]
+ },
+ {
+  "code": "VN42",
+  "city": "Hai Duong",
+  "cityVi": "Hải Dương",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "Côn Sơn",
+  "detailEn": "Con Son",
+  "theme": "places/vn42",
+  "flight": "SL 142",
+  "gate": "F6",
+  "color": "#45857d",
+  "cue": "land-vn42",
+  "views": [
+   {
+    "theme": "places/vn42-1",
+    "label": "Hồ Bạch Đằng",
+    "labelEn": "Bach Dang Lake"
+   },
+   {
+    "theme": "places/vn42-2",
+    "label": "Đền Mạc Đĩnh Chi",
+    "labelEn": "Mac Dinh Chi Temple"
+   },
+   {
+    "theme": "places/vn42-3",
+    "label": "Lục Đầu Giang",
+    "labelEn": "Luc Dau river junction"
+   },
+   {
+    "theme": "places/vn42-4",
+    "label": "Vườn vải Thanh Hà",
+    "labelEn": "Thanh Ha lychee orchards"
+   }
+  ]
+ },
+ {
+  "code": "VN43",
+  "city": "Ha Nam",
+  "cityVi": "Hà Nam",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "chùa Tam Chúc",
+  "detailEn": "Tam Chuc Pagoda",
+  "theme": "places/vn43",
+  "flight": "SL 143",
+  "gate": "A7",
+  "color": "#a37b52",
+  "cue": "land-vn43",
+  "views": [
+   {
+    "theme": "places/vn43-1",
+    "label": "Cầu Đoan Vỹ",
+    "labelEn": "Doan Vy Bridge"
+   },
+   {
+    "theme": "places/vn43-2",
+    "label": "Phủ Lý bên sông Đáy",
+    "labelEn": "Phu Ly by the Day River"
+   },
+   {
+    "theme": "places/vn43-3",
+    "label": "Nhà thờ Sở Kiện",
+    "labelEn": "So Kien Basilica"
+   },
+   {
+    "theme": "places/vn43-4",
+    "label": "Sông Đáy ở Thanh Liêm",
+    "labelEn": "Day River in Thanh Liem"
+   }
+  ]
+ },
+ {
+  "code": "VN44",
+  "city": "Nam Dinh",
+  "cityVi": "Nam Định",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "tháp Phổ Minh",
+  "detailEn": "Pho Minh Tower",
+  "theme": "places/vn44",
+  "flight": "SL 144",
+  "gate": "B8",
+  "color": "#937d96",
+  "cue": "land-vn44",
+  "views": [
+   {
+    "theme": "places/vn44-1",
+    "label": "Đền thờ Lương Thế Vinh",
+    "labelEn": "Luong The Vinh Temple"
+   },
+   {
+    "theme": "places/vn44-2",
+    "label": "Nhà thờ Vĩnh Trị",
+    "labelEn": "Vinh Tri Church"
+   },
+   {
+    "theme": "places/vn44-3",
+    "label": "Tam quan đền Trần",
+    "labelEn": "Gateway to Tran Temple"
+   },
+   {
+    "theme": "places/vn44-4",
+    "label": "Đình La Xuyên",
+    "labelEn": "La Xuyen communal house"
+   }
+  ]
+ },
+ {
+  "code": "VN45",
+  "city": "Quang Binh",
+  "cityVi": "Quảng Bình",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "Phong Nha",
+  "detailEn": "Phong Nha",
+  "theme": "places/vn45",
+  "flight": "SL 145",
+  "gate": "C9",
+  "color": "#647587",
+  "cue": "land-vn45",
+  "views": [
+   {
+    "theme": "places/vn45-1",
+    "label": "Động Thiên Đường",
+    "labelEn": "Thien Duong Cave"
+   },
+   {
+    "theme": "places/vn45-2",
+    "label": "Hang Sơn Đoòng",
+    "labelEn": "Son Doong Cave"
+   },
+   {
+    "theme": "places/vn45-3",
+    "label": "Bãi Đá Nhảy",
+    "labelEn": "Da Nhay Beach"
+   },
+   {
+    "theme": "places/vn45-4",
+    "label": "Biển Bảo Ninh",
+    "labelEn": "Bao Ninh Beach"
+   }
+  ]
+ },
+ {
+  "code": "VN46",
+  "city": "Quang Nam",
+  "cityVi": "Quảng Nam",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "phố cổ Hội An",
+  "detailEn": "Hoi An Ancient Town",
+  "theme": "places/vn46",
+  "flight": "SL 146",
+  "gate": "D1",
+  "color": "#45857d",
+  "cue": "land-vn46",
+  "views": [
+   {
+    "theme": "places/vn46-1",
+    "label": "Tháp Bằng An",
+    "labelEn": "Bang An Cham Tower"
+   },
+   {
+    "theme": "places/vn46-2",
+    "label": "Chùa Cầu Hội An",
+    "labelEn": "Japanese Covered Bridge in Hoi An"
+   },
+   {
+    "theme": "places/vn46-3",
+    "label": "Cù Lao Chàm",
+    "labelEn": "Cham Islands Marine Park"
+   },
+   {
+    "theme": "places/vn46-4",
+    "label": "Cơm gà Tam Kỳ",
+    "labelEn": "Tam Ky chicken rice"
+   }
+  ]
+ },
+ {
+  "code": "VN47",
+  "city": "Kon Tum",
+  "cityVi": "Kon Tum",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "nhà rông Kon Klor",
+  "detailEn": "the Kon Klor communal house",
+  "theme": "places/vn47",
+  "flight": "SL 147",
+  "gate": "E2",
+  "color": "#a37b52",
+  "cue": "land-vn47",
+  "views": [
+   {
+    "theme": "places/vn47-1",
+    "label": "Sông Kon Blar",
+    "labelEn": "Kon Blar River"
+   },
+   {
+    "theme": "places/vn47-2",
+    "label": "Xã Mô Rai",
+    "labelEn": "Mo Rai commune"
+   },
+   {
+    "theme": "places/vn47-3",
+    "label": "Phong cảnh Măng Đen",
+    "labelEn": "Mang Den highlands"
+   },
+   {
+    "theme": "places/vn47-4",
+    "label": "Đời sống ở làng Kon Pring",
+    "labelEn": "Village life in Kon Pring"
+   }
+  ]
+ },
+ {
+  "code": "VN48",
+  "city": "Binh Dinh",
+  "cityVi": "Bình Định",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "Eo Gió",
+  "detailEn": "Eo Gio",
+  "theme": "places/vn48",
+  "flight": "SL 148",
+  "gate": "F3",
+  "color": "#937d96",
+  "cue": "land-vn48",
+  "views": [
+   {
+    "theme": "places/vn48-1",
+    "label": "Hồ Bán Nguyệt ở thành Hoàng Đế",
+    "labelEn": "Crescent pool at Hoang De Citadel"
+   },
+   {
+    "theme": "places/vn48-2",
+    "label": "Đường lên chùa Ông Núi",
+    "labelEn": "Path to Ong Nui Pagoda"
+   },
+   {
+    "theme": "places/vn48-3",
+    "label": "Đèo Cù Mông",
+    "labelEn": "Cu Mong Pass"
+   },
+   {
+    "theme": "places/vn48-4",
+    "label": "Hoàng hôn ở Quy Nhơn",
+    "labelEn": "Sunset over Quy Nhon"
+   }
+  ]
+ },
+ {
+  "code": "VN49",
+  "city": "Ninh Thuan",
+  "cityVi": "Ninh Thuận",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "tháp Po Klong Garai",
+  "detailEn": "the Po Klong Garai towers",
+  "theme": "places/vn49",
+  "flight": "SL 149",
+  "gate": "A4",
+  "color": "#647587",
+  "cue": "land-vn49",
+  "views": [
+   {
+    "theme": "places/vn49-1",
+    "label": "Cảng cá Ninh Chữ",
+    "labelEn": "Ninh Chu fishing port"
+   },
+   {
+    "theme": "places/vn49-2",
+    "label": "Đồi cát Nam Cương",
+    "labelEn": "Nam Cuong sand dunes"
+   },
+   {
+    "theme": "places/vn49-3",
+    "label": "Bãi biển Cà Ná",
+    "labelEn": "Ca Na Beach"
+   },
+   {
+    "theme": "places/vn49-4",
+    "label": "Ruộng tỏi Vĩnh Hải",
+    "labelEn": "Vinh Hai garlic fields"
+   }
+  ]
+ },
+ {
+  "code": "VN50",
+  "city": "Binh Thuan",
+  "cityVi": "Bình Thuận",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "đồi cát Mũi Né",
+  "detailEn": "the Mui Ne dunes",
+  "theme": "places/vn50",
+  "flight": "SL 150",
+  "gate": "B5",
+  "color": "#45857d",
+  "cue": "land-vn50",
+  "views": [
+   {
+    "theme": "places/vn50-1",
+    "label": "Chùa Linh Sơn trên đảo Phú Quý",
+    "labelEn": "Linh Son Pagoda on Phu Quy Island"
+   },
+   {
+    "theme": "places/vn50-2",
+    "label": "Dinh Thầy Thím ở La Gi",
+    "labelEn": "Thay Thim Temple in La Gi"
+   },
+   {
+    "theme": "places/vn50-3",
+    "label": "Làng chài Mũi Né",
+    "labelEn": "Mui Ne fishing village"
+   },
+   {
+    "theme": "places/vn50-4",
+    "label": "Điện gió Tuy Phong",
+    "labelEn": "Tuy Phong wind farm"
+   }
+  ]
+ },
+ {
+  "code": "VN51",
+  "city": "Dak Nong",
+  "cityVi": "Đắk Nông",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "Tà Đùng",
+  "detailEn": "Ta Dung Lake",
+  "theme": "places/vn51",
+  "flight": "SL 151",
+  "gate": "C6",
+  "color": "#a37b52",
+  "cue": "land-vn51",
+  "views": [
+   {
+    "theme": "places/vn51-1",
+    "label": "Cao nguyên Mơ Nông",
+    "labelEn": "Mo Nong Plateau"
+   },
+   {
+    "theme": "places/vn51-2",
+    "label": "Thác Dray Sáp",
+    "labelEn": "Dray Sap Waterfall"
+   },
+   {
+    "theme": "places/vn51-3",
+    "label": "Phố núi Gia Nghĩa",
+    "labelEn": "Gia Nghia highland town"
+   },
+   {
+    "theme": "places/vn51-4",
+    "label": "Thiền viện Trúc Lâm Đạo Nguyên",
+    "labelEn": "Truc Lam Dao Nguyen Monastery"
+   }
+  ]
+ },
+ {
+  "code": "VN52",
+  "city": "Phu Yen",
+  "cityVi": "Phú Yên",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "Gành Đá Đĩa",
+  "detailEn": "Ganh Da Dia",
+  "theme": "places/vn52",
+  "flight": "SL 152",
+  "gate": "D7",
+  "color": "#937d96",
+  "cue": "land-vn52",
+  "views": [
+   {
+    "theme": "places/vn52-1",
+    "label": "Núi Đá Bia",
+    "labelEn": "Da Bia Mountain"
+   },
+   {
+    "theme": "places/vn52-2",
+    "label": "Bình minh ở Mũi Điện",
+    "labelEn": "Sunrise at Mui Dien"
+   },
+   {
+    "theme": "places/vn52-3",
+    "label": "Vịnh Vũng Rô",
+    "labelEn": "Vung Ro Bay"
+   },
+   {
+    "theme": "places/vn52-4",
+    "label": "Tháp Nhạn",
+    "labelEn": "Nhan Cham Tower"
+   }
+  ]
+ },
+ {
+  "code": "VN53",
+  "city": "Binh Duong",
+  "cityVi": "Bình Dương",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "làng gốm Lái Thiêu",
+  "detailEn": "Lai Thieu pottery village",
+  "theme": "places/vn53",
+  "flight": "SL 153",
+  "gate": "E8",
+  "color": "#647587",
+  "cue": "land-vn53",
+  "views": [
+   {
+    "theme": "places/vn53-1",
+    "label": "Nhà thờ Phú Cường",
+    "labelEn": "Phu Cuong Cathedral"
+   },
+   {
+    "theme": "places/vn53-2",
+    "label": "Rạch Bà Lụa",
+    "labelEn": "Ba Lua Canal"
+   },
+   {
+    "theme": "places/vn53-3",
+    "label": "Chợ Thủ Dầu Một",
+    "labelEn": "Thu Dau Mot market"
+   },
+   {
+    "theme": "places/vn53-4",
+    "label": "Đình Phú Cường",
+    "labelEn": "Phu Cuong communal house"
+   }
+  ]
+ },
+ {
+  "code": "VN54",
+  "city": "Ba Ria – Vung Tau",
+  "cityVi": "Bà Rịa – Vũng Tàu",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "hải đăng Vũng Tàu",
+  "detailEn": "Vung Tau lighthouse",
+  "theme": "places/vn54",
+  "flight": "SL 154",
+  "gate": "F9",
+  "color": "#45857d",
+  "cue": "land-vn54",
+  "views": [
+   {
+    "theme": "places/vn54-1",
+    "label": "Dinh Cô ở Long Hải",
+    "labelEn": "Dinh Co Temple in Long Hai"
+   },
+   {
+    "theme": "places/vn54-2",
+    "label": "Bạch Dinh Vũng Tàu",
+    "labelEn": "Vung Tau White Palace"
+   },
+   {
+    "theme": "places/vn54-3",
+    "label": "Nhà Lớn Long Sơn",
+    "labelEn": "Long Son Great House"
+   },
+   {
+    "theme": "places/vn54-4",
+    "label": "Suối khoáng Bình Châu",
+    "labelEn": "Binh Chau hot springs"
+   }
+  ]
+ },
+ {
+  "code": "VN55",
+  "city": "Binh Phuoc",
+  "cityVi": "Bình Phước",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "vườn điều",
+  "detailEn": "the cashew orchards",
+  "theme": "places/vn55",
+  "flight": "SL 155",
+  "gate": "A1",
+  "color": "#a37b52",
+  "cue": "land-vn55",
+  "views": [
+   {
+    "theme": "places/vn55-1",
+    "label": "Núi Bà Rá",
+    "labelEn": "Ba Ra Mountain"
+   },
+   {
+    "theme": "places/vn55-2",
+    "label": "Hồ Thác Mơ",
+    "labelEn": "Thac Mo Lake"
+   },
+   {
+    "theme": "places/vn55-3",
+    "label": "Bù Đăng",
+    "labelEn": "Bu Dang countryside"
+   },
+   {
+    "theme": "places/vn55-4",
+    "label": "Lộc Ninh",
+    "labelEn": "Loc Ninh"
+   }
+  ]
+ },
+ {
+  "code": "VN56",
+  "city": "Long An",
+  "cityVi": "Long An",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "làng nổi Tân Lập",
+  "detailEn": "Tan Lap floating village",
+  "theme": "places/vn56",
+  "flight": "SL 156",
+  "gate": "B2",
+  "color": "#937d96",
+  "cue": "land-vn56",
+  "views": [
+   {
+    "theme": "places/vn56-1",
+    "label": "Đồng Tháp Mười ở Long An",
+    "labelEn": "Plain of Reeds in Long An"
+   },
+   {
+    "theme": "places/vn56-2",
+    "label": "Tân An bên sông Vàm Cỏ Tây",
+    "labelEn": "Tan An on the Vam Co Tay River"
+   },
+   {
+    "theme": "places/vn56-3",
+    "label": "Công viên Võ Văn Tần",
+    "labelEn": "Vo Van Tan Park"
+   },
+   {
+    "theme": "places/vn56-4",
+    "label": "Ruộng lúa Mộc Hóa",
+    "labelEn": "Moc Hoa rice fields"
+   }
+  ]
+ },
+ {
+  "code": "VN57",
+  "city": "Ben Tre",
+  "cityVi": "Bến Tre",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "xứ dừa",
+  "detailEn": "the coconut groves",
+  "theme": "places/vn57",
+  "flight": "SL 157",
+  "gate": "C3",
+  "color": "#647587",
+  "cue": "land-vn57",
+  "views": [
+   {
+    "theme": "places/vn57-1",
+    "label": "Cầu Rạch Miễu",
+    "labelEn": "Rach Mieu Bridge"
+   },
+   {
+    "theme": "places/vn57-2",
+    "label": "Dừa Bến Tre",
+    "labelEn": "Ben Tre coconuts"
+   },
+   {
+    "theme": "places/vn57-3",
+    "label": "Làng Cái Mơn",
+    "labelEn": "Cai Mon village"
+   },
+   {
+    "theme": "places/vn57-4",
+    "label": "Bến thuyền ở cồn Phụng",
+    "labelEn": "Boat landing at Con Phung"
+   }
+  ]
+ },
+ {
+  "code": "VN58",
+  "city": "Tra Vinh",
+  "cityVi": "Trà Vinh",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "chùa Âng",
+  "detailEn": "Ang Pagoda",
+  "theme": "places/vn58",
+  "flight": "SL 158",
+  "gate": "D4",
+  "color": "#45857d",
+  "cue": "land-vn58",
+  "views": [
+   {
+    "theme": "places/vn58-1",
+    "label": "Ao Bà Om",
+    "labelEn": "Ba Om Pond"
+   },
+   {
+    "theme": "places/vn58-2",
+    "label": "Cầu Cổ Chiên",
+    "labelEn": "Co Chien Bridge"
+   },
+   {
+    "theme": "places/vn58-3",
+    "label": "Chợ Trà Vinh",
+    "labelEn": "Tra Vinh market"
+   },
+   {
+    "theme": "places/vn58-4",
+    "label": "Chuyến đò qua Cù Lao Dung",
+    "labelEn": "Ferry from Tra Vinh to Cu Lao Dung"
+   }
+  ]
+ },
+ {
+  "code": "VN59",
+  "city": "Tien Giang",
+  "cityVi": "Tiền Giang",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "cù lao Thới Sơn",
+  "detailEn": "Thoi Son Island",
+  "theme": "places/vn59",
+  "flight": "SL 159",
+  "gate": "E5",
+  "color": "#a37b52",
+  "cue": "land-vn59",
+  "views": [
+   {
+    "theme": "places/vn59-1",
+    "label": "Chợ nổi Cái Bè",
+    "labelEn": "Cai Be floating market"
+   },
+   {
+    "theme": "places/vn59-2",
+    "label": "Cảng Mỹ Tho",
+    "labelEn": "My Tho river port"
+   },
+   {
+    "theme": "places/vn59-3",
+    "label": "Chùa Vĩnh Tràng",
+    "labelEn": "Vinh Trang Pagoda"
+   },
+   {
+    "theme": "places/vn59-4",
+    "label": "Nhà thờ chính tòa Mỹ Tho",
+    "labelEn": "My Tho Cathedral"
+   }
+  ]
+ },
+ {
+  "code": "VN60",
+  "city": "Soc Trang",
+  "cityVi": "Sóc Trăng",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "chùa Dơi",
+  "detailEn": "Bat Pagoda",
+  "theme": "places/vn60",
+  "flight": "SL 160",
+  "gate": "F6",
+  "color": "#937d96",
+  "cue": "land-vn60",
+  "views": [
+   {
+    "theme": "places/vn60-1",
+    "label": "Chùa Chén Kiểu",
+    "labelEn": "Chen Kieu Pagoda"
+   },
+   {
+    "theme": "places/vn60-2",
+    "label": "Sông Cái Côn",
+    "labelEn": "Cai Con River"
+   },
+   {
+    "theme": "places/vn60-3",
+    "label": "Hồ sen chùa La Hán",
+    "labelEn": "Lotus pond at La Han Pagoda"
+   },
+   {
+    "theme": "places/vn60-4",
+    "label": "Chùa Đất Sét",
+    "labelEn": "Clay Pagoda"
+   }
+  ]
+ },
+ {
+  "code": "VN61",
+  "city": "Hau Giang",
+  "cityVi": "Hậu Giang",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "kênh xáng Xà No",
+  "detailEn": "the Xa No Canal",
+  "theme": "places/vn61",
+  "flight": "SL 161",
+  "gate": "A7",
+  "color": "#647587",
+  "cue": "land-vn61",
+  "views": [
+   {
+    "theme": "places/vn61-1",
+    "label": "Chợ Cái Tắc",
+    "labelEn": "Cai Tac market"
+   },
+   {
+    "theme": "places/vn61-2",
+    "label": "Khu bảo tồn Lung Ngọc Hoàng",
+    "labelEn": "Lung Ngoc Hoang wetland"
+   },
+   {
+    "theme": "places/vn61-3",
+    "label": "Tháp đồng hồ Vị Thanh",
+    "labelEn": "Vi Thanh clock tower"
+   },
+   {
+    "theme": "places/vn61-4",
+    "label": "Chợ Long Mỹ",
+    "labelEn": "Long My market"
+   }
+  ]
+ },
+ {
+  "code": "VN62",
+  "city": "Bac Lieu",
+  "cityVi": "Bạc Liêu",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "cánh đồng điện gió",
+  "detailEn": "the coastal wind farm",
+  "theme": "places/vn62",
+  "flight": "SL 162",
+  "gate": "B8",
+  "color": "#45857d",
+  "cue": "land-vn62",
+  "views": [
+   {
+    "theme": "places/vn62-1",
+    "label": "Kỷ vật ở nhà công tử Bạc Liêu",
+    "labelEn": "Inside the Bac Lieu Prince's House"
+   },
+   {
+    "theme": "places/vn62-2",
+    "label": "Lối vào vườn chim Bạc Liêu",
+    "labelEn": "Entrance to Bac Lieu bird sanctuary"
+   },
+   {
+    "theme": "places/vn62-3",
+    "label": "Biểu tượng đờn kìm Bạc Liêu",
+    "labelEn": "Bac Lieu moon lute monument"
+   },
+   {
+    "theme": "places/vn62-4",
+    "label": "Khô cá sặc rằn",
+    "labelEn": "Dried snakeskin gourami"
+   }
+  ]
+ },
+ {
+  "code": "VN63",
+  "city": "Kien Giang",
+  "cityVi": "Kiên Giang",
+  "group": "Việt Nam · Địa danh trước sắp xếp",
+  "scope": "vn",
+  "detailVi": "đảo Phú Quốc",
+  "detailEn": "Phu Quoc Island",
+  "theme": "places/vn63",
+  "flight": "SL 163",
+  "gate": "C9",
+  "color": "#a37b52",
+  "cue": "land-vn63",
+  "views": [
+   {
+    "theme": "places/vn63-1",
+    "label": "Cổng tam quan Rạch Giá",
+    "labelEn": "Rach Gia triple gate"
+   },
+   {
+    "theme": "places/vn63-2",
+    "label": "Bãi Sao Phú Quốc",
+    "labelEn": "Sao Beach on Phu Quoc"
+   },
+   {
+    "theme": "places/vn63-3",
+    "label": "Cảng An Thới",
+    "labelEn": "An Thoi port"
+   },
+   {
+    "theme": "places/vn63-4",
+    "label": "Nhà thùng nước mắm Phú Quốc",
+    "labelEn": "Phu Quoc fish sauce barrel house"
+   }
+  ]
+ },
+ {
+  "code": "WAF",
+  "iso": "AF",
+  "city": "Afghanistan",
+  "cityVi": "Afghanistan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/waf",
+  "flight": "SL 164",
+  "gate": "D1",
+  "color": "#937d96",
+  "cue": "land-waf"
+ },
+ {
+  "code": "WAM",
+  "iso": "AM",
+  "city": "Armenia",
+  "cityVi": "Armenia",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wam",
+  "flight": "SL 165",
+  "gate": "E2",
+  "color": "#647587",
+  "cue": "land-wam"
+ },
+ {
+  "code": "WAZ",
+  "iso": "AZ",
+  "city": "Azerbaijan",
+  "cityVi": "Azerbaijan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/waz",
+  "flight": "SL 166",
+  "gate": "F3",
+  "color": "#45857d",
+  "cue": "land-waz"
+ },
+ {
+  "code": "WBH",
+  "iso": "BH",
+  "city": "Bahrain",
+  "cityVi": "Bahrain",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wbh",
+  "flight": "SL 167",
+  "gate": "A4",
+  "color": "#a37b52",
+  "cue": "land-wbh"
+ },
+ {
+  "code": "WBD",
+  "iso": "BD",
+  "city": "Bangladesh",
+  "cityVi": "Bangladesh",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wbd",
+  "flight": "SL 168",
+  "gate": "B5",
+  "color": "#937d96",
+  "cue": "land-wbd"
+ },
+ {
+  "code": "WBT",
+  "iso": "BT",
+  "city": "Bhutan",
+  "cityVi": "Bhutan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wbt",
+  "flight": "SL 169",
+  "gate": "C6",
+  "color": "#647587",
+  "cue": "land-wbt"
+ },
+ {
+  "code": "WBN",
+  "iso": "BN",
+  "city": "Brunei",
+  "cityVi": "Brunei",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wbn",
+  "flight": "SL 170",
+  "gate": "D7",
+  "color": "#45857d",
+  "cue": "land-wbn"
+ },
+ {
+  "code": "WKH",
+  "iso": "KH",
+  "city": "Cambodia",
+  "cityVi": "Campuchia",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wkh",
+  "flight": "SL 171",
+  "gate": "E8",
+  "color": "#a37b52",
+  "cue": "land-wkh"
+ },
+ {
+  "code": "WCN",
+  "iso": "CN",
+  "city": "China",
+  "cityVi": "Trung Quốc",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wcn",
+  "flight": "SL 172",
+  "gate": "F9",
+  "color": "#937d96",
+  "cue": "land-wcn"
+ },
+ {
+  "code": "WCY",
+  "iso": "CY",
+  "city": "Cyprus",
+  "cityVi": "Síp",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wcy",
+  "flight": "SL 173",
+  "gate": "A1",
+  "color": "#647587",
+  "cue": "land-wcy"
+ },
+ {
+  "code": "WGE",
+  "iso": "GE",
+  "city": "Georgia",
+  "cityVi": "Georgia",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wge",
+  "flight": "SL 174",
+  "gate": "B2",
+  "color": "#45857d",
+  "cue": "land-wge"
+ },
+ {
+  "code": "WIN",
+  "iso": "IN",
+  "city": "India",
+  "cityVi": "Ấn Độ",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/win",
+  "flight": "SL 175",
+  "gate": "C3",
+  "color": "#a37b52",
+  "cue": "land-win"
+ },
+ {
+  "code": "WID",
+  "iso": "ID",
+  "city": "Indonesia",
+  "cityVi": "Indonesia",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wid",
+  "flight": "SL 176",
+  "gate": "D4",
+  "color": "#937d96",
+  "cue": "land-wid"
+ },
+ {
+  "code": "WIR",
+  "iso": "IR",
+  "city": "Iran",
+  "cityVi": "Iran",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wir",
+  "flight": "SL 177",
+  "gate": "E5",
+  "color": "#647587",
+  "cue": "land-wir"
+ },
+ {
+  "code": "WIQ",
+  "iso": "IQ",
+  "city": "Iraq",
+  "cityVi": "Iraq",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wiq",
+  "flight": "SL 178",
+  "gate": "F6",
+  "color": "#45857d",
+  "cue": "land-wiq"
+ },
+ {
+  "code": "WIL",
+  "iso": "IL",
+  "city": "Israel",
+  "cityVi": "Israel",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wil",
+  "flight": "SL 179",
+  "gate": "A7",
+  "color": "#a37b52",
+  "cue": "land-wil"
+ },
+ {
+  "code": "WJP",
+  "iso": "JP",
+  "city": "Japan",
+  "cityVi": "Nhật Bản",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wjp",
+  "flight": "SL 180",
+  "gate": "B8",
+  "color": "#937d96",
+  "cue": "land-wjp"
+ },
+ {
+  "code": "WJO",
+  "iso": "JO",
+  "city": "Jordan",
+  "cityVi": "Jordan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wjo",
+  "flight": "SL 181",
+  "gate": "C9",
+  "color": "#647587",
+  "cue": "land-wjo"
+ },
+ {
+  "code": "WKZ",
+  "iso": "KZ",
+  "city": "Kazakhstan",
+  "cityVi": "Kazakhstan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wkz",
+  "flight": "SL 182",
+  "gate": "D1",
+  "color": "#45857d",
+  "cue": "land-wkz"
+ },
+ {
+  "code": "WKW",
+  "iso": "KW",
+  "city": "Kuwait",
+  "cityVi": "Kuwait",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wkw",
+  "flight": "SL 183",
+  "gate": "E2",
+  "color": "#a37b52",
+  "cue": "land-wkw"
+ },
+ {
+  "code": "WKG",
+  "iso": "KG",
+  "city": "Kyrgyzstan",
+  "cityVi": "Kyrgyzstan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wkg",
+  "flight": "SL 184",
+  "gate": "F3",
+  "color": "#937d96",
+  "cue": "land-wkg"
+ },
+ {
+  "code": "WLA",
+  "iso": "LA",
+  "city": "Laos",
+  "cityVi": "Lào",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wla",
+  "flight": "SL 185",
+  "gate": "A4",
+  "color": "#647587",
+  "cue": "land-wla"
+ },
+ {
+  "code": "WLB",
+  "iso": "LB",
+  "city": "Lebanon",
+  "cityVi": "Li-băng",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wlb",
+  "flight": "SL 186",
+  "gate": "B5",
+  "color": "#45857d",
+  "cue": "land-wlb"
+ },
+ {
+  "code": "WMY",
+  "iso": "MY",
+  "city": "Malaysia",
+  "cityVi": "Malaysia",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wmy",
+  "flight": "SL 187",
+  "gate": "C6",
+  "color": "#a37b52",
+  "cue": "land-wmy"
+ },
+ {
+  "code": "WMV",
+  "iso": "MV",
+  "city": "Maldives",
+  "cityVi": "Maldives",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wmv",
+  "flight": "SL 188",
+  "gate": "D7",
+  "color": "#937d96",
+  "cue": "land-wmv"
+ },
+ {
+  "code": "WMN",
+  "iso": "MN",
+  "city": "Mongolia",
+  "cityVi": "Mông Cổ",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wmn",
+  "flight": "SL 189",
+  "gate": "E8",
+  "color": "#647587",
+  "cue": "land-wmn"
+ },
+ {
+  "code": "WMM",
+  "iso": "MM",
+  "city": "Myanmar (Burma)",
+  "cityVi": "Myanmar (Miến Điện)",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wmm",
+  "flight": "SL 190",
+  "gate": "F9",
+  "color": "#45857d",
+  "cue": "land-wmm"
+ },
+ {
+  "code": "WNP",
+  "iso": "NP",
+  "city": "Nepal",
+  "cityVi": "Nepal",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wnp",
+  "flight": "SL 191",
+  "gate": "A1",
+  "color": "#a37b52",
+  "cue": "land-wnp"
+ },
+ {
+  "code": "WKP",
+  "iso": "KP",
+  "city": "North Korea",
+  "cityVi": "Triều Tiên",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wkp",
+  "flight": "SL 192",
+  "gate": "B2",
+  "color": "#937d96",
+  "cue": "land-wkp"
+ },
+ {
+  "code": "WOM",
+  "iso": "OM",
+  "city": "Oman",
+  "cityVi": "Oman",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wom",
+  "flight": "SL 193",
+  "gate": "C3",
+  "color": "#647587",
+  "cue": "land-wom"
+ },
+ {
+  "code": "WPK",
+  "iso": "PK",
+  "city": "Pakistan",
+  "cityVi": "Pakistan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wpk",
+  "flight": "SL 194",
+  "gate": "D4",
+  "color": "#45857d",
+  "cue": "land-wpk"
+ },
+ {
+  "code": "WPS",
+  "iso": "PS",
+  "city": "Palestine",
+  "cityVi": "Palestine",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wps",
+  "flight": "SL 195",
+  "gate": "E5",
+  "color": "#a37b52",
+  "cue": "land-wps"
+ },
+ {
+  "code": "WPH",
+  "iso": "PH",
+  "city": "Philippines",
+  "cityVi": "Philippines",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wph",
+  "flight": "SL 196",
+  "gate": "F6",
+  "color": "#937d96",
+  "cue": "land-wph"
+ },
+ {
+  "code": "WQA",
+  "iso": "QA",
+  "city": "Qatar",
+  "cityVi": "Qatar",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wqa",
+  "flight": "SL 197",
+  "gate": "A7",
+  "color": "#647587",
+  "cue": "land-wqa"
+ },
+ {
+  "code": "WSA",
+  "iso": "SA",
+  "city": "Saudi Arabia",
+  "cityVi": "Ả Rập Xê-út",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wsa",
+  "flight": "SL 198",
+  "gate": "B8",
+  "color": "#45857d",
+  "cue": "land-wsa"
+ },
+ {
+  "code": "WKR",
+  "iso": "KR",
+  "city": "South Korea",
+  "cityVi": "Hàn Quốc",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wkr",
+  "flight": "SL 200",
+  "gate": "D1",
+  "color": "#937d96",
+  "cue": "land-wkr"
+ },
+ {
+  "code": "WLK",
+  "iso": "LK",
+  "city": "Sri Lanka",
+  "cityVi": "Sri Lanka",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wlk",
+  "flight": "SL 201",
+  "gate": "E2",
+  "color": "#647587",
+  "cue": "land-wlk"
+ },
+ {
+  "code": "WSY",
+  "iso": "SY",
+  "city": "Syria",
+  "cityVi": "Syria",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wsy",
+  "flight": "SL 202",
+  "gate": "F3",
+  "color": "#45857d",
+  "cue": "land-wsy"
+ },
+ {
+  "code": "WTJ",
+  "iso": "TJ",
+  "city": "Tajikistan",
+  "cityVi": "Tajikistan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wtj",
+  "flight": "SL 203",
+  "gate": "A4",
+  "color": "#a37b52",
+  "cue": "land-wtj"
+ },
+ {
+  "code": "WTH",
+  "iso": "TH",
+  "city": "Thailand",
+  "cityVi": "Thái Lan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wth",
+  "flight": "SL 204",
+  "gate": "B5",
+  "color": "#937d96",
+  "cue": "land-wth"
+ },
+ {
+  "code": "WTL",
+  "iso": "TL",
+  "city": "Timor-Leste",
+  "cityVi": "Timor-Leste",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wtl",
+  "flight": "SL 205",
+  "gate": "C6",
+  "color": "#647587",
+  "cue": "land-wtl"
+ },
+ {
+  "code": "WTR",
+  "iso": "TR",
+  "city": "Türkiye",
+  "cityVi": "Thổ Nhĩ Kỳ",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wtr",
+  "flight": "SL 206",
+  "gate": "D7",
+  "color": "#45857d",
+  "cue": "land-wtr"
+ },
+ {
+  "code": "WTM",
+  "iso": "TM",
+  "city": "Turkmenistan",
+  "cityVi": "Turkmenistan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wtm",
+  "flight": "SL 207",
+  "gate": "E8",
+  "color": "#a37b52",
+  "cue": "land-wtm"
+ },
+ {
+  "code": "WAE",
+  "iso": "AE",
+  "city": "United Arab Emirates",
+  "cityVi": "Các Tiểu vương quốc Ả Rập Thống nhất",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wae",
+  "flight": "SL 208",
+  "gate": "F9",
+  "color": "#937d96",
+  "cue": "land-wae"
+ },
+ {
+  "code": "WUZ",
+  "iso": "UZ",
+  "city": "Uzbekistan",
+  "cityVi": "Uzbekistan",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wuz",
+  "flight": "SL 209",
+  "gate": "A1",
+  "color": "#647587",
+  "cue": "land-wuz"
+ },
+ {
+  "code": "WVN",
+  "iso": "VN",
+  "city": "Vietnam",
+  "cityVi": "Việt Nam",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wvn",
+  "flight": "SL 210",
+  "gate": "B2",
+  "color": "#45857d",
+  "cue": "land-wvn"
+ },
+ {
+  "code": "WYE",
+  "iso": "YE",
+  "city": "Yemen",
+  "cityVi": "Yemen",
+  "scope": "world",
+  "group": "Châu Á",
+  "theme": "places/wye",
+  "flight": "SL 211",
+  "gate": "C3",
+  "color": "#a37b52",
+  "cue": "land-wye"
+ },
+ {
+  "code": "WDZ",
+  "iso": "DZ",
+  "city": "Algeria",
+  "cityVi": "Algeria",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wdz",
+  "flight": "SL 212",
+  "gate": "D4",
+  "color": "#937d96",
+  "cue": "land-wdz"
+ },
+ {
+  "code": "WAO",
+  "iso": "AO",
+  "city": "Angola",
+  "cityVi": "Angola",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wao",
+  "flight": "SL 213",
+  "gate": "E5",
+  "color": "#647587",
+  "cue": "land-wao"
+ },
+ {
+  "code": "WBJ",
+  "iso": "BJ",
+  "city": "Benin",
+  "cityVi": "Benin",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wbj",
+  "flight": "SL 214",
+  "gate": "F6",
+  "color": "#45857d",
+  "cue": "land-wbj"
+ },
+ {
+  "code": "WBW",
+  "iso": "BW",
+  "city": "Botswana",
+  "cityVi": "Botswana",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wbw",
+  "flight": "SL 215",
+  "gate": "A7",
+  "color": "#a37b52",
+  "cue": "land-wbw"
+ },
+ {
+  "code": "WBF",
+  "iso": "BF",
+  "city": "Burkina Faso",
+  "cityVi": "Burkina Faso",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wbf",
+  "flight": "SL 216",
+  "gate": "B8",
+  "color": "#937d96",
+  "cue": "land-wbf"
+ },
+ {
+  "code": "WBI",
+  "iso": "BI",
+  "city": "Burundi",
+  "cityVi": "Burundi",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wbi",
+  "flight": "SL 217",
+  "gate": "C9",
+  "color": "#647587",
+  "cue": "land-wbi"
+ },
+ {
+  "code": "WCV",
+  "iso": "CV",
+  "city": "Cape Verde",
+  "cityVi": "Cape Verde",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wcv",
+  "flight": "SL 218",
+  "gate": "D1",
+  "color": "#45857d",
+  "cue": "land-wcv"
+ },
+ {
+  "code": "WCM",
+  "iso": "CM",
+  "city": "Cameroon",
+  "cityVi": "Cameroon",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wcm",
+  "flight": "SL 219",
+  "gate": "E2",
+  "color": "#a37b52",
+  "cue": "land-wcm"
+ },
+ {
+  "code": "WCF",
+  "iso": "CF",
+  "city": "Central African Republic",
+  "cityVi": "Cộng hòa Trung Phi",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wcf",
+  "flight": "SL 220",
+  "gate": "F3",
+  "color": "#937d96",
+  "cue": "land-wcf"
+ },
+ {
+  "code": "WTD",
+  "iso": "TD",
+  "city": "Chad",
+  "cityVi": "Chad",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wtd",
+  "flight": "SL 221",
+  "gate": "A4",
+  "color": "#647587",
+  "cue": "land-wtd"
+ },
+ {
+  "code": "WKM",
+  "iso": "KM",
+  "city": "Comoros",
+  "cityVi": "Comoros",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wkm",
+  "flight": "SL 222",
+  "gate": "B5",
+  "color": "#45857d",
+  "cue": "land-wkm"
+ },
+ {
+  "code": "WCG",
+  "iso": "CG",
+  "city": "Republic of the Congo",
+  "cityVi": "Cộng hòa Congo",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wcg",
+  "flight": "SL 223",
+  "gate": "C6",
+  "color": "#a37b52",
+  "cue": "land-wcg"
+ },
+ {
+  "code": "WCD",
+  "iso": "CD",
+  "city": "Democratic Republic of the Congo",
+  "cityVi": "Cộng hòa Dân chủ Congo",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wcd",
+  "flight": "SL 224",
+  "gate": "D7",
+  "color": "#937d96",
+  "cue": "land-wcd"
+ },
+ {
+  "code": "WCI",
+  "iso": "CI",
+  "city": "Côte d’Ivoire",
+  "cityVi": "Bờ Biển Ngà",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wci",
+  "flight": "SL 225",
+  "gate": "E8",
+  "color": "#647587",
+  "cue": "land-wci"
+ },
+ {
+  "code": "WDJ",
+  "iso": "DJ",
+  "city": "Djibouti",
+  "cityVi": "Djibouti",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wdj",
+  "flight": "SL 226",
+  "gate": "F9",
+  "color": "#45857d",
+  "cue": "land-wdj"
+ },
+ {
+  "code": "WEG",
+  "iso": "EG",
+  "city": "Egypt",
+  "cityVi": "Ai Cập",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/weg",
+  "flight": "SL 227",
+  "gate": "A1",
+  "color": "#a37b52",
+  "cue": "land-weg"
+ },
+ {
+  "code": "WGQ",
+  "iso": "GQ",
+  "city": "Equatorial Guinea",
+  "cityVi": "Guinea Xích Đạo",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wgq",
+  "flight": "SL 228",
+  "gate": "B2",
+  "color": "#937d96",
+  "cue": "land-wgq"
+ },
+ {
+  "code": "WER",
+  "iso": "ER",
+  "city": "Eritrea",
+  "cityVi": "Eritrea",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wer",
+  "flight": "SL 229",
+  "gate": "C3",
+  "color": "#647587",
+  "cue": "land-wer"
+ },
+ {
+  "code": "WSZ",
+  "iso": "SZ",
+  "city": "Eswatini",
+  "cityVi": "Eswatini",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wsz",
+  "flight": "SL 230",
+  "gate": "D4",
+  "color": "#45857d",
+  "cue": "land-wsz"
+ },
+ {
+  "code": "WET",
+  "iso": "ET",
+  "city": "Ethiopia",
+  "cityVi": "Ethiopia",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wet",
+  "flight": "SL 231",
+  "gate": "E5",
+  "color": "#a37b52",
+  "cue": "land-wet"
+ },
+ {
+  "code": "WGA",
+  "iso": "GA",
+  "city": "Gabon",
+  "cityVi": "Gabon",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wga",
+  "flight": "SL 232",
+  "gate": "F6",
+  "color": "#937d96",
+  "cue": "land-wga"
+ },
+ {
+  "code": "WGM",
+  "iso": "GM",
+  "city": "Gambia",
+  "cityVi": "Gambia",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wgm",
+  "flight": "SL 233",
+  "gate": "A7",
+  "color": "#647587",
+  "cue": "land-wgm"
+ },
+ {
+  "code": "WGH",
+  "iso": "GH",
+  "city": "Ghana",
+  "cityVi": "Ghana",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wgh",
+  "flight": "SL 234",
+  "gate": "B8",
+  "color": "#45857d",
+  "cue": "land-wgh"
+ },
+ {
+  "code": "WGN",
+  "iso": "GN",
+  "city": "Guinea",
+  "cityVi": "Guinea",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wgn",
+  "flight": "SL 235",
+  "gate": "C9",
+  "color": "#a37b52",
+  "cue": "land-wgn"
+ },
+ {
+  "code": "WGW",
+  "iso": "GW",
+  "city": "Guinea-Bissau",
+  "cityVi": "Guinea-Bissau",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wgw",
+  "flight": "SL 236",
+  "gate": "D1",
+  "color": "#937d96",
+  "cue": "land-wgw"
+ },
+ {
+  "code": "WKE",
+  "iso": "KE",
+  "city": "Kenya",
+  "cityVi": "Kenya",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wke",
+  "flight": "SL 237",
+  "gate": "E2",
+  "color": "#647587",
+  "cue": "land-wke"
+ },
+ {
+  "code": "WLS",
+  "iso": "LS",
+  "city": "Lesotho",
+  "cityVi": "Lesotho",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wls",
+  "flight": "SL 238",
+  "gate": "F3",
+  "color": "#45857d",
+  "cue": "land-wls"
+ },
+ {
+  "code": "WLR",
+  "iso": "LR",
+  "city": "Liberia",
+  "cityVi": "Liberia",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wlr",
+  "flight": "SL 239",
+  "gate": "A4",
+  "color": "#a37b52",
+  "cue": "land-wlr"
+ },
+ {
+  "code": "WLY",
+  "iso": "LY",
+  "city": "Libya",
+  "cityVi": "Libya",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wly",
+  "flight": "SL 240",
+  "gate": "B5",
+  "color": "#937d96",
+  "cue": "land-wly"
+ },
+ {
+  "code": "WMG",
+  "iso": "MG",
+  "city": "Madagascar",
+  "cityVi": "Madagascar",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wmg",
+  "flight": "SL 241",
+  "gate": "C6",
+  "color": "#647587",
+  "cue": "land-wmg"
+ },
+ {
+  "code": "WMW",
+  "iso": "MW",
+  "city": "Malawi",
+  "cityVi": "Malawi",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wmw",
+  "flight": "SL 242",
+  "gate": "D7",
+  "color": "#45857d",
+  "cue": "land-wmw"
+ },
+ {
+  "code": "WML",
+  "iso": "ML",
+  "city": "Mali",
+  "cityVi": "Mali",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wml",
+  "flight": "SL 243",
+  "gate": "E8",
+  "color": "#a37b52",
+  "cue": "land-wml"
+ },
+ {
+  "code": "WMR",
+  "iso": "MR",
+  "city": "Mauritania",
+  "cityVi": "Mauritania",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wmr",
+  "flight": "SL 244",
+  "gate": "F9",
+  "color": "#937d96",
+  "cue": "land-wmr"
+ },
+ {
+  "code": "WMU",
+  "iso": "MU",
+  "city": "Mauritius",
+  "cityVi": "Mauritius",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wmu",
+  "flight": "SL 245",
+  "gate": "A1",
+  "color": "#647587",
+  "cue": "land-wmu"
+ },
+ {
+  "code": "WMA",
+  "iso": "MA",
+  "city": "Morocco",
+  "cityVi": "Ma-rốc",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wma",
+  "flight": "SL 246",
+  "gate": "B2",
+  "color": "#45857d",
+  "cue": "land-wma"
+ },
+ {
+  "code": "WMZ",
+  "iso": "MZ",
+  "city": "Mozambique",
+  "cityVi": "Mozambique",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wmz",
+  "flight": "SL 247",
+  "gate": "C3",
+  "color": "#a37b52",
+  "cue": "land-wmz"
+ },
+ {
+  "code": "WNA",
+  "iso": "NA",
+  "city": "Namibia",
+  "cityVi": "Namibia",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wna",
+  "flight": "SL 248",
+  "gate": "D4",
+  "color": "#937d96",
+  "cue": "land-wna"
+ },
+ {
+  "code": "WNE",
+  "iso": "NE",
+  "city": "Niger",
+  "cityVi": "Niger",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wne",
+  "flight": "SL 249",
+  "gate": "E5",
+  "color": "#647587",
+  "cue": "land-wne"
+ },
+ {
+  "code": "WNG",
+  "iso": "NG",
+  "city": "Nigeria",
+  "cityVi": "Nigeria",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wng",
+  "flight": "SL 250",
+  "gate": "F6",
+  "color": "#45857d",
+  "cue": "land-wng"
+ },
+ {
+  "code": "WRW",
+  "iso": "RW",
+  "city": "Rwanda",
+  "cityVi": "Rwanda",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wrw",
+  "flight": "SL 251",
+  "gate": "A7",
+  "color": "#a37b52",
+  "cue": "land-wrw"
+ },
+ {
+  "code": "WST",
+  "iso": "ST",
+  "city": "São Tomé & Príncipe",
+  "cityVi": "São Tomé và Príncipe",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wst",
+  "flight": "SL 252",
+  "gate": "B8",
+  "color": "#937d96",
+  "cue": "land-wst"
+ },
+ {
+  "code": "WSN",
+  "iso": "SN",
+  "city": "Senegal",
+  "cityVi": "Senegal",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wsn",
+  "flight": "SL 253",
+  "gate": "C9",
+  "color": "#647587",
+  "cue": "land-wsn"
+ },
+ {
+  "code": "WSC",
+  "iso": "SC",
+  "city": "Seychelles",
+  "cityVi": "Seychelles",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wsc",
+  "flight": "SL 254",
+  "gate": "D1",
+  "color": "#45857d",
+  "cue": "land-wsc"
+ },
+ {
+  "code": "WSL",
+  "iso": "SL",
+  "city": "Sierra Leone",
+  "cityVi": "Sierra Leone",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wsl",
+  "flight": "SL 255",
+  "gate": "E2",
+  "color": "#a37b52",
+  "cue": "land-wsl"
+ },
+ {
+  "code": "WSO",
+  "iso": "SO",
+  "city": "Somalia",
+  "cityVi": "Somalia",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wso",
+  "flight": "SL 256",
+  "gate": "F3",
+  "color": "#937d96",
+  "cue": "land-wso"
+ },
+ {
+  "code": "WZA",
+  "iso": "ZA",
+  "city": "South Africa",
+  "cityVi": "Nam Phi",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wza",
+  "flight": "SL 257",
+  "gate": "A4",
+  "color": "#647587",
+  "cue": "land-wza"
+ },
+ {
+  "code": "WSS",
+  "iso": "SS",
+  "city": "South Sudan",
+  "cityVi": "Nam Sudan",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wss",
+  "flight": "SL 258",
+  "gate": "B5",
+  "color": "#45857d",
+  "cue": "land-wss"
+ },
+ {
+  "code": "WSD",
+  "iso": "SD",
+  "city": "Sudan",
+  "cityVi": "Sudan",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wsd",
+  "flight": "SL 259",
+  "gate": "C6",
+  "color": "#a37b52",
+  "cue": "land-wsd"
+ },
+ {
+  "code": "WTZ",
+  "iso": "TZ",
+  "city": "Tanzania",
+  "cityVi": "Tanzania",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wtz",
+  "flight": "SL 260",
+  "gate": "D7",
+  "color": "#937d96",
+  "cue": "land-wtz"
+ },
+ {
+  "code": "WTG",
+  "iso": "TG",
+  "city": "Togo",
+  "cityVi": "Togo",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wtg",
+  "flight": "SL 261",
+  "gate": "E8",
+  "color": "#647587",
+  "cue": "land-wtg"
+ },
+ {
+  "code": "WTN",
+  "iso": "TN",
+  "city": "Tunisia",
+  "cityVi": "Tunisia",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wtn",
+  "flight": "SL 262",
+  "gate": "F9",
+  "color": "#45857d",
+  "cue": "land-wtn"
+ },
+ {
+  "code": "WUG",
+  "iso": "UG",
+  "city": "Uganda",
+  "cityVi": "Uganda",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wug",
+  "flight": "SL 263",
+  "gate": "A1",
+  "color": "#a37b52",
+  "cue": "land-wug"
+ },
+ {
+  "code": "WZM",
+  "iso": "ZM",
+  "city": "Zambia",
+  "cityVi": "Zambia",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wzm",
+  "flight": "SL 264",
+  "gate": "B2",
+  "color": "#937d96",
+  "cue": "land-wzm"
+ },
+ {
+  "code": "WZW",
+  "iso": "ZW",
+  "city": "Zimbabwe",
+  "cityVi": "Zimbabwe",
+  "scope": "world",
+  "group": "Châu Phi",
+  "theme": "places/wzw",
+  "flight": "SL 265",
+  "gate": "C3",
+  "color": "#647587",
+  "cue": "land-wzw"
+ },
+ {
+  "code": "WAL",
+  "iso": "AL",
+  "city": "Albania",
+  "cityVi": "Albania",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wal",
+  "flight": "SL 266",
+  "gate": "D4",
+  "color": "#45857d",
+  "cue": "land-wal"
+ },
+ {
+  "code": "WAD",
+  "iso": "AD",
+  "city": "Andorra",
+  "cityVi": "Andorra",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wad",
+  "flight": "SL 267",
+  "gate": "E5",
+  "color": "#a37b52",
+  "cue": "land-wad"
+ },
+ {
+  "code": "WAT",
+  "iso": "AT",
+  "city": "Austria",
+  "cityVi": "Áo",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wat",
+  "flight": "SL 268",
+  "gate": "F6",
+  "color": "#937d96",
+  "cue": "land-wat"
+ },
+ {
+  "code": "WBY",
+  "iso": "BY",
+  "city": "Belarus",
+  "cityVi": "Belarus",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wby",
+  "flight": "SL 269",
+  "gate": "A7",
+  "color": "#647587",
+  "cue": "land-wby"
+ },
+ {
+  "code": "WBE",
+  "iso": "BE",
+  "city": "Belgium",
+  "cityVi": "Bỉ",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wbe",
+  "flight": "SL 270",
+  "gate": "B8",
+  "color": "#45857d",
+  "cue": "land-wbe"
+ },
+ {
+  "code": "WBA",
+  "iso": "BA",
+  "city": "Bosnia & Herzegovina",
+  "cityVi": "Bosnia và Herzegovina",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wba",
+  "flight": "SL 271",
+  "gate": "C9",
+  "color": "#a37b52",
+  "cue": "land-wba"
+ },
+ {
+  "code": "WBG",
+  "iso": "BG",
+  "city": "Bulgaria",
+  "cityVi": "Bulgaria",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wbg",
+  "flight": "SL 272",
+  "gate": "D1",
+  "color": "#937d96",
+  "cue": "land-wbg"
+ },
+ {
+  "code": "WHR",
+  "iso": "HR",
+  "city": "Croatia",
+  "cityVi": "Croatia",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/whr",
+  "flight": "SL 273",
+  "gate": "E2",
+  "color": "#647587",
+  "cue": "land-whr"
+ },
+ {
+  "code": "WCZ",
+  "iso": "CZ",
+  "city": "Czechia",
+  "cityVi": "Séc",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wcz",
+  "flight": "SL 274",
+  "gate": "F3",
+  "color": "#45857d",
+  "cue": "land-wcz"
+ },
+ {
+  "code": "WDK",
+  "iso": "DK",
+  "city": "Denmark",
+  "cityVi": "Đan Mạch",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wdk",
+  "flight": "SL 275",
+  "gate": "A4",
+  "color": "#a37b52",
+  "cue": "land-wdk"
+ },
+ {
+  "code": "WEE",
+  "iso": "EE",
+  "city": "Estonia",
+  "cityVi": "Estonia",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wee",
+  "flight": "SL 276",
+  "gate": "B5",
+  "color": "#937d96",
+  "cue": "land-wee"
+ },
+ {
+  "code": "WFI",
+  "iso": "FI",
+  "city": "Finland",
+  "cityVi": "Phần Lan",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wfi",
+  "flight": "SL 277",
+  "gate": "C6",
+  "color": "#647587",
+  "cue": "land-wfi"
+ },
+ {
+  "code": "WFR",
+  "iso": "FR",
+  "city": "France",
+  "cityVi": "Pháp",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wfr",
+  "flight": "SL 278",
+  "gate": "D7",
+  "color": "#45857d",
+  "cue": "land-wfr"
+ },
+ {
+  "code": "WDE",
+  "iso": "DE",
+  "city": "Germany",
+  "cityVi": "Đức",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wde",
+  "flight": "SL 279",
+  "gate": "E8",
+  "color": "#a37b52",
+  "cue": "land-wde"
+ },
+ {
+  "code": "WGR",
+  "iso": "GR",
+  "city": "Greece",
+  "cityVi": "Hy Lạp",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wgr",
+  "flight": "SL 280",
+  "gate": "F9",
+  "color": "#937d96",
+  "cue": "land-wgr"
+ },
+ {
+  "code": "WVA",
+  "iso": "VA",
+  "city": "Vatican City",
+  "cityVi": "Vatican",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wva",
+  "flight": "SL 281",
+  "gate": "A1",
+  "color": "#647587",
+  "cue": "land-wva"
+ },
+ {
+  "code": "WHU",
+  "iso": "HU",
+  "city": "Hungary",
+  "cityVi": "Hungary",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/whu",
+  "flight": "SL 282",
+  "gate": "B2",
+  "color": "#45857d",
+  "cue": "land-whu"
+ },
+ {
+  "code": "WIS",
+  "iso": "IS",
+  "city": "Iceland",
+  "cityVi": "Iceland",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wis",
+  "flight": "SL 283",
+  "gate": "C3",
+  "color": "#a37b52",
+  "cue": "land-wis"
+ },
+ {
+  "code": "WIE",
+  "iso": "IE",
+  "city": "Ireland",
+  "cityVi": "Ireland",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wie",
+  "flight": "SL 284",
+  "gate": "D4",
+  "color": "#937d96",
+  "cue": "land-wie"
+ },
+ {
+  "code": "WIT",
+  "iso": "IT",
+  "city": "Italy",
+  "cityVi": "Italy",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wit",
+  "flight": "SL 285",
+  "gate": "E5",
+  "color": "#647587",
+  "cue": "land-wit"
+ },
+ {
+  "code": "WLV",
+  "iso": "LV",
+  "city": "Latvia",
+  "cityVi": "Latvia",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wlv",
+  "flight": "SL 286",
+  "gate": "F6",
+  "color": "#45857d",
+  "cue": "land-wlv"
+ },
+ {
+  "code": "WLI",
+  "iso": "LI",
+  "city": "Liechtenstein",
+  "cityVi": "Liechtenstein",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wli",
+  "flight": "SL 287",
+  "gate": "A7",
+  "color": "#a37b52",
+  "cue": "land-wli"
+ },
+ {
+  "code": "WLT",
+  "iso": "LT",
+  "city": "Lithuania",
+  "cityVi": "Litva",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wlt",
+  "flight": "SL 288",
+  "gate": "B8",
+  "color": "#937d96",
+  "cue": "land-wlt"
+ },
+ {
+  "code": "WLU",
+  "iso": "LU",
+  "city": "Luxembourg",
+  "cityVi": "Luxembourg",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wlu",
+  "flight": "SL 289",
+  "gate": "C9",
+  "color": "#647587",
+  "cue": "land-wlu"
+ },
+ {
+  "code": "WMT",
+  "iso": "MT",
+  "city": "Malta",
+  "cityVi": "Malta",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wmt",
+  "flight": "SL 290",
+  "gate": "D1",
+  "color": "#45857d",
+  "cue": "land-wmt"
+ },
+ {
+  "code": "WMD",
+  "iso": "MD",
+  "city": "Moldova",
+  "cityVi": "Moldova",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wmd",
+  "flight": "SL 291",
+  "gate": "E2",
+  "color": "#a37b52",
+  "cue": "land-wmd"
+ },
+ {
+  "code": "WMC",
+  "iso": "MC",
+  "city": "Monaco",
+  "cityVi": "Monaco",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wmc",
+  "flight": "SL 292",
+  "gate": "F3",
+  "color": "#937d96",
+  "cue": "land-wmc"
+ },
+ {
+  "code": "WME",
+  "iso": "ME",
+  "city": "Montenegro",
+  "cityVi": "Montenegro",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wme",
+  "flight": "SL 293",
+  "gate": "A4",
+  "color": "#647587",
+  "cue": "land-wme"
+ },
+ {
+  "code": "WNL",
+  "iso": "NL",
+  "city": "Netherlands",
+  "cityVi": "Hà Lan",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wnl",
+  "flight": "SL 294",
+  "gate": "B5",
+  "color": "#45857d",
+  "cue": "land-wnl"
+ },
+ {
+  "code": "WMK",
+  "iso": "MK",
+  "city": "North Macedonia",
+  "cityVi": "Bắc Macedonia",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wmk",
+  "flight": "SL 295",
+  "gate": "C6",
+  "color": "#a37b52",
+  "cue": "land-wmk"
+ },
+ {
+  "code": "WNO",
+  "iso": "NO",
+  "city": "Norway",
+  "cityVi": "Na Uy",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wno",
+  "flight": "SL 296",
+  "gate": "D7",
+  "color": "#937d96",
+  "cue": "land-wno"
+ },
+ {
+  "code": "WPL",
+  "iso": "PL",
+  "city": "Poland",
+  "cityVi": "Ba Lan",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wpl",
+  "flight": "SL 297",
+  "gate": "E8",
+  "color": "#647587",
+  "cue": "land-wpl"
+ },
+ {
+  "code": "WPT",
+  "iso": "PT",
+  "city": "Portugal",
+  "cityVi": "Bồ Đào Nha",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wpt",
+  "flight": "SL 298",
+  "gate": "F9",
+  "color": "#45857d",
+  "cue": "land-wpt"
+ },
+ {
+  "code": "WRO",
+  "iso": "RO",
+  "city": "Romania",
+  "cityVi": "Romania",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wro",
+  "flight": "SL 299",
+  "gate": "A1",
+  "color": "#a37b52",
+  "cue": "land-wro"
+ },
+ {
+  "code": "WRU",
+  "iso": "RU",
+  "city": "Russia",
+  "cityVi": "Nga",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wru",
+  "flight": "SL 300",
+  "gate": "B2",
+  "color": "#937d96",
+  "cue": "land-wru"
+ },
+ {
+  "code": "WSM",
+  "iso": "SM",
+  "city": "San Marino",
+  "cityVi": "San Marino",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wsm",
+  "flight": "SL 301",
+  "gate": "C3",
+  "color": "#647587",
+  "cue": "land-wsm"
+ },
+ {
+  "code": "WRS",
+  "iso": "RS",
+  "city": "Serbia",
+  "cityVi": "Serbia",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wrs",
+  "flight": "SL 302",
+  "gate": "D4",
+  "color": "#45857d",
+  "cue": "land-wrs"
+ },
+ {
+  "code": "WSK",
+  "iso": "SK",
+  "city": "Slovakia",
+  "cityVi": "Slovakia",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wsk",
+  "flight": "SL 303",
+  "gate": "E5",
+  "color": "#a37b52",
+  "cue": "land-wsk"
+ },
+ {
+  "code": "WSI",
+  "iso": "SI",
+  "city": "Slovenia",
+  "cityVi": "Slovenia",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wsi",
+  "flight": "SL 304",
+  "gate": "F6",
+  "color": "#937d96",
+  "cue": "land-wsi"
+ },
+ {
+  "code": "WES",
+  "iso": "ES",
+  "city": "Spain",
+  "cityVi": "Tây Ban Nha",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wes",
+  "flight": "SL 305",
+  "gate": "A7",
+  "color": "#647587",
+  "cue": "land-wes"
+ },
+ {
+  "code": "WSE",
+  "iso": "SE",
+  "city": "Sweden",
+  "cityVi": "Thụy Điển",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wse",
+  "flight": "SL 306",
+  "gate": "B8",
+  "color": "#45857d",
+  "cue": "land-wse"
+ },
+ {
+  "code": "WCH",
+  "iso": "CH",
+  "city": "Switzerland",
+  "cityVi": "Thụy Sĩ",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wch",
+  "flight": "SL 307",
+  "gate": "C9",
+  "color": "#a37b52",
+  "cue": "land-wch"
+ },
+ {
+  "code": "WUA",
+  "iso": "UA",
+  "city": "Ukraine",
+  "cityVi": "Ukraina",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wua",
+  "flight": "SL 308",
+  "gate": "D1",
+  "color": "#937d96",
+  "cue": "land-wua"
+ },
+ {
+  "code": "WGB",
+  "iso": "GB",
+  "city": "United Kingdom",
+  "cityVi": "Vương quốc Anh",
+  "scope": "world",
+  "group": "Châu Âu",
+  "theme": "places/wgb",
+  "flight": "SL 309",
+  "gate": "E2",
+  "color": "#647587",
+  "cue": "land-wgb"
+ },
+ {
+  "code": "WAG",
+  "iso": "AG",
+  "city": "Antigua & Barbuda",
+  "cityVi": "Antigua và Barbuda",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wag",
+  "flight": "SL 310",
+  "gate": "F3",
+  "color": "#45857d",
+  "cue": "land-wag"
+ },
+ {
+  "code": "WBB",
+  "iso": "BB",
+  "city": "Barbados",
+  "cityVi": "Barbados",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wbb",
+  "flight": "SL 312",
+  "gate": "B5",
+  "color": "#937d96",
+  "cue": "land-wbb"
+ },
+ {
+  "code": "WBZ",
+  "iso": "BZ",
+  "city": "Belize",
+  "cityVi": "Belize",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wbz",
+  "flight": "SL 313",
+  "gate": "C6",
+  "color": "#647587",
+  "cue": "land-wbz"
+ },
+ {
+  "code": "WCA",
+  "iso": "CA",
+  "city": "Canada",
+  "cityVi": "Canada",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wca",
+  "flight": "SL 314",
+  "gate": "D7",
+  "color": "#45857d",
+  "cue": "land-wca"
+ },
+ {
+  "code": "WCR",
+  "iso": "CR",
+  "city": "Costa Rica",
+  "cityVi": "Costa Rica",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wcr",
+  "flight": "SL 315",
+  "gate": "E8",
+  "color": "#a37b52",
+  "cue": "land-wcr"
+ },
+ {
+  "code": "WCU",
+  "iso": "CU",
+  "city": "Cuba",
+  "cityVi": "Cuba",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wcu",
+  "flight": "SL 316",
+  "gate": "F9",
+  "color": "#937d96",
+  "cue": "land-wcu"
+ },
+ {
+  "code": "WDM",
+  "iso": "DM",
+  "city": "Dominica",
+  "cityVi": "Dominica",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wdm",
+  "flight": "SL 317",
+  "gate": "A1",
+  "color": "#647587",
+  "cue": "land-wdm"
+ },
+ {
+  "code": "WDO",
+  "iso": "DO",
+  "city": "Dominican Republic",
+  "cityVi": "Cộng hòa Dominica",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wdo",
+  "flight": "SL 318",
+  "gate": "B2",
+  "color": "#45857d",
+  "cue": "land-wdo"
+ },
+ {
+  "code": "WSV",
+  "iso": "SV",
+  "city": "El Salvador",
+  "cityVi": "El Salvador",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wsv",
+  "flight": "SL 319",
+  "gate": "C3",
+  "color": "#a37b52",
+  "cue": "land-wsv"
+ },
+ {
+  "code": "WGD",
+  "iso": "GD",
+  "city": "Grenada",
+  "cityVi": "Grenada",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wgd",
+  "flight": "SL 320",
+  "gate": "D4",
+  "color": "#937d96",
+  "cue": "land-wgd"
+ },
+ {
+  "code": "WGT",
+  "iso": "GT",
+  "city": "Guatemala",
+  "cityVi": "Guatemala",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wgt",
+  "flight": "SL 321",
+  "gate": "E5",
+  "color": "#647587",
+  "cue": "land-wgt"
+ },
+ {
+  "code": "WHT",
+  "iso": "HT",
+  "city": "Haiti",
+  "cityVi": "Haiti",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wht",
+  "flight": "SL 322",
+  "gate": "F6",
+  "color": "#45857d",
+  "cue": "land-wht"
+ },
+ {
+  "code": "WHN",
+  "iso": "HN",
+  "city": "Honduras",
+  "cityVi": "Honduras",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/whn",
+  "flight": "SL 323",
+  "gate": "A7",
+  "color": "#a37b52",
+  "cue": "land-whn"
+ },
+ {
+  "code": "WJM",
+  "iso": "JM",
+  "city": "Jamaica",
+  "cityVi": "Jamaica",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wjm",
+  "flight": "SL 324",
+  "gate": "B8",
+  "color": "#937d96",
+  "cue": "land-wjm"
+ },
+ {
+  "code": "WMX",
+  "iso": "MX",
+  "city": "Mexico",
+  "cityVi": "Mexico",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wmx",
+  "flight": "SL 325",
+  "gate": "C9",
+  "color": "#647587",
+  "cue": "land-wmx"
+ },
+ {
+  "code": "WNI",
+  "iso": "NI",
+  "city": "Nicaragua",
+  "cityVi": "Nicaragua",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wni",
+  "flight": "SL 326",
+  "gate": "D1",
+  "color": "#45857d",
+  "cue": "land-wni"
+ },
+ {
+  "code": "WPA",
+  "iso": "PA",
+  "city": "Panama",
+  "cityVi": "Panama",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wpa",
+  "flight": "SL 327",
+  "gate": "E2",
+  "color": "#a37b52",
+  "cue": "land-wpa"
+ },
+ {
+  "code": "WKN",
+  "iso": "KN",
+  "city": "St. Kitts & Nevis",
+  "cityVi": "St. Kitts và Nevis",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wkn",
+  "flight": "SL 328",
+  "gate": "F3",
+  "color": "#937d96",
+  "cue": "land-wkn"
+ },
+ {
+  "code": "WLC",
+  "iso": "LC",
+  "city": "St. Lucia",
+  "cityVi": "St. Lucia",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wlc",
+  "flight": "SL 329",
+  "gate": "A4",
+  "color": "#647587",
+  "cue": "land-wlc"
+ },
+ {
+  "code": "WVC",
+  "iso": "VC",
+  "city": "St. Vincent & Grenadines",
+  "cityVi": "St. Vincent và Grenadines",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wvc",
+  "flight": "SL 330",
+  "gate": "B5",
+  "color": "#45857d",
+  "cue": "land-wvc"
+ },
+ {
+  "code": "WTT",
+  "iso": "TT",
+  "city": "Trinidad & Tobago",
+  "cityVi": "Trinidad và Tobago",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wtt",
+  "flight": "SL 331",
+  "gate": "C6",
+  "color": "#a37b52",
+  "cue": "land-wtt"
+ },
+ {
+  "code": "WUS",
+  "iso": "US",
+  "city": "United States",
+  "cityVi": "Hoa Kỳ",
+  "scope": "world",
+  "group": "Bắc Mỹ và Caribe",
+  "theme": "places/wus",
+  "flight": "SL 332",
+  "gate": "D7",
+  "color": "#937d96",
+  "cue": "land-wus"
+ },
+ {
+  "code": "WAR",
+  "iso": "AR",
+  "city": "Argentina",
+  "cityVi": "Argentina",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/war",
+  "flight": "SL 333",
+  "gate": "E8",
+  "color": "#647587",
+  "cue": "land-war"
+ },
+ {
+  "code": "WBO",
+  "iso": "BO",
+  "city": "Bolivia",
+  "cityVi": "Bolivia",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wbo",
+  "flight": "SL 334",
+  "gate": "F9",
+  "color": "#45857d",
+  "cue": "land-wbo"
+ },
+ {
+  "code": "WBR",
+  "iso": "BR",
+  "city": "Brazil",
+  "cityVi": "Brazil",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wbr",
+  "flight": "SL 335",
+  "gate": "A1",
+  "color": "#a37b52",
+  "cue": "land-wbr"
+ },
+ {
+  "code": "WCL",
+  "iso": "CL",
+  "city": "Chile",
+  "cityVi": "Chile",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wcl",
+  "flight": "SL 336",
+  "gate": "B2",
+  "color": "#937d96",
+  "cue": "land-wcl"
+ },
+ {
+  "code": "WCO",
+  "iso": "CO",
+  "city": "Colombia",
+  "cityVi": "Colombia",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wco",
+  "flight": "SL 337",
+  "gate": "C3",
+  "color": "#647587",
+  "cue": "land-wco"
+ },
+ {
+  "code": "WEC",
+  "iso": "EC",
+  "city": "Ecuador",
+  "cityVi": "Ecuador",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wec",
+  "flight": "SL 338",
+  "gate": "D4",
+  "color": "#45857d",
+  "cue": "land-wec"
+ },
+ {
+  "code": "WGY",
+  "iso": "GY",
+  "city": "Guyana",
+  "cityVi": "Guyana",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wgy",
+  "flight": "SL 339",
+  "gate": "E5",
+  "color": "#a37b52",
+  "cue": "land-wgy"
+ },
+ {
+  "code": "WPY",
+  "iso": "PY",
+  "city": "Paraguay",
+  "cityVi": "Paraguay",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wpy",
+  "flight": "SL 340",
+  "gate": "F6",
+  "color": "#937d96",
+  "cue": "land-wpy"
+ },
+ {
+  "code": "WPE",
+  "iso": "PE",
+  "city": "Peru",
+  "cityVi": "Peru",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wpe",
+  "flight": "SL 341",
+  "gate": "A7",
+  "color": "#647587",
+  "cue": "land-wpe"
+ },
+ {
+  "code": "WSR",
+  "iso": "SR",
+  "city": "Suriname",
+  "cityVi": "Suriname",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wsr",
+  "flight": "SL 342",
+  "gate": "B8",
+  "color": "#45857d",
+  "cue": "land-wsr"
+ },
+ {
+  "code": "WUY",
+  "iso": "UY",
+  "city": "Uruguay",
+  "cityVi": "Uruguay",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wuy",
+  "flight": "SL 343",
+  "gate": "C9",
+  "color": "#a37b52",
+  "cue": "land-wuy"
+ },
+ {
+  "code": "WVE",
+  "iso": "VE",
+  "city": "Venezuela",
+  "cityVi": "Venezuela",
+  "scope": "world",
+  "group": "Nam Mỹ",
+  "theme": "places/wve",
+  "flight": "SL 344",
+  "gate": "D1",
+  "color": "#937d96",
+  "cue": "land-wve"
+ },
+ {
+  "code": "WAU",
+  "iso": "AU",
+  "city": "Australia",
+  "cityVi": "Úc",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wau",
+  "flight": "SL 345",
+  "gate": "E2",
+  "color": "#647587",
+  "cue": "land-wau"
+ },
+ {
+  "code": "WFJ",
+  "iso": "FJ",
+  "city": "Fiji",
+  "cityVi": "Fiji",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wfj",
+  "flight": "SL 346",
+  "gate": "F3",
+  "color": "#45857d",
+  "cue": "land-wfj"
+ },
+ {
+  "code": "WKI",
+  "iso": "KI",
+  "city": "Kiribati",
+  "cityVi": "Kiribati",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wki",
+  "flight": "SL 347",
+  "gate": "A4",
+  "color": "#a37b52",
+  "cue": "land-wki"
+ },
+ {
+  "code": "WMH",
+  "iso": "MH",
+  "city": "Marshall Islands",
+  "cityVi": "Quần đảo Marshall",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wmh",
+  "flight": "SL 348",
+  "gate": "B5",
+  "color": "#937d96",
+  "cue": "land-wmh"
+ },
+ {
+  "code": "WFM",
+  "iso": "FM",
+  "city": "Federated States of Micronesia",
+  "cityVi": "Liên bang Micronesia",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wfm",
+  "flight": "SL 349",
+  "gate": "C6",
+  "color": "#647587",
+  "cue": "land-wfm"
+ },
+ {
+  "code": "WNR",
+  "iso": "NR",
+  "city": "Nauru",
+  "cityVi": "Nauru",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wnr",
+  "flight": "SL 350",
+  "gate": "D7",
+  "color": "#45857d",
+  "cue": "land-wnr"
+ },
+ {
+  "code": "WNZ",
+  "iso": "NZ",
+  "city": "New Zealand",
+  "cityVi": "New Zealand",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wnz",
+  "flight": "SL 351",
+  "gate": "E8",
+  "color": "#a37b52",
+  "cue": "land-wnz"
+ },
+ {
+  "code": "WPW",
+  "iso": "PW",
+  "city": "Palau",
+  "cityVi": "Palau",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wpw",
+  "flight": "SL 352",
+  "gate": "F9",
+  "color": "#937d96",
+  "cue": "land-wpw"
+ },
+ {
+  "code": "WPG",
+  "iso": "PG",
+  "city": "Papua New Guinea",
+  "cityVi": "Papua New Guinea",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wpg",
+  "flight": "SL 353",
+  "gate": "A1",
+  "color": "#647587",
+  "cue": "land-wpg"
+ },
+ {
+  "code": "WWS",
+  "iso": "WS",
+  "city": "Samoa",
+  "cityVi": "Samoa",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wws",
+  "flight": "SL 354",
+  "gate": "B2",
+  "color": "#45857d",
+  "cue": "land-wws"
+ },
+ {
+  "code": "WSB",
+  "iso": "SB",
+  "city": "Solomon Islands",
+  "cityVi": "Quần đảo Solomon",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wsb",
+  "flight": "SL 355",
+  "gate": "C3",
+  "color": "#a37b52",
+  "cue": "land-wsb"
+ },
+ {
+  "code": "WTO",
+  "iso": "TO",
+  "city": "Tonga",
+  "cityVi": "Tonga",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wto",
+  "flight": "SL 356",
+  "gate": "D4",
+  "color": "#937d96",
+  "cue": "land-wto"
+ },
+ {
+  "code": "WTV",
+  "iso": "TV",
+  "city": "Tuvalu",
+  "cityVi": "Tuvalu",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wtv",
+  "flight": "SL 357",
+  "gate": "E5",
+  "color": "#647587",
+  "cue": "land-wtv"
+ },
+ {
+  "code": "WVU",
+  "iso": "VU",
+  "city": "Vanuatu",
+  "cityVi": "Vanuatu",
+  "scope": "world",
+  "group": "Châu Đại Dương",
+  "theme": "places/wvu",
+  "flight": "SL 358",
+  "gate": "F6",
+  "color": "#45857d",
+  "cue": "land-wvu"
+ },
+ {
+  "code": "RM01",
+  "city": "Mars",
+  "cityVi": "Sao Hỏa",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Thung lũng bụi đỏ và trạm lắp ráp robot",
+  "detailEn": "Red dust valleys and a robotic assembly station",
+  "theme": "realms/marsforge",
+  "flight": "AX 201",
+  "gate": "S1",
+  "color": "#ffc679",
+  "cue": "land-rm01"
+ },
+ {
+  "code": "RM02",
+  "city": "Titan",
+  "cityVi": "Titan",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Đài quan trắc trên bờ hồ dưới màn sương hổ phách",
+  "detailEn": "A lakeside observatory under amber haze",
+  "theme": "realms/titanmind",
+  "flight": "AX 202",
+  "gate": "S2",
+  "color": "#79ede5",
+  "cue": "land-rm02"
+ },
+ {
+  "code": "RM03",
+  "city": "Nacre",
+  "cityVi": "Hành tinh Xà Cừ",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Rừng nấm phát quang dưới hai mặt trăng",
+  "detailEn": "A luminous fungal forest beneath twin moons",
+  "theme": "realms/xenoreef",
+  "flight": "AX 203",
+  "gate": "S3",
+  "color": "#b9eedb",
+  "cue": "land-rm03"
+ },
+ {
+  "code": "RM04",
+  "city": "Europa",
+  "cityVi": "Europa",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Trạm khảo sát trên lớp băng nứt dưới Sao Mộc",
+  "detailEn": "An ice research outpost beneath Jupiter",
+  "theme": "realms/cryovault",
+  "flight": "AX 204",
+  "gate": "S4",
+  "color": "#b1edff",
+  "cue": "land-rm04"
+ },
+ {
+  "code": "RM05",
+  "city": "Jade Mirror Vale",
+  "cityVi": "Kính Ngọc Cốc",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Hồ gương và tàn tích ngọc giữa núi đá xanh",
+  "detailEn": "A mirror lake and jade ruins in the green karst",
+  "theme": "realms/jadegate",
+  "flight": "LT 205",
+  "gate": "L1",
+  "color": "#ead397",
+  "cue": "land-rm05"
+ },
+ {
+  "code": "RM06",
+  "city": "Swordwind Summit",
+  "cityVi": "Kiếm Phong Đỉnh",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Sơn môn trên rặng núi đá nhọn giữa tầng mây",
+  "detailEn": "A mountain sect above mist and stone needles",
+  "theme": "realms/swordpeak",
+  "flight": "LT 206",
+  "gate": "L2",
+  "color": "#dce9f7",
+  "cue": "land-rm06"
+ },
+ {
+  "code": "RM07",
+  "city": "Violet Cloud Sea",
+  "cityVi": "Tử Hà Vân Hải",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Đảo nổi và lầu son trên biển mây tím",
+  "detailEn": "Floating islands above a violet sea of clouds",
+  "theme": "realms/cloudsea",
+  "flight": "LT 207",
+  "gate": "L3",
+  "color": "#ffd7ab",
+  "cue": "land-rm07"
+ },
+ {
+  "code": "RM08",
+  "city": "White Crane Vale",
+  "cityVi": "Bạch Hạc Cốc",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Rừng trúc, thác treo và cầu son dưới trăng",
+  "detailEn": "Moonlit bamboo, suspended falls and a vermilion bridge",
+  "theme": "realms/cranehaven",
+  "flight": "LT 208",
+  "gate": "L4",
+  "color": "#f4d5b1",
+  "cue": "land-rm08"
+ },
+ {
+  "code": "RM09",
+  "city": "Mercury Solar Observatory",
+  "cityVi": "Đài Nhật Quang Sao Thủy",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Tháp quan trắc dát vàng trên đồng đá cháy",
+  "detailEn": "Golden solar towers above scorched stone",
+  "theme": "realms/rm09",
+  "flight": "AX 309",
+  "gate": "S9",
+  "color": "#ffc679",
+  "cue": "land-rm09"
+ },
+ {
+  "code": "RM10",
+  "city": "Venus Cloud Harbor",
+  "cityVi": "Vân Cảng Sao Kim",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Cảng khí cầu treo giữa mây hổ phách",
+  "detailEn": "An aerostat harbor in amber clouds",
+  "theme": "realms/rm10",
+  "flight": "AX 310",
+  "gate": "S10",
+  "color": "#79ede5",
+  "cue": "land-rm10"
+ },
+ {
+  "code": "RM11",
+  "city": "Earthrise Lunar Base",
+  "cityVi": "Căn cứ Địa Thăng",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Vòm kính trên Mặt Trăng nhìn về Trái Đất",
+  "detailEn": "Lunar domes beneath a rising Earth",
+  "theme": "realms/rm11",
+  "flight": "AX 311",
+  "gate": "S11",
+  "color": "#b1edff",
+  "cue": "land-rm11"
+ },
+ {
+  "code": "RM12",
+  "city": "Io Sulfur Foundry",
+  "cityVi": "Lò Lưu Huỳnh Io",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Trạm robot ven dòng dung nham lưu huỳnh",
+  "detailEn": "A robot foundry by sulfur lava flows",
+  "theme": "realms/rm12",
+  "flight": "AX 312",
+  "gate": "S12",
+  "color": "#ffc679",
+  "cue": "land-rm12"
+ },
+ {
+  "code": "RM13",
+  "city": "Europa Rift Station",
+  "cityVi": "Trạm Khe Đỏ Europa",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Trạm băng bên khe nứt đỏ dưới bóng Sao Mộc",
+  "detailEn": "Crimson ice fissures beneath Jupiter",
+  "theme": "realms/rm13",
+  "flight": "AX 313",
+  "gate": "S13",
+  "color": "#b1edff",
+  "cue": "land-rm13"
+ },
+ {
+  "code": "RM14",
+  "city": "Ganymede Observatory",
+  "cityVi": "Đài Thiên Văn Ganymede",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Đài quan trắc nằm trong lòng hố va chạm",
+  "detailEn": "A crater observatory under an indigo sky",
+  "theme": "realms/rm14",
+  "flight": "AX 314",
+  "gate": "S14",
+  "color": "#79ede5",
+  "cue": "land-rm14"
+ },
+ {
+  "code": "RM15",
+  "city": "Enceladus Geysers",
+  "cityVi": "Suối Băng Enceladus",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Cột phun băng vươn về vành Sao Thổ",
+  "detailEn": "Ice geysers reaching toward Saturn’s rings",
+  "theme": "realms/rm15",
+  "flight": "AX 315",
+  "gate": "S15",
+  "color": "#b1edff",
+  "cue": "land-rm15"
+ },
+ {
+  "code": "RM16",
+  "city": "Ceres Canyon Mine",
+  "cityVi": "Mỏ Đá Ceres",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Bến khai khoáng dưới vách đá dựng đứng",
+  "detailEn": "A mining port below sheer canyon walls",
+  "theme": "realms/rm16",
+  "flight": "AX 316",
+  "gate": "S16",
+  "color": "#ffc679",
+  "cue": "land-rm16"
+ },
+ {
+  "code": "RM17",
+  "city": "Saturn Ring City",
+  "cityVi": "Thành Vành Sao Thổ",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Thành phố quỹ đạo giữa những mảnh vành sáng",
+  "detailEn": "An orbital city among bright ring fragments",
+  "theme": "realms/rm17",
+  "flight": "AX 317",
+  "gate": "S17",
+  "color": "#79ede5",
+  "cue": "land-rm17"
+ },
+ {
+  "code": "RM18",
+  "city": "Triton Blue Bay",
+  "cityVi": "Vịnh Lam Triton",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Bờ băng có cột hơi đen hướng về Hải Vương Tinh",
+  "detailEn": "An icy coast with dark plumes beneath Neptune",
+  "theme": "realms/rm18",
+  "flight": "AX 318",
+  "gate": "S18",
+  "color": "#b9eedb",
+  "cue": "land-rm18"
+ },
+ {
+  "code": "RM19",
+  "city": "Pluto Glacier Port",
+  "cityVi": "Bến Băng Sao Diêm Vương",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Nhà ga trên sông băng nitơ màu ngà",
+  "detailEn": "A mountain station above ivory nitrogen ice",
+  "theme": "realms/rm19",
+  "flight": "AX 319",
+  "gate": "S19",
+  "color": "#b1edff",
+  "cue": "land-rm19"
+ },
+ {
+  "code": "RM20",
+  "city": "Twin Lobe Comet Outpost",
+  "cityVi": "Tiền Đồn Sao Chổi Song Thùy",
+  "scope": "stars",
+  "group": "Liên hành tinh",
+  "detailVi": "Tiền đồn giữa hai khối đá trong quầng bụi xanh",
+  "detailEn": "An outpost between two blue-lit comet lobes",
+  "theme": "realms/rm20",
+  "flight": "AX 320",
+  "gate": "S20",
+  "color": "#b9eedb",
+  "cue": "land-rm20"
+ },
+ {
+  "code": "RM21",
+  "city": "Moonmirror Lake",
+  "cityVi": "Nguyệt Kính Hồ",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Cung ngọc soi bóng bên hồ bán nguyệt",
+  "detailEn": "A jade palace reflected in a crescent lake",
+  "theme": "realms/rm21",
+  "flight": "TI 321",
+  "gate": "T21",
+  "color": "#ead397",
+  "cue": "land-rm21"
+ },
+ {
+  "code": "RM22",
+  "city": "Ember Lotus Altar",
+  "cityVi": "Hỏa Liên Đài",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Đài sen lửa trỗi dậy giữa thung lũng núi lửa",
+  "detailEn": "A fiery lotus altar in a volcanic valley",
+  "theme": "realms/rm22",
+  "flight": "TI 322",
+  "gate": "T22",
+  "color": "#ead397",
+  "cue": "land-rm22"
+ },
+ {
+  "code": "RM23",
+  "city": "Bamboo Shadow Monastery",
+  "cityVi": "Trúc Ảnh Thiền Lâm",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Thiền viện nép giữa trúc xanh và cầu dây",
+  "detailEn": "A monastery among bamboo and rope bridges",
+  "theme": "realms/rm23",
+  "flight": "TI 323",
+  "gate": "T23",
+  "color": "#f4d5b1",
+  "cue": "land-rm23"
+ },
+ {
+  "code": "RM24",
+  "city": "Thunderblade Altar",
+  "cityVi": "Lôi Minh Kiếm Đài",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Kiếm đồng cổ giữa những đỉnh núi gọi sấm",
+  "detailEn": "An ancient bronze sword altar among storm peaks",
+  "theme": "realms/rm24",
+  "flight": "TI 324",
+  "gate": "T24",
+  "color": "#dce9f7",
+  "cue": "land-rm24"
+ },
+ {
+  "code": "RM25",
+  "city": "Red Maple Sword Vale",
+  "cityVi": "Hồng Phong Kiếm Cốc",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Cầu kiếm lơ lửng giữa hẻm phong đỏ",
+  "detailEn": "A floating sword bridge in a red maple ravine",
+  "theme": "realms/rm25",
+  "flight": "TI 325",
+  "gate": "T25",
+  "color": "#dce9f7",
+  "cue": "land-rm25"
+ },
+ {
+  "code": "RM26",
+  "city": "Frostjade Sword Palace",
+  "cityVi": "Hàn Ngọc Kiếm Cung",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Cung điện lam băng giữa rừng tháp pha lê",
+  "detailEn": "A blue ice palace among crystal spires",
+  "theme": "realms/rm26",
+  "flight": "TI 326",
+  "gate": "T26",
+  "color": "#dce9f7",
+  "cue": "land-rm26"
+ },
+ {
+  "code": "RM27",
+  "city": "Cloudveil Falls",
+  "cityVi": "Thác Vân Ẩn",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Đảo tiên khuất sau màn thác mây",
+  "detailEn": "An island shrine behind a curtain of cloud",
+  "theme": "realms/rm27",
+  "flight": "TI 327",
+  "gate": "T27",
+  "color": "#ffd7ab",
+  "cue": "land-rm27"
+ },
+ {
+  "code": "RM28",
+  "city": "Golden Dawn Terraces",
+  "cityVi": "Kim Hà Thiên Giai",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Tầng thềm vàng lơ lửng trên sương sớm",
+  "detailEn": "Golden terraces floating over sunrise mist",
+  "theme": "realms/rm28",
+  "flight": "TI 328",
+  "gate": "T28",
+  "color": "#ffd7ab",
+  "cue": "land-rm28"
+ },
+ {
+  "code": "RM29",
+  "city": "Star Atlas Gate",
+  "cityVi": "Tinh Đồ Thiên Môn",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Tinh bàn trải rộng trên đỉnh núi tím",
+  "detailEn": "A star map paved into a violet summit",
+  "theme": "realms/rm29",
+  "flight": "TI 329",
+  "gate": "T29",
+  "color": "#ead397",
+  "cue": "land-rm29"
+ },
+ {
+  "code": "RM30",
+  "city": "Peach Blossom Crane Garden",
+  "cityVi": "Đào Nguyên Hạc Viên",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Đàn hạc trắng lượn quanh đào cổ thụ",
+  "detailEn": "White cranes circling an ancient peach orchard",
+  "theme": "realms/rm30",
+  "flight": "TI 330",
+  "gate": "T30",
+  "color": "#f4d5b1",
+  "cue": "land-rm30"
+ },
+ {
+  "code": "RM31",
+  "city": "Dragon Pearl Grotto",
+  "cityVi": "Long Châu Động",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Động ngầm rực ánh long châu xanh biếc",
+  "detailEn": "An underground grotto lit by turquoise dragon pearls",
+  "theme": "realms/rm31",
+  "flight": "TI 331",
+  "gate": "T31",
+  "color": "#ffd7ab",
+  "cue": "land-rm31"
+ },
+ {
+  "code": "RM32",
+  "city": "Celestial Tortoise Isle",
+  "cityVi": "Huyền Quy Tiên Đảo",
+  "scope": "immortals",
+  "group": "Tu tiên",
+  "detailVi": "Linh quy khổng lồ cõng đảo tùng và cổ miếu",
+  "detailEn": "A giant tortoise bearing cypress shrines",
+  "theme": "realms/rm32",
+  "flight": "TI 332",
+  "gate": "T32",
+  "color": "#f4d5b1",
+  "cue": "land-rm32"
+ },
+ {
+  "code": "TPE",
+  "iso": "TW",
+  "city": "Taipei",
+  "cityVi": "Đài Bắc",
+  "scope": "city",
+  "group": "Điểm đến quen thuộc",
+  "theme": "places/tpe",
+  "flight": "SL 886",
+  "gate": "B7",
+  "color": "#315834",
+  "cue": "land-tpe"
+ },
+ {
+  "code": "JFK",
+  "iso": "US",
+  "city": "New York",
+  "cityVi": "New York",
+  "scope": "city",
+  "group": "Điểm đến quen thuộc",
+  "theme": "places/jfk",
+  "flight": "SL 101",
+  "gate": "A9",
+  "color": "#202646",
+  "cue": "land-jfk"
+ },
+ {
+  "code": "HKG",
+  "iso": "HK",
+  "city": "Hong Kong",
+  "cityVi": "Hồng Kông",
+  "scope": "city",
+  "group": "Điểm đến quen thuộc",
+  "theme": "places/hkg",
+  "flight": "SL 852",
+  "gate": "B5",
+  "color": "#523855",
+  "cue": "land-hkg"
+ },
+ {
+  "code": "CUN",
+  "iso": "MX",
+  "city": "Cancún",
+  "cityVi": "Cancún",
+  "scope": "city",
+  "group": "Điểm đến quen thuộc",
+  "theme": "places/cun",
+  "flight": "SL 998",
+  "gate": "C2",
+  "color": "#643b35",
+  "cue": "land-cun"
+ }
+]

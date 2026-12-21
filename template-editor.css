@@ -1,0 +1,52 @@
+.templateLibrary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.templateLibrary h2,.templateLibrary p{margin:0}
+.templateLibrary p{margin-top:5px;color:#556965}
+#templateDialog{padding:0;border:1px solid #b1bcae;border-radius:14px;color:#193737;background:#f5f3ec;width:min(990px,95vw);height:min(900px,95vh);max-height:95vh;box-shadow:0 16px 60px #0b20275a}
+#templateDialog[open]{display:flex;flex-direction:column}
+#templateDialog::backdrop{background:#10262bcc}
+.teHeader,.teFooter{background:#fffdf6;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;border-bottom:1px solid #d3d9ce}
+.teHeader h2,.teDetail h3,.teBody h3{margin:0}
+.teBody{overflow:auto;padding:16px 20px}
+.teFooter{justify-content:flex-end;border-top:1px solid #d3d9ce;border-bottom:0}
+.teFields,.teStage{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.teStage{grid-template-columns:minmax(190px,.8fr) minmax(250px,1.3fr)}
+#templateDialog label{display:grid;gap:4px;font-size:13px;font-weight:600}
+#templateDialog select,#templateDialog input:not([type=file]),#templateDialog textarea{width:100%;border:1px solid #bfcabc;border-radius:6px;background:#fffefa;color:#1d3737;padding:8px}
+.tePreview,.teDetail{border:1px solid #d3d9ce;border-radius:10px;padding:12px;background:#fffdf7}
+.tePreview{background:#193134;color:#f3e8cd;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px}
+.tePreview label{color:#ffefce;width:100%;max-width:240px}
+#templatePreview{width:auto;height:clamp(255px,38vh,410px);aspect-ratio:9/16;display:block}
+.teDetail{display:flex;flex-direction:column;align-items:stretch;gap:7px}
+.teDetail p{margin:0;font-size:12px;line-height:1.5}
+.teDetail details summary{cursor:pointer;font-weight:600;padding:4px 0}
+.teReference,#partGrid img{background-color:#edf0e9;background-image:repeating-conic-gradient(#d6dcd3 0 25%,transparent 0 50%);background-size:14px 14px}
+.teReference{border-radius:6px;text-align:center}
+.teReference img{width:100%;height:85px;object-fit:contain;display:block}
+.teActions{display:flex;flex-wrap:wrap;gap:6px}
+.teActions button{font-size:12px}
+#teStatus{color:#315f50;min-height:1.4em}
+#partGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px;margin-top:9px}
+#partGrid button{display:grid;grid-template-rows:44px auto auto;align-content:start;text-align:left;gap:3px;padding:6px;min-width:0}
+#partGrid button[aria-pressed=true]{border:2px solid #347060;padding:5px;background:#edf4eb}
+#partGrid img{width:100%;height:44px;object-fit:contain;border-radius:3px}
+#partGrid strong{font-size:12px}
+#partGrid small{font-size:10px;color:#4b6658}
+@media(max-width:650px){.teStage,.teFields{grid-template-columns:1fr}.teBody{padding:10px}.teReference img{height:65px}}
+
+
+.templatePick{display:flex;flex-direction:column;flex:1;width:100%;padding:0;border:0;border-radius:0;background:transparent;color:inherit;text-align:left}
+.templatePick[aria-pressed=true]{background:#eaf2e8}
+.templatePick:focus-visible{outline-offset:-3px}
+.customSpace .spaceCopy{width:100%;overflow-wrap:anywhere}
+.customSpace .changedParts{display:flex;gap:4px;margin-top:3px}
+#spaceGrid .changedParts img{width:34px;height:28px;object-fit:contain;background:#e9eee7;border-radius:3px}
+.templateCardActions{display:flex;gap:6px;padding:8px 10px;border-top:1px solid #d9dfd5}
+.templateCardActions button{font-size:12px;padding:5px 10px}
+.templateCardActions button:last-child{margin-left:auto;color:#833b2e}
+.deleteTemplateDialog{color:#203839;background:#fffdf6;border:1px solid #bfcac0;border-radius:12px;padding:20px;max-width:min(420px,90vw);overflow-wrap:anywhere}
+.deleteTemplateDialog::backdrop{background:#13282a99}
+.deleteTemplateDialog h2{margin:0;font-size:19px}
+.deleteTemplateDialog form div{display:flex;justify-content:flex-end;gap:8px}
+#confirmDelete{background:#873c31;color:white}
+
+.teFields .sharedStyle{grid-column:1/-1}.sharedStyle textarea{resize:vertical;min-height:46px}

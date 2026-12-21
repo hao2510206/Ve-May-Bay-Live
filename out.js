@@ -1,0 +1,1 @@
+const scene=new GateScene(document.querySelector('canvas'));gate.on('state',s=>scene.update(s));gate.on('config',c=>scene.c=c);gate.call('init').then(v=>{scene.lines=v.lines;scene.c=v.config;scene.update(v.state);});

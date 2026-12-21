@@ -1,0 +1,3894 @@
+[
+ {
+  "id": "cue00",
+  "key": "economy",
+  "en": "Welcome aboard. Please take your seat.",
+  "vi": "Chào mừng quý khách lên máy bay. Mời quý khách về chỗ ngồi.",
+  "start": 225.54,
+  "end": 227.84
+ },
+ {
+  "id": "cue01",
+  "key": "economy",
+  "en": "Ticket checked. You are all set for the flight.",
+  "vi": "Vé đã được kiểm tra. Quý khách đã sẵn sàng cho chuyến bay.",
+  "start": 46.28,
+  "end": 48.68
+ },
+ {
+  "id": "cue02",
+  "key": "return",
+  "en": "A familiar face! It’s a pleasure to welcome you back on board.",
+  "vi": "Lại gặp người quen rồi! Rất vui được đón quý khách trở lại.",
+  "start": 56.28,
+  "end": 59.76
+ },
+ {
+  "id": "cue03",
+  "key": "business",
+  "en": "Business boarding, step forward.",
+  "vi": "Mời hành khách hạng thương gia tiến lên quầy.",
+  "start": 22.48,
+  "end": 24.64
+ },
+ {
+  "id": "cue04",
+  "key": "business",
+  "en": "Your business seat is ready.",
+  "vi": "Ghế thương gia của quý khách đã sẵn sàng.",
+  "start": 35.48,
+  "end": 36.92
+ },
+ {
+  "id": "cue05",
+  "key": "business",
+  "en": "Business class, right this way.",
+  "vi": "Hành khách thương gia, xin mời đi lối này.",
+  "start": 38.08,
+  "end": 40.64
+ },
+ {
+  "id": "cue06",
+  "key": "balloons",
+  "en": "We have a balloon parade at the gate.",
+  "vi": "Đoàn bóng bay đang diễu hành ngay cửa khởi hành!",
+  "start": 30.76,
+  "end": 32.48
+ },
+ {
+  "id": "cue07",
+  "key": "balloons",
+  "en": "Look up! The balloons are filling the terminal.",
+  "vi": "Nhìn lên nào! Bóng bay đang phủ kín nhà ga.",
+  "start": 114.2,
+  "end": 116.56
+ },
+ {
+  "id": "cue08",
+  "key": "balloons",
+  "en": "There go the balloons. Look above the departure board.",
+  "vi": "Bóng bay lên rồi! Nhìn phía trên bảng khởi hành kìa.",
+  "start": 148.24,
+  "end": 151.22
+ },
+ {
+  "id": "cue09",
+  "key": "paper",
+  "en": "Your paper squadron is ready.",
+  "vi": "Phi đội máy bay giấy của bạn đã sẵn sàng.",
+  "start": 3.18,
+  "end": 5.34
+ },
+ {
+  "id": "cue10",
+  "key": "paper",
+  "en": "Paper planes cleared for takeoff.",
+  "vi": "Máy bay giấy đã được phép cất cánh.",
+  "start": 40.64,
+  "end": 42.68
+ },
+ {
+  "id": "cue11",
+  "key": "paper",
+  "en": "Here come your paper planes.",
+  "vi": "Máy bay giấy của bạn tới rồi đây!",
+  "start": 118.88,
+  "end": 120.4
+ },
+ {
+  "id": "cue12",
+  "key": "gold",
+  "en": "Look at that shine! One golden ticket from the gate desk.",
+  "vi": "Lấp lánh chưa kìa! Một tấm vé vàng vừa được trao tại quầy.",
+  "start": 92.72,
+  "end": 96.38
+ },
+ {
+  "id": "cue13",
+  "key": "gold",
+  "en": "A golden boarding pass just for you. Welcome aboard.",
+  "vi": "Một thẻ lên máy bay dát vàng dành riêng cho bạn. Chào mừng lên chuyến bay!",
+  "start": 129.52,
+  "end": 132.66
+ },
+ {
+  "id": "cue14",
+  "key": "gold",
+  "en": "Fresh from the printer, your golden pass is ready.",
+  "vi": "Vé vàng vừa in xong, mời bạn nhận vé!",
+  "start": 195.46,
+  "end": 198.4
+ },
+ {
+  "id": "cue15",
+  "key": "motorcade",
+  "en": "Your car is here. Follow the red carpet to the runway.",
+  "vi": "Xe riêng của bạn đã đến. Xin mời theo thảm đỏ ra đường băng.",
+  "start": 289.84,
+  "end": 293.06
+ },
+ {
+  "id": "cue16",
+  "key": "last",
+  "en": "Final boarding call.",
+  "vi": "Thông báo cuối cùng, mời quý khách lên máy bay.",
+  "start": 34.14,
+  "end": 35.48
+ },
+ {
+  "id": "cue17",
+  "key": "takeoff",
+  "en": "Cabin crew, prepare for takeoff.",
+  "vi": "Tiếp viên xin chuẩn bị cất cánh.",
+  "start": 59.76,
+  "end": 62.12
+ },
+ {
+  "id": "cue18",
+  "key": "takeoff",
+  "en": "Cabin secure. We are cleared for takeoff.",
+  "vi": "Khoang khách đã an toàn. Chúng ta được phép cất cánh.",
+  "start": 245.16,
+  "end": 248.06
+ },
+ {
+  "id": "cue19",
+  "key": "cruise",
+  "en": "Enjoy the flight.",
+  "vi": "Chúc quý khách có một chuyến bay vui vẻ.",
+  "start": 62.12,
+  "end": 63.52
+ },
+ {
+  "id": "cue23",
+  "key": "star",
+  "en": "A trail of stars is lighting up the terminal.",
+  "vi": "Một dải sao đang thắp sáng nhà ga!",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue24",
+  "key": "confetti",
+  "en": "A confetti celebration at the gate!",
+  "vi": "Pháo giấy tung bay khắp cửa khởi hành!",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue25",
+  "key": "jet",
+  "en": "Your private jet is ready for departure.",
+  "vi": "Chuyên cơ của quý khách đã sẵn sàng khởi hành.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue26",
+  "key": "fireworks",
+  "en": "Fireworks over the runway!",
+  "vi": "Pháo hoa rực sáng trên đường băng!",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue27",
+  "key": "follow",
+  "en": "Thanks for the follow!",
+  "vi": "Cảm ơn bạn đã theo dõi!",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue28",
+  "key": "club",
+  "en": "Welcome to the flight club.",
+  "vi": "Chào mừng bạn đến với câu lạc bộ hàng không.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn01",
+  "key": "VN01",
+  "arrival": true,
+  "en": "Welcome to Hanoi. Please make your way to the exit. Enjoy your visit to Hoan Kiem Lake.",
+  "vi": "Chúng ta đã đến Hà Nội. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Hồ Gươm.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn02",
+  "key": "VN02",
+  "arrival": true,
+  "en": "Welcome to Hai Phong. Please make your way to the exit. Enjoy your visit to the Cat Ba islands.",
+  "vi": "Chúng ta đã đến Hải Phòng. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm quần đảo Cát Bà.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn03",
+  "key": "VN03",
+  "arrival": true,
+  "en": "Welcome to Hue. Please make your way to the exit. Enjoy your visit to the Imperial City.",
+  "vi": "Chúng ta đã đến Huế. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Ngọ Môn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn04",
+  "key": "VN04",
+  "arrival": true,
+  "en": "Welcome to Da Nang. Please make your way to the exit. Enjoy your visit to Dragon Bridge.",
+  "vi": "Chúng ta đã đến Đà Nẵng. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm cầu Rồng.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn05",
+  "key": "VN05",
+  "arrival": true,
+  "en": "Welcome to Ho Chi Minh City. Please make your way to the exit. Enjoy your visit to Ben Thanh Market.",
+  "vi": "Chúng ta đã đến Thành phố Hồ Chí Minh. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm chợ Bến Thành.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn06",
+  "key": "VN06",
+  "arrival": true,
+  "en": "Welcome to Can Tho. Please make your way to the exit. Enjoy your visit to Cai Rang Floating Market.",
+  "vi": "Chúng ta đã đến Cần Thơ. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm chợ nổi Cái Răng.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn07",
+  "key": "VN07",
+  "arrival": true,
+  "en": "Welcome to Cao Bang. Please make your way to the exit. Enjoy your visit to Ban Gioc Falls.",
+  "vi": "Chúng ta đã đến Cao Bằng. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm thác Bản Giốc.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn08",
+  "key": "VN08",
+  "arrival": true,
+  "en": "Welcome to Dien Bien. Please make your way to the exit. Enjoy your visit to the Muong Thanh valley.",
+  "vi": "Chúng ta đã đến Điện Biên. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm cánh đồng Mường Thanh.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn09",
+  "key": "VN09",
+  "arrival": true,
+  "en": "Welcome to Ha Tinh. Please make your way to the exit. Enjoy your visit to Ke Go Lake.",
+  "vi": "Chúng ta đã đến Hà Tĩnh. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm hồ Kẻ Gỗ.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn10",
+  "key": "VN10",
+  "arrival": true,
+  "en": "Welcome to Lai Chau. Please make your way to the exit. Enjoy your visit to O Quy Ho Pass.",
+  "vi": "Chúng ta đã đến Lai Châu. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đèo Ô Quy Hồ.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn11",
+  "key": "VN11",
+  "arrival": true,
+  "en": "Welcome to Lang Son. Please make your way to the exit. Enjoy your visit to Mau Son Mountain.",
+  "vi": "Chúng ta đã đến Lạng Sơn. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm núi Mẫu Sơn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn12",
+  "key": "VN12",
+  "arrival": true,
+  "en": "Welcome to Nghe An. Please make your way to the exit. Enjoy your visit to Sen Village.",
+  "vi": "Chúng ta đã đến Nghệ An. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm làng Sen.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn13",
+  "key": "VN13",
+  "arrival": true,
+  "en": "Welcome to Quang Ninh. Please make your way to the exit. Enjoy your visit to Yen Tu Mountain.",
+  "vi": "Chúng ta đã đến Quảng Ninh. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm núi Yên Tử.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn14",
+  "key": "VN14",
+  "arrival": true,
+  "en": "Welcome to Thanh Hoa. Please make your way to the exit. Enjoy your visit to the Ho Dynasty Citadel.",
+  "vi": "Chúng ta đã đến Thanh Hóa. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm thành nhà Hồ.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn15",
+  "key": "VN15",
+  "arrival": true,
+  "en": "Welcome to Son La. Please make your way to the exit. Enjoy your visit to the Moc Chau tea hills.",
+  "vi": "Chúng ta đã đến Sơn La. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đồi chè Mộc Châu.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn16",
+  "key": "VN16",
+  "arrival": true,
+  "en": "Welcome to Tuyen Quang. Please make your way to the exit. Enjoy your visit to Tan Trao.",
+  "vi": "Chúng ta đã đến Tuyên Quang. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm cây đa Tân Trào.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn17",
+  "key": "VN17",
+  "arrival": true,
+  "en": "Welcome to Lao Cai. Please make your way to the exit. Enjoy your visit to the Sa Pa rice terraces.",
+  "vi": "Chúng ta đã đến Lào Cai. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm ruộng bậc thang Sa Pa.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn18",
+  "key": "VN18",
+  "arrival": true,
+  "en": "Welcome to Thai Nguyen. Please make your way to the exit. Enjoy your visit to the Tan Cuong tea hills.",
+  "vi": "Chúng ta đã đến Thái Nguyên. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đồi chè Tân Cương.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn19",
+  "key": "VN19",
+  "arrival": true,
+  "en": "Welcome to Phu Tho. Please make your way to the exit. Enjoy your visit to the Hung Kings Temple.",
+  "vi": "Chúng ta đã đến Phú Thọ. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đền Hùng.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn20",
+  "key": "VN20",
+  "arrival": true,
+  "en": "Welcome to Bac Ninh. Please make your way to the exit. Enjoy your visit to the Lim Festival.",
+  "vi": "Chúng ta đã đến Bắc Ninh. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm hội Lim.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn21",
+  "key": "VN21",
+  "arrival": true,
+  "en": "Welcome to Hung Yen. Please make your way to the exit. Enjoy your visit to Pho Hien.",
+  "vi": "Chúng ta đã đến Hưng Yên. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Phố Hiến.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn22",
+  "key": "VN22",
+  "arrival": true,
+  "en": "Welcome to Ninh Binh. Please make your way to the exit. Enjoy your visit to Trang An.",
+  "vi": "Chúng ta đã đến Ninh Bình. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Tràng An.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn23",
+  "key": "VN23",
+  "arrival": true,
+  "en": "Welcome to Quang Tri. Please make your way to the exit. Enjoy your visit to Hien Luong Bridge.",
+  "vi": "Chúng ta đã đến Quảng Trị. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm cầu Hiền Lương.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn24",
+  "key": "VN24",
+  "arrival": true,
+  "en": "Welcome to Quang Ngai. Please make your way to the exit. Enjoy your visit to Ly Son Island.",
+  "vi": "Chúng ta đã đến Quảng Ngãi. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đảo Lý Sơn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn25",
+  "key": "VN25",
+  "arrival": true,
+  "en": "Welcome to Gia Lai. Please make your way to the exit. Enjoy your visit to Bien Ho Lake.",
+  "vi": "Chúng ta đã đến Gia Lai. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Biển Hồ.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn26",
+  "key": "VN26",
+  "arrival": true,
+  "en": "Welcome to Khanh Hoa. Please make your way to the exit. Enjoy your visit to the Po Nagar towers.",
+  "vi": "Chúng ta đã đến Khánh Hòa. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm tháp Bà Ponagar.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn27",
+  "key": "VN27",
+  "arrival": true,
+  "en": "Welcome to Lam Dong. Please make your way to the exit. Enjoy your visit to Da Lat railway station.",
+  "vi": "Chúng ta đã đến Lâm Đồng. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm ga Đà Lạt.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn28",
+  "key": "VN28",
+  "arrival": true,
+  "en": "Welcome to Dak Lak. Please make your way to the exit. Enjoy your visit to Lak Lake.",
+  "vi": "Chúng ta đã đến Đắk Lắk. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm hồ Lắk.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn29",
+  "key": "VN29",
+  "arrival": true,
+  "en": "Welcome to Dong Nai. Please make your way to the exit. Enjoy your visit to Cat Tien forest.",
+  "vi": "Chúng ta đã đến Đồng Nai. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm rừng Cát Tiên.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn30",
+  "key": "VN30",
+  "arrival": true,
+  "en": "Welcome to Tay Ninh. Please make your way to the exit. Enjoy your visit to Ba Den Mountain.",
+  "vi": "Chúng ta đã đến Tây Ninh. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm núi Bà Đen.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn31",
+  "key": "VN31",
+  "arrival": true,
+  "en": "Welcome to Vinh Long. Please make your way to the exit. Enjoy your visit to the Mang Thit brick kilns.",
+  "vi": "Chúng ta đã đến Vĩnh Long. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm làng gạch Mang Thít.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn32",
+  "key": "VN32",
+  "arrival": true,
+  "en": "Welcome to Dong Thap. Please make your way to the exit. Enjoy your visit to the Thap Muoi lotus fields.",
+  "vi": "Chúng ta đã đến Đồng Tháp. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đồng sen Tháp Mười.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn33",
+  "key": "VN33",
+  "arrival": true,
+  "en": "Welcome to Ca Mau. Please make your way to the exit. Enjoy your visit to Dat Mui Cape.",
+  "vi": "Chúng ta đã đến Cà Mau. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Đất Mũi.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn34",
+  "key": "VN34",
+  "arrival": true,
+  "en": "Welcome to An Giang. Please make your way to the exit. Enjoy your visit to Tra Su Forest.",
+  "vi": "Chúng ta đã đến An Giang. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm rừng tràm Trà Sư.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn35",
+  "key": "VN35",
+  "arrival": true,
+  "en": "Welcome to Ha Giang. Please make your way to the exit. Enjoy your visit to Ma Pi Leng Pass.",
+  "vi": "Chúng ta đã đến Hà Giang. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đèo Mã Pí Lèng.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn36",
+  "key": "VN36",
+  "arrival": true,
+  "en": "Welcome to Yen Bai. Please make your way to the exit. Enjoy your visit to the Mu Cang Chai terraces.",
+  "vi": "Chúng ta đã đến Yên Bái. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm ruộng bậc thang Mù Cang Chải.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn37",
+  "key": "VN37",
+  "arrival": true,
+  "en": "Welcome to Bac Kan. Please make your way to the exit. Enjoy your visit to Ba Be Lake.",
+  "vi": "Chúng ta đã đến Bắc Kạn. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm hồ Ba Bể.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn38",
+  "key": "VN38",
+  "arrival": true,
+  "en": "Welcome to Vinh Phuc. Please make your way to the exit. Enjoy your visit to Tam Dao.",
+  "vi": "Chúng ta đã đến Vĩnh Phúc. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Tam Đảo.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn39",
+  "key": "VN39",
+  "arrival": true,
+  "en": "Welcome to Hoa Binh. Please make your way to the exit. Enjoy your visit to the Mai Chau valley.",
+  "vi": "Chúng ta đã đến Hòa Bình. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm thung lũng Mai Châu.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn40",
+  "key": "VN40",
+  "arrival": true,
+  "en": "Welcome to Bac Giang. Please make your way to the exit. Enjoy your visit to the Luc Ngan lychee orchards.",
+  "vi": "Chúng ta đã đến Bắc Giang. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm vườn vải Lục Ngạn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn41",
+  "key": "VN41",
+  "arrival": true,
+  "en": "Welcome to Thai Binh. Please make your way to the exit. Enjoy your visit to Keo Pagoda.",
+  "vi": "Chúng ta đã đến Thái Bình. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm chùa Keo.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn42",
+  "key": "VN42",
+  "arrival": true,
+  "en": "Welcome to Hai Duong. Please make your way to the exit. Enjoy your visit to Con Son.",
+  "vi": "Chúng ta đã đến Hải Dương. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Côn Sơn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn43",
+  "key": "VN43",
+  "arrival": true,
+  "en": "Welcome to Ha Nam. Please make your way to the exit. Enjoy your visit to Tam Chuc Pagoda.",
+  "vi": "Chúng ta đã đến Hà Nam. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm chùa Tam Chúc.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn44",
+  "key": "VN44",
+  "arrival": true,
+  "en": "Welcome to Nam Dinh. Please make your way to the exit. Enjoy your visit to Pho Minh Tower.",
+  "vi": "Chúng ta đã đến Nam Định. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm tháp Phổ Minh.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn45",
+  "key": "VN45",
+  "arrival": true,
+  "en": "Welcome to Quang Binh. Please make your way to the exit. Enjoy your visit to Phong Nha.",
+  "vi": "Chúng ta đã đến Quảng Bình. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Phong Nha.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn46",
+  "key": "VN46",
+  "arrival": true,
+  "en": "Welcome to Quang Nam. Please make your way to the exit. Enjoy your visit to Hoi An Ancient Town.",
+  "vi": "Chúng ta đã đến Quảng Nam. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm phố cổ Hội An.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn47",
+  "key": "VN47",
+  "arrival": true,
+  "en": "Welcome to Kon Tum. Please make your way to the exit. Enjoy your visit to the Kon Klor communal house.",
+  "vi": "Chúng ta đã đến Kon Tum. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm nhà rông Kon Klor.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn48",
+  "key": "VN48",
+  "arrival": true,
+  "en": "Welcome to Binh Dinh. Please make your way to the exit. Enjoy your visit to Eo Gio.",
+  "vi": "Chúng ta đã đến Bình Định. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Eo Gió.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn49",
+  "key": "VN49",
+  "arrival": true,
+  "en": "Welcome to Ninh Thuan. Please make your way to the exit. Enjoy your visit to the Po Klong Garai towers.",
+  "vi": "Chúng ta đã đến Ninh Thuận. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm tháp Po Klong Garai.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn50",
+  "key": "VN50",
+  "arrival": true,
+  "en": "Welcome to Binh Thuan. Please make your way to the exit. Enjoy your visit to the Mui Ne dunes.",
+  "vi": "Chúng ta đã đến Bình Thuận. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đồi cát Mũi Né.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn51",
+  "key": "VN51",
+  "arrival": true,
+  "en": "Welcome to Dak Nong. Please make your way to the exit. Enjoy your visit to Ta Dung Lake.",
+  "vi": "Chúng ta đã đến Đắk Nông. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Tà Đùng.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn52",
+  "key": "VN52",
+  "arrival": true,
+  "en": "Welcome to Phu Yen. Please make your way to the exit. Enjoy your visit to Ganh Da Dia.",
+  "vi": "Chúng ta đã đến Phú Yên. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm Gành Đá Đĩa.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn53",
+  "key": "VN53",
+  "arrival": true,
+  "en": "Welcome to Binh Duong. Please make your way to the exit. Enjoy your visit to Lai Thieu pottery village.",
+  "vi": "Chúng ta đã đến Bình Dương. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm làng gốm Lái Thiêu.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn54",
+  "key": "VN54",
+  "arrival": true,
+  "en": "Welcome to Ba Ria – Vung Tau. Please make your way to the exit. Enjoy your visit to Vung Tau lighthouse.",
+  "vi": "Chúng ta đã đến Bà Rịa – Vũng Tàu. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm hải đăng Vũng Tàu.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn55",
+  "key": "VN55",
+  "arrival": true,
+  "en": "Welcome to Binh Phuoc. Please make your way to the exit. Enjoy your visit to the cashew orchards.",
+  "vi": "Chúng ta đã đến Bình Phước. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm vườn điều.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn56",
+  "key": "VN56",
+  "arrival": true,
+  "en": "Welcome to Long An. Please make your way to the exit. Enjoy your visit to Tan Lap floating village.",
+  "vi": "Chúng ta đã đến Long An. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm làng nổi Tân Lập.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn57",
+  "key": "VN57",
+  "arrival": true,
+  "en": "Welcome to Ben Tre. Please make your way to the exit. Enjoy your visit to the coconut groves.",
+  "vi": "Chúng ta đã đến Bến Tre. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm xứ dừa.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn58",
+  "key": "VN58",
+  "arrival": true,
+  "en": "Welcome to Tra Vinh. Please make your way to the exit. Enjoy your visit to Ang Pagoda.",
+  "vi": "Chúng ta đã đến Trà Vinh. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm chùa Âng.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn59",
+  "key": "VN59",
+  "arrival": true,
+  "en": "Welcome to Tien Giang. Please make your way to the exit. Enjoy your visit to Thoi Son Island.",
+  "vi": "Chúng ta đã đến Tiền Giang. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm cù lao Thới Sơn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn60",
+  "key": "VN60",
+  "arrival": true,
+  "en": "Welcome to Soc Trang. Please make your way to the exit. Enjoy your visit to Bat Pagoda.",
+  "vi": "Chúng ta đã đến Sóc Trăng. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm chùa Dơi.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn61",
+  "key": "VN61",
+  "arrival": true,
+  "en": "Welcome to Hau Giang. Please make your way to the exit. Enjoy your visit to the Xa No Canal.",
+  "vi": "Chúng ta đã đến Hậu Giang. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm kênh xáng Xà No.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn62",
+  "key": "VN62",
+  "arrival": true,
+  "en": "Welcome to Bac Lieu. Please make your way to the exit. Enjoy your visit to the coastal wind farm.",
+  "vi": "Chúng ta đã đến Bạc Liêu. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm cánh đồng điện gió.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-vn63",
+  "key": "VN63",
+  "arrival": true,
+  "en": "Welcome to Kien Giang. Please make your way to the exit. Enjoy your visit to Phu Quoc Island.",
+  "vi": "Chúng ta đã đến Kiên Giang. Mời quý khách xuống máy bay. Chúc quý khách có dịp ghé thăm đảo Phú Quốc.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-waf",
+  "key": "WAF",
+  "arrival": true,
+  "en": "We have arrived in Afghanistan. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Afghanistan. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wam",
+  "key": "WAM",
+  "arrival": true,
+  "en": "Welcome to Armenia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Armenia. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-waz",
+  "key": "WAZ",
+  "arrival": true,
+  "en": "We have landed in Azerbaijan. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Azerbaijan. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbh",
+  "key": "WBH",
+  "arrival": true,
+  "en": "We have arrived in Bahrain. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Bahrain. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbd",
+  "key": "WBD",
+  "arrival": true,
+  "en": "Welcome to Bangladesh. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Bangladesh. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbt",
+  "key": "WBT",
+  "arrival": true,
+  "en": "We have landed in Bhutan. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Bhutan. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbn",
+  "key": "WBN",
+  "arrival": true,
+  "en": "We have arrived in Brunei. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Brunei. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wkh",
+  "key": "WKH",
+  "arrival": true,
+  "en": "Welcome to Cambodia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Campuchia. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcn",
+  "key": "WCN",
+  "arrival": true,
+  "en": "We have landed in China. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Trung Quốc. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcy",
+  "key": "WCY",
+  "arrival": true,
+  "en": "We have arrived in Cyprus. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Síp. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wge",
+  "key": "WGE",
+  "arrival": true,
+  "en": "Welcome to Georgia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Georgia. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-win",
+  "key": "WIN",
+  "arrival": true,
+  "en": "We have landed in India. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Ấn Độ. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wid",
+  "key": "WID",
+  "arrival": true,
+  "en": "We have arrived in Indonesia. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Indonesia. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wir",
+  "key": "WIR",
+  "arrival": true,
+  "en": "Welcome to Iran. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Iran. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wiq",
+  "key": "WIQ",
+  "arrival": true,
+  "en": "We have landed in Iraq. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Iraq. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wil",
+  "key": "WIL",
+  "arrival": true,
+  "en": "We have arrived in Israel. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Israel. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wjp",
+  "key": "WJP",
+  "arrival": true,
+  "en": "Welcome to Japan. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Nhật Bản. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wjo",
+  "key": "WJO",
+  "arrival": true,
+  "en": "We have landed in Jordan. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Jordan. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wkz",
+  "key": "WKZ",
+  "arrival": true,
+  "en": "We have arrived in Kazakhstan. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Kazakhstan. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wkw",
+  "key": "WKW",
+  "arrival": true,
+  "en": "Welcome to Kuwait. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Kuwait. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wkg",
+  "key": "WKG",
+  "arrival": true,
+  "en": "We have landed in Kyrgyzstan. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Kyrgyzstan. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wla",
+  "key": "WLA",
+  "arrival": true,
+  "en": "We have arrived in Laos. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Lào. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wlb",
+  "key": "WLB",
+  "arrival": true,
+  "en": "Welcome to Lebanon. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Li-băng. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmy",
+  "key": "WMY",
+  "arrival": true,
+  "en": "We have landed in Malaysia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Malaysia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmv",
+  "key": "WMV",
+  "arrival": true,
+  "en": "We have arrived in the Maldives. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Maldives. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmn",
+  "key": "WMN",
+  "arrival": true,
+  "en": "Welcome to Mongolia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Mông Cổ. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmm",
+  "key": "WMM",
+  "arrival": true,
+  "en": "We have landed in Myanmar (Burma). Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Myanmar (Miến Điện). Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wnp",
+  "key": "WNP",
+  "arrival": true,
+  "en": "We have arrived in Nepal. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Nepal. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wkp",
+  "key": "WKP",
+  "arrival": true,
+  "en": "Welcome to North Korea. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Triều Tiên. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wom",
+  "key": "WOM",
+  "arrival": true,
+  "en": "We have landed in Oman. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Oman. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wpk",
+  "key": "WPK",
+  "arrival": true,
+  "en": "We have arrived in Pakistan. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Pakistan. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wps",
+  "key": "WPS",
+  "arrival": true,
+  "en": "Welcome to Palestine. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Palestine. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wph",
+  "key": "WPH",
+  "arrival": true,
+  "en": "We have landed in the Philippines. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Philippines. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wqa",
+  "key": "WQA",
+  "arrival": true,
+  "en": "We have arrived in Qatar. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Qatar. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsa",
+  "key": "WSA",
+  "arrival": true,
+  "en": "Welcome to Saudi Arabia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Ả Rập Xê-út. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue20",
+  "key": "SIN",
+  "arrival": true,
+  "en": "We have landed in Singapore. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Singapore. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wkr",
+  "key": "WKR",
+  "arrival": true,
+  "en": "We have arrived in South Korea. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Hàn Quốc. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wlk",
+  "key": "WLK",
+  "arrival": true,
+  "en": "Welcome to Sri Lanka. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Sri Lanka. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsy",
+  "key": "WSY",
+  "arrival": true,
+  "en": "We have landed in Syria. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Syria. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtj",
+  "key": "WTJ",
+  "arrival": true,
+  "en": "We have arrived in Tajikistan. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Tajikistan. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wth",
+  "key": "WTH",
+  "arrival": true,
+  "en": "Welcome to Thailand. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Thái Lan. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtl",
+  "key": "WTL",
+  "arrival": true,
+  "en": "We have landed in Timor-Leste. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Timor-Leste. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtr",
+  "key": "WTR",
+  "arrival": true,
+  "en": "We have arrived in Türkiye. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Thổ Nhĩ Kỳ. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtm",
+  "key": "WTM",
+  "arrival": true,
+  "en": "Welcome to Turkmenistan. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Turkmenistan. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wae",
+  "key": "WAE",
+  "arrival": true,
+  "en": "We have landed in the United Arab Emirates. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Các Tiểu vương quốc Ả Rập Thống nhất. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wuz",
+  "key": "WUZ",
+  "arrival": true,
+  "en": "We have arrived in Uzbekistan. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Uzbekistan. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wvn",
+  "key": "WVN",
+  "arrival": true,
+  "en": "Welcome to Vietnam. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Việt Nam. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wye",
+  "key": "WYE",
+  "arrival": true,
+  "en": "We have landed in Yemen. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Yemen. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wdz",
+  "key": "WDZ",
+  "arrival": true,
+  "en": "We have arrived in Algeria. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Algeria. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wao",
+  "key": "WAO",
+  "arrival": true,
+  "en": "Welcome to Angola. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Angola. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbj",
+  "key": "WBJ",
+  "arrival": true,
+  "en": "We have landed in Benin. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Benin. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbw",
+  "key": "WBW",
+  "arrival": true,
+  "en": "We have arrived in Botswana. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Botswana. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbf",
+  "key": "WBF",
+  "arrival": true,
+  "en": "Welcome to Burkina Faso. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Burkina Faso. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbi",
+  "key": "WBI",
+  "arrival": true,
+  "en": "We have landed in Burundi. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Burundi. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcv",
+  "key": "WCV",
+  "arrival": true,
+  "en": "We have arrived in Cape Verde. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Cape Verde. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcm",
+  "key": "WCM",
+  "arrival": true,
+  "en": "Welcome to Cameroon. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Cameroon. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcf",
+  "key": "WCF",
+  "arrival": true,
+  "en": "We have landed in the Central African Republic. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Cộng hòa Trung Phi. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtd",
+  "key": "WTD",
+  "arrival": true,
+  "en": "We have arrived in Chad. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Chad. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wkm",
+  "key": "WKM",
+  "arrival": true,
+  "en": "Welcome to Comoros. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Comoros. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcg",
+  "key": "WCG",
+  "arrival": true,
+  "en": "We have landed in the Republic of the Congo. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Cộng hòa Congo. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcd",
+  "key": "WCD",
+  "arrival": true,
+  "en": "We have arrived in the Democratic Republic of the Congo. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Cộng hòa Dân chủ Congo. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wci",
+  "key": "WCI",
+  "arrival": true,
+  "en": "Welcome to Côte d’Ivoire. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Bờ Biển Ngà. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wdj",
+  "key": "WDJ",
+  "arrival": true,
+  "en": "We have landed in Djibouti. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Djibouti. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-weg",
+  "key": "WEG",
+  "arrival": true,
+  "en": "We have arrived in Egypt. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Ai Cập. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgq",
+  "key": "WGQ",
+  "arrival": true,
+  "en": "Welcome to Equatorial Guinea. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Guinea Xích Đạo. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wer",
+  "key": "WER",
+  "arrival": true,
+  "en": "We have landed in Eritrea. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Eritrea. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsz",
+  "key": "WSZ",
+  "arrival": true,
+  "en": "We have arrived in Eswatini. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Eswatini. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wet",
+  "key": "WET",
+  "arrival": true,
+  "en": "Welcome to Ethiopia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Ethiopia. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wga",
+  "key": "WGA",
+  "arrival": true,
+  "en": "We have landed in Gabon. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Gabon. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgm",
+  "key": "WGM",
+  "arrival": true,
+  "en": "We have arrived in the Gambia. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Gambia. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgh",
+  "key": "WGH",
+  "arrival": true,
+  "en": "Welcome to Ghana. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Ghana. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgn",
+  "key": "WGN",
+  "arrival": true,
+  "en": "We have landed in Guinea. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Guinea. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgw",
+  "key": "WGW",
+  "arrival": true,
+  "en": "We have arrived in Guinea-Bissau. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Guinea-Bissau. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wke",
+  "key": "WKE",
+  "arrival": true,
+  "en": "Welcome to Kenya. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Kenya. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wls",
+  "key": "WLS",
+  "arrival": true,
+  "en": "We have landed in Lesotho. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Lesotho. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wlr",
+  "key": "WLR",
+  "arrival": true,
+  "en": "We have arrived in Liberia. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Liberia. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wly",
+  "key": "WLY",
+  "arrival": true,
+  "en": "Welcome to Libya. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Libya. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmg",
+  "key": "WMG",
+  "arrival": true,
+  "en": "We have landed in Madagascar. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Madagascar. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmw",
+  "key": "WMW",
+  "arrival": true,
+  "en": "We have arrived in Malawi. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Malawi. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wml",
+  "key": "WML",
+  "arrival": true,
+  "en": "Welcome to Mali. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Mali. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmr",
+  "key": "WMR",
+  "arrival": true,
+  "en": "We have landed in Mauritania. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Mauritania. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmu",
+  "key": "WMU",
+  "arrival": true,
+  "en": "We have arrived in Mauritius. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Mauritius. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wma",
+  "key": "WMA",
+  "arrival": true,
+  "en": "Welcome to Morocco. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Ma-rốc. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmz",
+  "key": "WMZ",
+  "arrival": true,
+  "en": "We have landed in Mozambique. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Mozambique. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wna",
+  "key": "WNA",
+  "arrival": true,
+  "en": "We have arrived in Namibia. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Namibia. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wne",
+  "key": "WNE",
+  "arrival": true,
+  "en": "Welcome to Niger. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Niger. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wng",
+  "key": "WNG",
+  "arrival": true,
+  "en": "We have landed in Nigeria. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Nigeria. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wrw",
+  "key": "WRW",
+  "arrival": true,
+  "en": "We have arrived in Rwanda. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Rwanda. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wst",
+  "key": "WST",
+  "arrival": true,
+  "en": "Welcome to São Tomé & Príncipe. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến São Tomé và Príncipe. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsn",
+  "key": "WSN",
+  "arrival": true,
+  "en": "We have landed in Senegal. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Senegal. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsc",
+  "key": "WSC",
+  "arrival": true,
+  "en": "We have arrived in Seychelles. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Seychelles. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsl",
+  "key": "WSL",
+  "arrival": true,
+  "en": "Welcome to Sierra Leone. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Sierra Leone. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wso",
+  "key": "WSO",
+  "arrival": true,
+  "en": "We have landed in Somalia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Somalia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wza",
+  "key": "WZA",
+  "arrival": true,
+  "en": "We have arrived in South Africa. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Nam Phi. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wss",
+  "key": "WSS",
+  "arrival": true,
+  "en": "Welcome to South Sudan. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Nam Sudan. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsd",
+  "key": "WSD",
+  "arrival": true,
+  "en": "We have landed in Sudan. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Sudan. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtz",
+  "key": "WTZ",
+  "arrival": true,
+  "en": "We have arrived in Tanzania. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Tanzania. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtg",
+  "key": "WTG",
+  "arrival": true,
+  "en": "Welcome to Togo. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Togo. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtn",
+  "key": "WTN",
+  "arrival": true,
+  "en": "We have landed in Tunisia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Tunisia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wug",
+  "key": "WUG",
+  "arrival": true,
+  "en": "We have arrived in Uganda. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Uganda. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wzm",
+  "key": "WZM",
+  "arrival": true,
+  "en": "Welcome to Zambia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Zambia. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wzw",
+  "key": "WZW",
+  "arrival": true,
+  "en": "We have landed in Zimbabwe. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Zimbabwe. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wal",
+  "key": "WAL",
+  "arrival": true,
+  "en": "We have arrived in Albania. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Albania. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wad",
+  "key": "WAD",
+  "arrival": true,
+  "en": "Welcome to Andorra. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Andorra. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wat",
+  "key": "WAT",
+  "arrival": true,
+  "en": "We have landed in Austria. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Áo. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wby",
+  "key": "WBY",
+  "arrival": true,
+  "en": "We have arrived in Belarus. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Belarus. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbe",
+  "key": "WBE",
+  "arrival": true,
+  "en": "Welcome to Belgium. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Bỉ. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wba",
+  "key": "WBA",
+  "arrival": true,
+  "en": "We have landed in Bosnia & Herzegovina. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Bosnia và Herzegovina. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbg",
+  "key": "WBG",
+  "arrival": true,
+  "en": "We have arrived in Bulgaria. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Bulgaria. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-whr",
+  "key": "WHR",
+  "arrival": true,
+  "en": "Welcome to Croatia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Croatia. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcz",
+  "key": "WCZ",
+  "arrival": true,
+  "en": "We have landed in Czechia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Séc. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wdk",
+  "key": "WDK",
+  "arrival": true,
+  "en": "We have arrived in Denmark. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Đan Mạch. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wee",
+  "key": "WEE",
+  "arrival": true,
+  "en": "Welcome to Estonia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Estonia. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wfi",
+  "key": "WFI",
+  "arrival": true,
+  "en": "We have landed in Finland. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Phần Lan. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wfr",
+  "key": "WFR",
+  "arrival": true,
+  "en": "We have arrived in France. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Pháp. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wde",
+  "key": "WDE",
+  "arrival": true,
+  "en": "Welcome to Germany. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Đức. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgr",
+  "key": "WGR",
+  "arrival": true,
+  "en": "We have landed in Greece. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Hy Lạp. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wva",
+  "key": "WVA",
+  "arrival": true,
+  "en": "We have arrived in Vatican City. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Vatican. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-whu",
+  "key": "WHU",
+  "arrival": true,
+  "en": "Welcome to Hungary. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Hungary. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wis",
+  "key": "WIS",
+  "arrival": true,
+  "en": "We have landed in Iceland. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Iceland. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wie",
+  "key": "WIE",
+  "arrival": true,
+  "en": "We have arrived in Ireland. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Ireland. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wit",
+  "key": "WIT",
+  "arrival": true,
+  "en": "Welcome to Italy. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Italy. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wlv",
+  "key": "WLV",
+  "arrival": true,
+  "en": "We have landed in Latvia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Latvia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wli",
+  "key": "WLI",
+  "arrival": true,
+  "en": "We have arrived in Liechtenstein. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Liechtenstein. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wlt",
+  "key": "WLT",
+  "arrival": true,
+  "en": "Welcome to Lithuania. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Litva. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wlu",
+  "key": "WLU",
+  "arrival": true,
+  "en": "We have landed in Luxembourg. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Luxembourg. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmt",
+  "key": "WMT",
+  "arrival": true,
+  "en": "We have arrived in Malta. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Malta. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmd",
+  "key": "WMD",
+  "arrival": true,
+  "en": "Welcome to Moldova. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Moldova. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmc",
+  "key": "WMC",
+  "arrival": true,
+  "en": "We have landed in Monaco. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Monaco. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wme",
+  "key": "WME",
+  "arrival": true,
+  "en": "We have arrived in Montenegro. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Montenegro. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wnl",
+  "key": "WNL",
+  "arrival": true,
+  "en": "Welcome to the Netherlands. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Hà Lan. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmk",
+  "key": "WMK",
+  "arrival": true,
+  "en": "We have landed in North Macedonia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Bắc Macedonia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wno",
+  "key": "WNO",
+  "arrival": true,
+  "en": "We have arrived in Norway. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Na Uy. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wpl",
+  "key": "WPL",
+  "arrival": true,
+  "en": "Welcome to Poland. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Ba Lan. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wpt",
+  "key": "WPT",
+  "arrival": true,
+  "en": "We have landed in Portugal. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Bồ Đào Nha. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wro",
+  "key": "WRO",
+  "arrival": true,
+  "en": "We have arrived in Romania. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Romania. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wru",
+  "key": "WRU",
+  "arrival": true,
+  "en": "Welcome to Russia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Nga. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsm",
+  "key": "WSM",
+  "arrival": true,
+  "en": "We have landed in San Marino. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại San Marino. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wrs",
+  "key": "WRS",
+  "arrival": true,
+  "en": "We have arrived in Serbia. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Serbia. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsk",
+  "key": "WSK",
+  "arrival": true,
+  "en": "Welcome to Slovakia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Slovakia. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsi",
+  "key": "WSI",
+  "arrival": true,
+  "en": "We have landed in Slovenia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Slovenia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wes",
+  "key": "WES",
+  "arrival": true,
+  "en": "We have arrived in Spain. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Tây Ban Nha. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wse",
+  "key": "WSE",
+  "arrival": true,
+  "en": "Welcome to Sweden. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Thụy Điển. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wch",
+  "key": "WCH",
+  "arrival": true,
+  "en": "We have landed in Switzerland. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Thụy Sĩ. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wua",
+  "key": "WUA",
+  "arrival": true,
+  "en": "We have arrived in Ukraine. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Ukraina. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgb",
+  "key": "WGB",
+  "arrival": true,
+  "en": "Welcome to the United Kingdom. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Vương quốc Anh. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wag",
+  "key": "WAG",
+  "arrival": true,
+  "en": "We have landed in Antigua & Barbuda. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Antigua và Barbuda. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue21",
+  "key": "NAS",
+  "arrival": true,
+  "en": "We have arrived in the Bahamas. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Bahamas. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbb",
+  "key": "WBB",
+  "arrival": true,
+  "en": "Welcome to Barbados. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Barbados. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbz",
+  "key": "WBZ",
+  "arrival": true,
+  "en": "We have landed in Belize. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Belize. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wca",
+  "key": "WCA",
+  "arrival": true,
+  "en": "We have arrived in Canada. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Canada. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcr",
+  "key": "WCR",
+  "arrival": true,
+  "en": "Welcome to Costa Rica. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Costa Rica. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcu",
+  "key": "WCU",
+  "arrival": true,
+  "en": "We have landed in Cuba. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Cuba. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wdm",
+  "key": "WDM",
+  "arrival": true,
+  "en": "We have arrived in Dominica. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Dominica. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wdo",
+  "key": "WDO",
+  "arrival": true,
+  "en": "Welcome to the Dominican Republic. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Cộng hòa Dominica. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsv",
+  "key": "WSV",
+  "arrival": true,
+  "en": "We have landed in El Salvador. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại El Salvador. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgd",
+  "key": "WGD",
+  "arrival": true,
+  "en": "We have arrived in Grenada. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Grenada. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgt",
+  "key": "WGT",
+  "arrival": true,
+  "en": "Welcome to Guatemala. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Guatemala. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wht",
+  "key": "WHT",
+  "arrival": true,
+  "en": "We have landed in Haiti. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Haiti. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-whn",
+  "key": "WHN",
+  "arrival": true,
+  "en": "We have arrived in Honduras. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Honduras. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wjm",
+  "key": "WJM",
+  "arrival": true,
+  "en": "Welcome to Jamaica. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Jamaica. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmx",
+  "key": "WMX",
+  "arrival": true,
+  "en": "We have landed in Mexico. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Mexico. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wni",
+  "key": "WNI",
+  "arrival": true,
+  "en": "We have arrived in Nicaragua. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Nicaragua. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wpa",
+  "key": "WPA",
+  "arrival": true,
+  "en": "Welcome to Panama. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Panama. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wkn",
+  "key": "WKN",
+  "arrival": true,
+  "en": "We have landed in St. Kitts & Nevis. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại St. Kitts và Nevis. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wlc",
+  "key": "WLC",
+  "arrival": true,
+  "en": "We have arrived in St. Lucia. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến St. Lucia. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wvc",
+  "key": "WVC",
+  "arrival": true,
+  "en": "Welcome to St. Vincent & Grenadines. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến St. Vincent và Grenadines. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtt",
+  "key": "WTT",
+  "arrival": true,
+  "en": "We have landed in Trinidad & Tobago. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Trinidad và Tobago. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wus",
+  "key": "WUS",
+  "arrival": true,
+  "en": "We have arrived in the United States. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Hoa Kỳ. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-war",
+  "key": "WAR",
+  "arrival": true,
+  "en": "Welcome to Argentina. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Argentina. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbo",
+  "key": "WBO",
+  "arrival": true,
+  "en": "We have landed in Bolivia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Bolivia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wbr",
+  "key": "WBR",
+  "arrival": true,
+  "en": "We have arrived in Brazil. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Brazil. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wcl",
+  "key": "WCL",
+  "arrival": true,
+  "en": "Welcome to Chile. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Chile. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wco",
+  "key": "WCO",
+  "arrival": true,
+  "en": "We have landed in Colombia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Colombia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wec",
+  "key": "WEC",
+  "arrival": true,
+  "en": "We have arrived in Ecuador. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Ecuador. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wgy",
+  "key": "WGY",
+  "arrival": true,
+  "en": "Welcome to Guyana. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Guyana. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wpy",
+  "key": "WPY",
+  "arrival": true,
+  "en": "We have landed in Paraguay. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Paraguay. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wpe",
+  "key": "WPE",
+  "arrival": true,
+  "en": "We have arrived in Peru. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Peru. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsr",
+  "key": "WSR",
+  "arrival": true,
+  "en": "Welcome to Suriname. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Suriname. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wuy",
+  "key": "WUY",
+  "arrival": true,
+  "en": "We have landed in Uruguay. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Uruguay. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wve",
+  "key": "WVE",
+  "arrival": true,
+  "en": "We have arrived in Venezuela. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Venezuela. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wau",
+  "key": "WAU",
+  "arrival": true,
+  "en": "Welcome to Australia. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Úc. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wfj",
+  "key": "WFJ",
+  "arrival": true,
+  "en": "We have landed in Fiji. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Fiji. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wki",
+  "key": "WKI",
+  "arrival": true,
+  "en": "We have arrived in Kiribati. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Kiribati. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wmh",
+  "key": "WMH",
+  "arrival": true,
+  "en": "Welcome to the Marshall Islands. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Quần đảo Marshall. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wfm",
+  "key": "WFM",
+  "arrival": true,
+  "en": "We have landed in the Federated States of Micronesia. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Liên bang Micronesia. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wnr",
+  "key": "WNR",
+  "arrival": true,
+  "en": "We have arrived in Nauru. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Nauru. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wnz",
+  "key": "WNZ",
+  "arrival": true,
+  "en": "Welcome to New Zealand. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến New Zealand. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wpw",
+  "key": "WPW",
+  "arrival": true,
+  "en": "We have landed in Palau. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Palau. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wpg",
+  "key": "WPG",
+  "arrival": true,
+  "en": "We have arrived in Papua New Guinea. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Papua New Guinea. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wws",
+  "key": "WWS",
+  "arrival": true,
+  "en": "Welcome to Samoa. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Samoa. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wsb",
+  "key": "WSB",
+  "arrival": true,
+  "en": "We have landed in the Solomon Islands. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Quần đảo Solomon. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wto",
+  "key": "WTO",
+  "arrival": true,
+  "en": "We have arrived in Tonga. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Tonga. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wtv",
+  "key": "WTV",
+  "arrival": true,
+  "en": "Welcome to Tuvalu. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Tuvalu. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-wvu",
+  "key": "WVU",
+  "arrival": true,
+  "en": "We have landed in Vanuatu. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Vanuatu. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue22",
+  "key": "DXB",
+  "arrival": true,
+  "en": "We have arrived in Dubai. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Dubai. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue29",
+  "key": "HND",
+  "arrival": true,
+  "en": "Welcome to Tokyo. Please collect your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Tokyo. Mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue30",
+  "key": "CDG",
+  "arrival": true,
+  "en": "We have landed in Paris. Please follow the crew as you leave the aircraft.",
+  "vi": "Máy bay đã hạ cánh tại Paris. Mời quý khách xuống máy bay theo hướng dẫn.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cue31",
+  "key": "VDO",
+  "arrival": true,
+  "en": "We have arrived in Ha Long. Please make your way to the exit.",
+  "vi": "Chúng ta đã đến Hạ Long. Mời quý khách xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "r-marsforge-0",
+  "realm": "marsforge",
+  "key": "welcome",
+  "vi": "Thợ máy trực ca xin chào phi hành đoàn. Mời ghé bàn kiểm tra áp suất.",
+  "en": "Maintenance unit on duty. Crew, report for your pressure check."
+ },
+ {
+  "id": "r-marsforge-1",
+  "realm": "marsforge",
+  "key": "economy",
+  "vi": "Phi hành viên, khóa mũ đã kín. Mời nhận thẻ khoang.",
+  "en": "Helmet seal verified, explorer. Your cabin pass is ready."
+ },
+ {
+  "id": "r-marsforge-2",
+  "realm": "marsforge",
+  "key": "economy",
+  "vi": "Bộ lọc bụi đỏ đã lắp xong. Mời phi hành viên vào khoang.",
+  "en": "Red dust filter fitted. Explorer, step aboard."
+ },
+ {
+  "id": "r-marsforge-3",
+  "realm": "marsforge",
+  "key": "return",
+  "vi": "Lại gặp đồng đội ở xưởng rồi. Hồ sơ cũ vẫn còn đây.",
+  "en": "Welcome back to the forge, crewmate. I have your flight record."
+ },
+ {
+  "id": "r-marsforge-4",
+  "realm": "marsforge",
+  "key": "business",
+  "vi": "Chỉ huy, ghế quan sát cạnh buồng lái đã dành cho ngài.",
+  "en": "Commander, the observation seat beside the cockpit is yours."
+ },
+ {
+  "id": "r-marsforge-5",
+  "realm": "marsforge",
+  "key": "gold",
+  "vi": "Đã khắc phù hiệu vàng vào thẻ khoang của chỉ huy.",
+  "en": "Commander, your cabin pass now bears a gold insignia."
+ },
+ {
+  "id": "r-marsforge-6",
+  "realm": "marsforge",
+  "key": "last",
+  "vi": "Phi hành đoàn chú ý, cửa khoang sắp khóa.",
+  "en": "Crew, the pressure hatch is closing."
+ },
+ {
+  "id": "r-marsforge-7",
+  "realm": "marsforge",
+  "key": "depart",
+  "vi": "Mời phi hành viên theo vạch sáng tới chân tên lửa.",
+  "en": "Explorers, follow the lit path to the rocket."
+ },
+ {
+  "id": "r-marsforge-8",
+  "realm": "marsforge",
+  "key": "takeoff",
+  "vi": "Cánh tay tiếp nhiên liệu đã rút. Tên lửa Rạng Đông rời bệ!",
+  "en": "Fuel arm retracted. The Dawn Rocket is lifting off!"
+ },
+ {
+  "id": "r-marsforge-9",
+  "realm": "marsforge",
+  "key": "cruise",
+  "vi": "Nhìn qua ô kính bên trái, vệt bụi đỏ đang nhỏ dần.",
+  "en": "Look through the port window. The red dust trail is fading."
+ },
+ {
+  "id": "land-rm01",
+  "realm": "marsforge",
+  "key": "RM01",
+  "vi": "Chúng ta đã tới Sao Hỏa. Mời phi hành đoàn bước qua khoang cân bằng áp suất.",
+  "en": "We have reached Mars. Crew, leave through the pressure lock.",
+  "arrival": true,
+  "home": {
+   "en": "Mars",
+   "vi": "Sao Hỏa"
+  }
+ },
+ {
+  "id": "r-marsforge-11",
+  "realm": "marsforge",
+  "key": "jet",
+  "vi": "Chỉ huy, tên lửa riêng đã được nạp nhiên liệu.",
+  "en": "Commander, your private rocket is fueled."
+ },
+ {
+  "id": "r-titanmind-0",
+  "realm": "titanmind",
+  "key": "welcome",
+  "vi": "Giao thức tiếp đón đã mở. Xin chào cộng sự hữu cơ.",
+  "en": "Welcome protocol online. Hello, organic colleague."
+ },
+ {
+  "id": "r-titanmind-1",
+  "realm": "titanmind",
+  "key": "economy",
+  "vi": "Cộng sự, chữ ký tín hiệu của bạn đã khớp. Lối vào mở rồi.",
+  "en": "Signal signature matched, partner. The entry channel is open."
+ },
+ {
+  "id": "r-titanmind-2",
+  "realm": "titanmind",
+  "key": "economy",
+  "vi": "Đã đồng bộ thẻ nhớ. Mời cộng sự lên phi thuyền.",
+  "en": "Memory pass synchronized. Welcome aboard the cruiser."
+ },
+ {
+  "id": "r-titanmind-3",
+  "realm": "titanmind",
+  "key": "return",
+  "vi": "Tôi nhận ra tần số này. Chào mừng cộng sự trở lại.",
+  "en": "I recognize that frequency. Welcome back, partner."
+ },
+ {
+  "id": "r-titanmind-4",
+  "realm": "titanmind",
+  "key": "business",
+  "vi": "Kiến trúc sư, bàn điều khiển ưu tiên đã kết nối.",
+  "en": "Architect, your priority console is connected."
+ },
+ {
+  "id": "r-titanmind-5",
+  "realm": "titanmind",
+  "key": "gold",
+  "vi": "Khóa vàng đã xác thực. Kiến trúc sư có quyền vào đài quan sát.",
+  "en": "Gold key verified. Architect, the observatory is yours."
+ },
+ {
+  "id": "r-titanmind-6",
+  "realm": "titanmind",
+  "key": "last",
+  "vi": "Kênh ghép nối chỉ còn mở trong chốc lát.",
+  "en": "The docking channel will close shortly."
+ },
+ {
+  "id": "r-titanmind-7",
+  "realm": "titanmind",
+  "key": "depart",
+  "vi": "Cộng sự, hãy đi theo xung sáng tới cửa tàu.",
+  "en": "Partner, follow the light pulses to the hatch."
+ },
+ {
+  "id": "r-titanmind-8",
+  "realm": "titanmind",
+  "key": "takeoff",
+  "vi": "Trí tuệ dẫn đường đã tiếp quản. Mạch Sáng rời cầu nối.",
+  "en": "Navigation intelligence online. Synapse Cruiser is undocking."
+ },
+ {
+  "id": "r-titanmind-9",
+  "realm": "titanmind",
+  "key": "cruise",
+  "vi": "Tôi đã hạ độ chói ô kính. Màn sương hổ phách ở ngay phía trước.",
+  "en": "Window glare reduced. Amber haze lies straight ahead."
+ },
+ {
+  "id": "land-rm02",
+  "realm": "titanmind",
+  "key": "RM02",
+  "vi": "Đã tới Titan. Cộng sự, xin chuyển sang kênh mặt đất trước khi rời tàu.",
+  "en": "We have reached Titan. Partner, switch to the surface channel before leaving.",
+  "arrival": true,
+  "home": {
+   "en": "Titan",
+   "vi": "Titan"
+  }
+ },
+ {
+  "id": "r-titanmind-11",
+  "realm": "titanmind",
+  "key": "jet",
+  "vi": "Kiến trúc sư, một phi thuyền dành riêng đang đáp lệnh ngài.",
+  "en": "Architect, a private cruiser is answering your signal."
+ },
+ {
+  "id": "r-xenoreef-0",
+  "realm": "xenoreef",
+  "key": "welcome",
+  "vi": "Bạn phương xa, rạn san hô đã sáng đèn đón bạn.",
+  "en": "Far traveler, the reef has lit its lamps for you."
+ },
+ {
+  "id": "r-xenoreef-1",
+  "realm": "xenoreef",
+  "key": "economy",
+  "vi": "Xin chạm tay vào vỏ ngọc. Đĩa bay đã nhận ra bạn.",
+  "en": "Touch the pearl shell. The saucer recognizes you."
+ },
+ {
+  "id": "r-xenoreef-2",
+  "realm": "xenoreef",
+  "key": "economy",
+  "vi": "Sứ khách, mời theo ánh lam bước vào vòng nâng.",
+  "en": "Envoy, follow the blue glow into the lift field."
+ },
+ {
+  "id": "r-xenoreef-3",
+  "realm": "xenoreef",
+  "key": "return",
+  "vi": "Rừng nấm vẫn nhớ ánh đèn của bạn, sứ khách ạ.",
+  "en": "The mushroom grove remembers your light, envoy."
+ },
+ {
+  "id": "r-xenoreef-4",
+  "realm": "xenoreef",
+  "key": "business",
+  "vi": "Đặc sứ, vòm kính ngắm trăng thuộc về ngài.",
+  "en": "Ambassador, the moon-viewing dome is reserved for you."
+ },
+ {
+  "id": "r-xenoreef-5",
+  "realm": "xenoreef",
+  "key": "gold",
+  "vi": "Ấn xà cừ đã ánh vàng. Xin mời đặc sứ nhận lấy.",
+  "en": "Your pearl seal shines gold. It is yours, ambassador."
+ },
+ {
+  "id": "r-xenoreef-6",
+  "realm": "xenoreef",
+  "key": "last",
+  "vi": "Hai vầng trăng sắp thẳng hàng. Xin sứ khách mau tới bến.",
+  "en": "The twin moons are aligning. Envoys, please come to the dock."
+ },
+ {
+  "id": "r-xenoreef-7",
+  "realm": "xenoreef",
+  "key": "depart",
+  "vi": "Vòng nâng đã hạ. Mời các bạn bước vào quầng sáng.",
+  "en": "The lift field is down. Step into its circle of light."
+ },
+ {
+  "id": "r-xenoreef-8",
+  "realm": "xenoreef",
+  "key": "takeoff",
+  "vi": "Đĩa bay nâng khỏi rạn. Xin chào hai vầng trăng!",
+  "en": "The saucer is rising from the reef. Greetings, twin moons!"
+ },
+ {
+  "id": "r-xenoreef-9",
+  "realm": "xenoreef",
+  "key": "cruise",
+  "vi": "Những đốm xanh dưới kia là cả một rừng nấm đang thức giấc.",
+  "en": "Those blue sparks below are a whole forest waking up."
+ },
+ {
+  "id": "land-rm03",
+  "realm": "xenoreef",
+  "key": "RM03",
+  "vi": "Chúng ta đã tới Hành tinh Xà Cừ. Sứ khách, xin theo ánh nấm lam xuống bến.",
+  "en": "We have reached Nacre. Envoys, follow the glowing blue mushrooms ashore.",
+  "arrival": true,
+  "home": {
+   "en": "Nacre",
+   "vi": "Hành tinh Xà Cừ"
+  }
+ },
+ {
+  "id": "r-xenoreef-11",
+  "realm": "xenoreef",
+  "key": "jet",
+  "vi": "Đặc sứ, đĩa bay ngọc trai đã đến đón riêng ngài.",
+  "en": "Ambassador, the pearl saucer has come for you alone."
+ },
+ {
+  "id": "r-cryovault-0",
+  "realm": "cryovault",
+  "key": "welcome",
+  "vi": "Đội khảo sát có mặt đông đủ chưa? Mời kiểm tra bộ sưởi tại quầy.",
+  "en": "Survey team, gather at the desk for a heater check."
+ },
+ {
+  "id": "r-cryovault-1",
+  "realm": "cryovault",
+  "key": "economy",
+  "vi": "Nhà thám hiểm, vòng giữ nhiệt đã sáng. Mời ngài lên tàu.",
+  "en": "Explorer, your thermal ring is lit. Come aboard."
+ },
+ {
+  "id": "r-cryovault-2",
+  "realm": "cryovault",
+  "key": "economy",
+  "vi": "Đã niêm phong mẫu băng. Mời đồng đội giữ lấy thẻ khảo sát.",
+  "en": "Ice sample sealed. Teammate, here is your survey pass."
+ },
+ {
+  "id": "r-cryovault-3",
+  "realm": "cryovault",
+  "key": "return",
+  "vi": "Chào đồng đội trở lại. Tôi đã sạc đầy bộ sưởi cho bạn.",
+  "en": "Welcome back, teammate. Your heater is fully charged."
+ },
+ {
+  "id": "r-cryovault-4",
+  "realm": "cryovault",
+  "key": "business",
+  "vi": "Trưởng đoàn, ghế quan trắc vết nứt đã sẵn sàng.",
+  "en": "Expedition leader, your ice survey station is ready."
+ },
+ {
+  "id": "r-cryovault-5",
+  "realm": "cryovault",
+  "key": "gold",
+  "vi": "Phù hiệu khảo sát vàng dành cho trưởng đoàn đây.",
+  "en": "Expedition leader, here is your gold survey badge."
+ },
+ {
+  "id": "r-cryovault-6",
+  "realm": "cryovault",
+  "key": "last",
+  "vi": "Đội khảo sát chú ý, cầu dẫn trên băng sắp thu lại.",
+  "en": "Survey team, the ice bridge is about to retract."
+ },
+ {
+  "id": "r-cryovault-7",
+  "realm": "cryovault",
+  "key": "depart",
+  "vi": "Theo đèn dẫn đường. Tàu ion đang chờ bên khe băng.",
+  "en": "Follow the guide lamps. The ion shuttle waits beside the ice fissure."
+ },
+ {
+  "id": "r-cryovault-8",
+  "realm": "cryovault",
+  "key": "takeoff",
+  "vi": "Động cơ ion đã sáng. Tạm biệt trạm băng!",
+  "en": "Ion engines online. Farewell, ice station!"
+ },
+ {
+  "id": "r-cryovault-9",
+  "realm": "cryovault",
+  "key": "cruise",
+  "vi": "Hãy nhìn qua vòm kính. Những khe băng đang lùi xa dưới chân.",
+  "en": "Look through the dome. The ice fissures are falling away beneath us."
+ },
+ {
+  "id": "land-rm04",
+  "realm": "cryovault",
+  "key": "RM04",
+  "vi": "Chúng ta đã tới Europa. Mời đoàn khảo sát theo cọc đèn về trạm băng.",
+  "en": "We have reached Europa. Survey team, follow the beacons to the ice station.",
+  "arrival": true,
+  "home": {
+   "en": "Europa",
+   "vi": "Europa"
+  }
+ },
+ {
+  "id": "r-cryovault-11",
+  "realm": "cryovault",
+  "key": "jet",
+  "vi": "Trưởng đoàn, tàu ion dành riêng đã áp sát cầu băng.",
+  "en": "Expedition leader, your private ion shuttle is at the ice bridge."
+ },
+ {
+  "id": "r-jadegate-0",
+  "realm": "jadegate",
+  "key": "welcome",
+  "vi": "Đạo hữu đường xa, mời dừng chân trước đài trận.",
+  "en": "Fellow cultivator, rest a moment before the jade array."
+ },
+ {
+  "id": "r-jadegate-1",
+  "realm": "jadegate",
+  "key": "economy",
+  "vi": "Đạo hữu, ngọc phù đã nhận chủ. Xin bước vào sinh môn.",
+  "en": "Fellow cultivator, the jade token knows you. Enter the living gate."
+ },
+ {
+  "id": "r-jadegate-2",
+  "realm": "jadegate",
+  "key": "economy",
+  "vi": "Trận văn đã sáng dưới chân. Mời đạo hữu giữ vững tâm thần.",
+  "en": "The runes beneath you are lit. Steady your spirit, cultivator."
+ },
+ {
+  "id": "r-jadegate-3",
+  "realm": "jadegate",
+  "key": "return",
+  "vi": "Khí tức này thật quen. Đạo hữu lại ghé đài trận rồi.",
+  "en": "I know this aura. Welcome back to the array, cultivator."
+ },
+ {
+  "id": "r-jadegate-4",
+  "realm": "jadegate",
+  "key": "business",
+  "vi": "Đại nhân, trận nhãn đã chừa cho ngài một vị trí.",
+  "en": "My lord, a place awaits you at the heart of the array."
+ },
+ {
+  "id": "r-jadegate-5",
+  "realm": "jadegate",
+  "key": "gold",
+  "vi": "Xin đại nhân nhận kim phù. Tám cửa trận đều đã nhận ấn.",
+  "en": "Accept this golden talisman, my lord. All eight gates bear its seal."
+ },
+ {
+  "id": "r-jadegate-6",
+  "realm": "jadegate",
+  "key": "last",
+  "vi": "Linh thạch sắp đủ một vòng. Chư vị mau nhập trận.",
+  "en": "The spirit stones are nearly aligned. Enter the array, friends."
+ },
+ {
+  "id": "r-jadegate-7",
+  "realm": "jadegate",
+  "key": "depart",
+  "vi": "Chư vị bước qua vòng ngọc, xin đừng rời khỏi trận văn.",
+  "en": "Step through the jade ring and stay inside the runes."
+ },
+ {
+  "id": "r-jadegate-8",
+  "realm": "jadegate",
+  "key": "takeoff",
+  "vi": "Bát môn hợp nhất. Khởi trận truyền tống!",
+  "en": "The eight gates are one. Begin the transference!"
+ },
+ {
+  "id": "r-jadegate-9",
+  "realm": "jadegate",
+  "key": "cruise",
+  "vi": "Dòng linh lực đang đưa chúng ta qua khe giữa hai cõi.",
+  "en": "A current of spirit energy carries us between the realms."
+ },
+ {
+  "id": "land-rm05",
+  "realm": "jadegate",
+  "key": "RM05",
+  "vi": "Đã tới Kính Ngọc Cốc. Mời đạo hữu đợi ngọc quang lắng xuống rồi xuất trận.",
+  "en": "We have reached Jade Mirror Vale. Wait for the jade light to settle, then leave the array.",
+  "arrival": true,
+  "home": {
+   "en": "Jade Mirror Vale",
+   "vi": "Kính Ngọc Cốc"
+  }
+ },
+ {
+  "id": "r-jadegate-11",
+  "realm": "jadegate",
+  "key": "jet",
+  "vi": "Đại lão, ta đã dành riêng một pháp trận cho ngài.",
+  "en": "Honored elder, a private array has been prepared for you."
+ },
+ {
+  "id": "r-swordpeak-0",
+  "realm": "swordpeak",
+  "key": "welcome",
+  "vi": "Công tử ghé sơn môn, xin cho xem kiếm lệnh.",
+  "en": "Young master, welcome to the mountain gate. May I see your sword token?"
+ },
+ {
+  "id": "r-swordpeak-1",
+  "realm": "swordpeak",
+  "key": "economy",
+  "vi": "Kiếm lệnh đã khớp. Mời đạo hữu bước lên sống kiếm.",
+  "en": "Your token is true. Fellow cultivator, step onto the sword's spine."
+ },
+ {
+  "id": "r-swordpeak-2",
+  "realm": "swordpeak",
+  "key": "economy",
+  "vi": "Công tử giữ thăng bằng. Thanh Phong rất nhẹ chân.",
+  "en": "Steady your stance, young master. Gale Sword is light underfoot."
+ },
+ {
+  "id": "r-swordpeak-3",
+  "realm": "swordpeak",
+  "key": "return",
+  "vi": "Nghe tiếng kiếm ngân là biết cố nhân trở lại.",
+  "en": "I knew an old friend had returned when the blade began to sing."
+ },
+ {
+  "id": "r-swordpeak-4",
+  "realm": "swordpeak",
+  "key": "business",
+  "vi": "Tiền bối, vị trí dẫn đầu kiếm trận xin nhường cho ngài.",
+  "en": "Honored senior, take the lead position in our sword formation."
+ },
+ {
+  "id": "r-swordpeak-5",
+  "realm": "swordpeak",
+  "key": "gold",
+  "vi": "Kim kiếm lệnh đã khắc tên. Mời công tử thu lấy.",
+  "en": "Your name is engraved on the golden sword token, young master."
+ },
+ {
+  "id": "r-swordpeak-6",
+  "realm": "swordpeak",
+  "key": "last",
+  "vi": "Gió trên đỉnh đã đổi chiều. Chư vị mau lên kiếm.",
+  "en": "The summit wind has turned. Take your places on the blade."
+ },
+ {
+  "id": "r-swordpeak-7",
+  "realm": "swordpeak",
+  "key": "depart",
+  "vi": "Đạo hữu bước lên thân kiếm, đứng sau chuôi ngọc.",
+  "en": "Step onto the blade, fellow cultivator, just behind the jade hilt."
+ },
+ {
+  "id": "r-swordpeak-8",
+  "realm": "swordpeak",
+  "key": "takeoff",
+  "vi": "Kiếm ý đã hợp. Chư vị, ngự kiếm khởi hành!",
+  "en": "Our sword intent is one. Friends, ride the wind!"
+ },
+ {
+  "id": "r-swordpeak-9",
+  "realm": "swordpeak",
+  "key": "cruise",
+  "vi": "Dưới chân là ngàn đỉnh núi. Xin giữ một đường kiếm vững.",
+  "en": "A thousand peaks lie below. Hold a steady course."
+ },
+ {
+  "id": "land-rm06",
+  "realm": "swordpeak",
+  "key": "RM06",
+  "vi": "Đã tới Kiếm Phong Đỉnh. Mời công tử thu kiếm, bước lên bậc đá sơn môn.",
+  "en": "We have reached Swordwind Summit. Young master, recall your blade and step onto the stone stair.",
+  "arrival": true,
+  "home": {
+   "en": "Swordwind Summit",
+   "vi": "Kiếm Phong Đỉnh"
+  }
+ },
+ {
+  "id": "r-swordpeak-11",
+  "realm": "swordpeak",
+  "key": "jet",
+  "vi": "Tiền bối, phi kiếm thượng phẩm đến đón riêng ngài.",
+  "en": "Honored senior, a masterwork flying sword has come for you."
+ },
+ {
+  "id": "r-cloudsea-0",
+  "realm": "cloudsea",
+  "key": "welcome",
+  "vi": "Khách quý đường mây, mời ngài dùng một chén trà trước giờ khởi hành.",
+  "en": "Honored cloudfarer, share a cup of tea before we leave."
+ },
+ {
+  "id": "r-cloudsea-1",
+  "realm": "cloudsea",
+  "key": "economy",
+  "vi": "Mây đã kết thành bậc. Mời tiên hữu nhấc bước.",
+  "en": "The cloud has formed a step. Immortal friend, come aboard."
+ },
+ {
+  "id": "r-cloudsea-2",
+  "realm": "cloudsea",
+  "key": "economy",
+  "vi": "Tiên hữu cứ thong thả. Áng mây này biết đợi người.",
+  "en": "Take your time, immortal friend. This cloud knows how to wait."
+ },
+ {
+  "id": "r-cloudsea-3",
+  "realm": "cloudsea",
+  "key": "return",
+  "vi": "Hương trà còn ấm. Mừng tiên hữu lại về vân đài.",
+  "en": "The tea is still warm. Welcome back to the cloud terrace."
+ },
+ {
+  "id": "r-cloudsea-4",
+  "realm": "cloudsea",
+  "key": "business",
+  "vi": "Thượng khách, đài sen trên mây đã dành riêng cho ngài.",
+  "en": "Honored guest, the lotus seat on the cloud is yours."
+ },
+ {
+  "id": "r-cloudsea-5",
+  "realm": "cloudsea",
+  "key": "gold",
+  "vi": "Kim điệp ánh lên sắc tím. Xin thượng khách nhận cho.",
+  "en": "Your golden invitation shines violet. Please accept it, honored guest."
+ },
+ {
+  "id": "r-cloudsea-6",
+  "realm": "cloudsea",
+  "key": "last",
+  "vi": "Mây lành vừa tới. Chư vị xin chớ lỡ ngọn gió này.",
+  "en": "The auspicious cloud is here. Friends, do not miss this breeze."
+ },
+ {
+  "id": "r-cloudsea-7",
+  "realm": "cloudsea",
+  "key": "depart",
+  "vi": "Mời tiên hữu bước lên vầng mây có viền nắng.",
+  "en": "Immortal friend, step onto the cloud with the sunlit rim."
+ },
+ {
+  "id": "r-cloudsea-8",
+  "realm": "cloudsea",
+  "key": "takeoff",
+  "vi": "Tường vân nâng bước. Ta cùng vượt biển mây thôi!",
+  "en": "The wish cloud rises. Let us cross the cloud sea!"
+ },
+ {
+  "id": "r-cloudsea-9",
+  "realm": "cloudsea",
+  "key": "cruise",
+  "vi": "Ngài nhìn sang đông, mái lầu son vừa nhô khỏi tầng sương.",
+  "en": "Look east. A vermilion pavilion is rising out of the mist."
+ },
+ {
+  "id": "land-rm07",
+  "realm": "cloudsea",
+  "key": "RM07",
+  "vi": "Đã tới Tử Hà Vân Hải. Xin tiên hữu bước xuống đài sen khi mây chạm bến.",
+  "en": "We have reached the Violet Cloud Sea. Step onto the lotus terrace as the cloud draws near.",
+  "arrival": true,
+  "home": {
+   "en": "Violet Cloud Sea",
+   "vi": "Tử Hà Vân Hải"
+  }
+ },
+ {
+  "id": "r-cloudsea-11",
+  "realm": "cloudsea",
+  "key": "jet",
+  "vi": "Thượng khách, áng tường vân riêng đã ghé sát vân đài.",
+  "en": "Honored guest, your own wish cloud has drawn alongside the terrace."
+ },
+ {
+  "id": "r-cranehaven-0",
+  "realm": "cranehaven",
+  "key": "welcome",
+  "vi": "Đạo hữu nhẹ bước, linh hạc vừa xếp cánh bên rừng trúc.",
+  "en": "Tread softly, cultivator. The spirit crane is resting beside the bamboo."
+ },
+ {
+  "id": "r-cranehaven-1",
+  "realm": "cranehaven",
+  "key": "economy",
+  "vi": "Linh hạc đã cúi đầu nhận khách. Mời đạo hữu lên yên.",
+  "en": "The crane bows in welcome. Take the saddle, fellow cultivator."
+ },
+ {
+  "id": "r-cranehaven-2",
+  "realm": "cranehaven",
+  "key": "economy",
+  "vi": "Xin ngài vuốt nhẹ lông cổ. Bạch hạc sẽ nhận ra bạn đường.",
+  "en": "Stroke its neck gently. The white crane will know its traveling companion."
+ },
+ {
+  "id": "r-cranehaven-3",
+  "realm": "cranehaven",
+  "key": "return",
+  "vi": "Ngài nghe chăng? Linh hạc đang gọi cố nhân đấy.",
+  "en": "Do you hear that call? The crane remembers its old friend."
+ },
+ {
+  "id": "r-cranehaven-4",
+  "realm": "cranehaven",
+  "key": "business",
+  "vi": "Đại nhân, yên gấm đã được buộc chắc trên lưng hạc.",
+  "en": "My lord, the brocade saddle is secured on the crane's back."
+ },
+ {
+  "id": "r-cranehaven-5",
+  "realm": "cranehaven",
+  "key": "gold",
+  "vi": "Lông vũ dát vàng là tín vật của ngài. Xin đại nhân cất giữ.",
+  "en": "This gold-tipped feather is your token. Keep it safe, my lord."
+ },
+ {
+  "id": "r-cranehaven-6",
+  "realm": "cranehaven",
+  "key": "last",
+  "vi": "Bạch hạc sắp giương cánh. Xin chư vị mau tới cầu son.",
+  "en": "The white crane is about to spread its wings. Come to the red bridge."
+ },
+ {
+  "id": "r-cranehaven-7",
+  "realm": "cranehaven",
+  "key": "depart",
+  "vi": "Mời đạo hữu theo ngự linh sư đến cạnh yên hạc.",
+  "en": "Follow the beast keeper to the crane's saddle, cultivator."
+ },
+ {
+  "id": "r-cranehaven-8",
+  "realm": "cranehaven",
+  "key": "takeoff",
+  "vi": "Linh hạc cất tiếng. Chư vị cùng ta vượt rừng trúc!",
+  "en": "The spirit crane calls. Friends, we rise above the bamboo!"
+ },
+ {
+  "id": "r-cranehaven-9",
+  "realm": "cranehaven",
+  "key": "cruise",
+  "vi": "Gió lùa qua cánh hạc. Dòng thác treo ngay phía dưới chúng ta.",
+  "en": "Wind slips through the crane's feathers. The hanging falls lie below."
+ },
+ {
+  "id": "land-rm08",
+  "realm": "cranehaven",
+  "key": "RM08",
+  "vi": "Đã tới Bạch Hạc Cốc. Mời đại nhân xuống yên, linh hạc sẽ đợi bên cầu son.",
+  "en": "We have reached White Crane Vale. Dismount, my lord. The crane will wait by the red bridge.",
+  "arrival": true,
+  "home": {
+   "en": "White Crane Vale",
+   "vi": "Bạch Hạc Cốc"
+  }
+ },
+ {
+  "id": "r-cranehaven-11",
+  "realm": "cranehaven",
+  "key": "jet",
+  "vi": "Đại lão, linh hạc đan đỉnh đã nhận lời chở riêng ngài.",
+  "en": "Honored elder, the vermilion crane will carry you alone."
+ },
+ {
+  "id": "r-stars-0",
+  "realm": "stars",
+  "key": "balloons",
+  "vi": "Các phao tín hiệu đã sáng. Đường về trạm được đánh dấu rồi.",
+  "en": "The signal buoys are lit. Our path back to the station is marked."
+ },
+ {
+  "id": "r-stars-1",
+  "realm": "stars",
+  "key": "paper",
+  "vi": "Đội tàu thăm dò cỡ nhỏ đã rời bệ.",
+  "en": "The miniature probes have cleared the launch deck."
+ },
+ {
+  "id": "r-stars-2",
+  "realm": "stars",
+  "key": "motorcade",
+  "vi": "Đoàn xe hộ tống của trạm đã tới. Mời chỉ huy ra bến.",
+  "en": "The station escort convoy has arrived. Commander, proceed to the dock."
+ },
+ {
+  "id": "r-stars-3",
+  "realm": "stars",
+  "key": "star",
+  "vi": "Vệt sao đã hiện trên bản đồ dẫn đường.",
+  "en": "A trail of stars has appeared on the navigation chart."
+ },
+ {
+  "id": "r-stars-4",
+  "realm": "stars",
+  "key": "confetti",
+  "vi": "Màn bụi sáng chào mừng đang trôi ngang ô kính.",
+  "en": "A shower of welcome lights is drifting past the viewport."
+ },
+ {
+  "id": "r-stars-5",
+  "realm": "stars",
+  "key": "follow",
+  "vi": "Đã nhận tín hiệu mới. Chào mừng đồng đội gia nhập mạng liên lạc.",
+  "en": "New signal received. Welcome to the communications net, crewmate."
+ },
+ {
+  "id": "r-stars-6",
+  "realm": "stars",
+  "key": "club",
+  "vi": "Thẻ thành viên của trạm đã được kích hoạt.",
+  "en": "Your station membership is online."
+ },
+ {
+  "id": "r-stars-7",
+  "realm": "stars",
+  "key": "fireworks",
+  "vi": "Bầu trời ngoài trạm đang nở hoa ánh sáng để chúc mừng ngài!",
+  "en": "The sky outside the station is blooming with lights in your honor!"
+ },
+ {
+  "id": "r-immortals-0",
+  "realm": "immortals",
+  "key": "balloons",
+  "vi": "Đèn cầu phúc đã bay lên. Nguyện chư vị một đường bình an.",
+  "en": "Blessing lanterns are rising. May your journey be peaceful."
+ },
+ {
+  "id": "r-immortals-1",
+  "realm": "immortals",
+  "key": "paper",
+  "vi": "Chư vị nhìn kìa, đàn hạc giấy vừa bay qua sơn môn.",
+  "en": "Look, friends. A flock of paper cranes has crossed the mountain gate."
+ },
+ {
+  "id": "r-immortals-2",
+  "realm": "immortals",
+  "key": "motorcade",
+  "vi": "Nghi trượng hộ tống đã tới. Xin đại nhân theo thảm gấm ra đài.",
+  "en": "Your ceremonial escort has arrived. Follow the brocade carpet to the terrace, my lord."
+ },
+ {
+  "id": "r-immortals-3",
+  "realm": "immortals",
+  "key": "star",
+  "vi": "Tinh quang đã trải thành đường dẫn lối cho đạo hữu.",
+  "en": "Starlight has woven a path for you, fellow cultivator."
+ },
+ {
+  "id": "r-immortals-4",
+  "realm": "immortals",
+  "key": "confetti",
+  "vi": "Cánh hoa đang rơi trước sơn môn. Chư vị xin nhận lời chúc lành.",
+  "en": "Petals drift before the gate. Friends, receive this blessing."
+ },
+ {
+  "id": "r-immortals-5",
+  "realm": "immortals",
+  "key": "follow",
+  "vi": "Sơn môn lại có thêm tri kỷ. Chào mừng đạo hữu.",
+  "en": "Our mountain gate welcomes another kindred spirit."
+ },
+ {
+  "id": "r-immortals-6",
+  "realm": "immortals",
+  "key": "club",
+  "vi": "Danh thiếp của đạo hữu đã vào sổ môn phái.",
+  "en": "Your name has been entered in the sect register, cultivator."
+ },
+ {
+  "id": "r-immortals-7",
+  "realm": "immortals",
+  "key": "fireworks",
+  "vi": "Pháo hoa khai hội. Chư vị cùng chúc mừng vị thượng khách hôm nay!",
+  "en": "The festival lights are blooming. Friends, salute our honored guest!"
+ },
+ {
+  "id": "r-marsforge-12",
+  "realm": "marsforge",
+  "key": "motorcade",
+  "vi": "Đội tàu kéo đã ghép đội hình. Mời chỉ huy theo luồng đèn hổ phách.",
+  "en": "The tugs are in formation. Commander, follow the amber running lights."
+ },
+ {
+  "id": "r-marsforge-13",
+  "realm": "marsforge",
+  "key": "fireworks",
+  "vi": "Toàn cảng khai hỏa động cơ chào ngài. Phi đội Sao Hỏa, hộ tống chỉ huy!",
+  "en": "The port lights its engines in salute. Mars squadron, escort the commander!"
+ },
+ {
+  "id": "r-titanmind-12",
+  "realm": "titanmind",
+  "key": "motorcade",
+  "vi": "Đã đồng bộ đoàn vệ tinh. Mời cộng sự vào tâm mạng dẫn đường.",
+  "en": "Relay wing synchronized. Partner, take your place in the navigation mesh."
+ },
+ {
+  "id": "r-titanmind-13",
+  "realm": "titanmind",
+  "key": "fireworks",
+  "vi": "Đại sảnh quang tử đã mở. Các phân thân trí tuệ đang kết lưới hộ tống ngài.",
+  "en": "The photon hall is open. Your AI companions are weaving an escort grid."
+ },
+ {
+  "id": "r-xenoreef-12",
+  "realm": "xenoreef",
+  "key": "motorcade",
+  "vi": "Đàn sứa dẫn lối đã về bến. Mời sứ khách theo luồng sáng ngọc trai.",
+  "en": "The jellyfish guides have reached the dock. Envoy, follow the pearlescent wake."
+ },
+ {
+  "id": "r-xenoreef-13",
+  "realm": "xenoreef",
+  "key": "fireworks",
+  "vi": "Hai mặt trăng đã lên. Đàn linh sứa đang đưa ngài qua rạn san hô phát sáng.",
+  "en": "Both moons have risen. The jelly flotilla will guide you above the glowing reef."
+ },
+ {
+  "id": "r-cryovault-12",
+  "realm": "cryovault",
+  "key": "motorcade",
+  "vi": "Đội trượt ion đã đánh dấu lối qua khe băng. Hoa tiêu, xin mời.",
+  "en": "The ion skimmers have marked a path across the ice rift. Pilot, proceed."
+ },
+ {
+  "id": "r-cryovault-13",
+  "realm": "cryovault",
+  "key": "fireworks",
+  "vi": "Cổng băng rực sáng rồi. Đội thám hiểm sẽ hộ tống ngài dưới màn cực quang.",
+  "en": "The ice arch is aglow. The survey wing will escort you beneath the aurora."
+ },
+ {
+  "id": "r-jadegate-12",
+  "realm": "jadegate",
+  "key": "motorcade",
+  "vi": "Pháp đài đã xếp thành hàng. Đạo hữu, xin bước theo luồng ngọc khí.",
+  "en": "The jade discs are aligned. Fellow cultivator, follow the current of jade light."
+ },
+ {
+  "id": "r-jadegate-13",
+  "realm": "jadegate",
+  "key": "fireworks",
+  "vi": "Bát môn khai mở! Các trận sư kết vòng hộ pháp, xin đại nhân trấn giữ trận nhãn.",
+  "en": "The eight gates open! The geomancers form a guardian circle. My lord, take its heart."
+ },
+ {
+  "id": "r-swordpeak-12",
+  "realm": "swordpeak",
+  "key": "motorcade",
+  "vi": "Kiếm xa đã đến. Mời công tử lên kiếm, hai hàng kiếm vệ sẽ mở đường.",
+  "en": "The sword chariot is here. Young master, mount your blade. Two ranks of sword guards will lead the way."
+ },
+ {
+  "id": "r-swordpeak-13",
+  "realm": "swordpeak",
+  "key": "fireworks",
+  "vi": "Vạn Kiếm Cốc đã mở! Chư vị kiếm tiên, ngự kiếm thành trận, hộ tống đại nhân!",
+  "en": "The Valley of Ten Thousand Swords is open! Sword immortals, mount your blades and escort our honored guest!"
+ },
+ {
+  "id": "r-cloudsea-12",
+  "realm": "cloudsea",
+  "key": "motorcade",
+  "vi": "Nghi trượng tường vân đã tới. Mời tiên hữu theo dải lụa hồng lên đường.",
+  "en": "The cloud court has arrived. Immortal friend, follow the rose silk streamers."
+ },
+ {
+  "id": "r-cloudsea-13",
+  "realm": "cloudsea",
+  "key": "fireworks",
+  "vi": "Đèn sen đã thắp khắp vân hải. Các vân tiên rước ngài qua lầu tiệc giữa trời.",
+  "en": "Lotus lanterns shine across the cloud sea. The cloud dancers will escort you to the sky pavilion."
+ },
+ {
+  "id": "r-cranehaven-12",
+  "realm": "cranehaven",
+  "key": "motorcade",
+  "vi": "Linh hạc đã sải cánh bên cầu. Đại nhân, xin lên yên để cả đàn dẫn lối.",
+  "en": "The cranes spread their wings by the bridge. My lord, take the saddle and let the flock lead."
+ },
+ {
+  "id": "r-cranehaven-13",
+  "realm": "cranehaven",
+  "key": "fireworks",
+  "vi": "Trăng đã soi sáng cầu son. Bầy hạc đan đỉnh xin vây cánh đón ngài về Trúc Lâm.",
+  "en": "Moonlight fills the red bridge. The red-crowned cranes surround you for the flight to the bamboo grove."
+ },
+ {
+  "id": "land-rm09",
+  "key": "RM09",
+  "realm": "marsforge",
+  "arrival": true,
+  "home": {
+   "vi": "Đài Nhật Quang Sao Thủy",
+   "en": "Mercury Solar Observatory"
+  },
+  "vi": "Đã đến Đài Nhật Quang Sao Thủy. Hạ kính lọc sáng trước khi rời trạm.",
+  "en": "Welcome to Mercury Solar Observatory. Lower your sun visor before leaving the station."
+ },
+ {
+  "id": "land-rm10",
+  "key": "RM10",
+  "realm": "titanmind",
+  "arrival": true,
+  "home": {
+   "vi": "Vân Cảng Sao Kim",
+   "en": "Venus Cloud Harbor"
+  },
+  "vi": "Đã đến Vân Cảng Sao Kim. Cầu nối khí cầu đã neo chắc, mời các bạn sang cảng.",
+  "en": "Welcome to Venus Cloud Harbor. The airship bridge is locked. Welcome to the harbor."
+ },
+ {
+  "id": "land-rm11",
+  "key": "RM11",
+  "realm": "cryovault",
+  "arrival": true,
+  "home": {
+   "vi": "Căn cứ Địa Thăng",
+   "en": "Earthrise Lunar Base"
+  },
+  "vi": "Đã đến Căn cứ Địa Thăng. Qua vòm kính, các bạn sẽ thấy Trái Đất đang lên.",
+  "en": "Welcome to Earthrise Lunar Base. Earth is rising beyond the glass dome."
+ },
+ {
+  "id": "land-rm12",
+  "key": "RM12",
+  "realm": "marsforge",
+  "arrival": true,
+  "home": {
+   "vi": "Lò Lưu Huỳnh Io",
+   "en": "Io Sulfur Foundry"
+  },
+  "vi": "Đã đến Lò Lưu Huỳnh Io. Robot đã mở hành lang cách nhiệt.",
+  "en": "Welcome to Io Sulfur Foundry. The robots have opened the thermal corridor."
+ },
+ {
+  "id": "land-rm13",
+  "key": "RM13",
+  "realm": "cryovault",
+  "arrival": true,
+  "home": {
+   "vi": "Trạm Khe Đỏ Europa",
+   "en": "Europa Rift Station"
+  },
+  "vi": "Đã đến Trạm Khe Đỏ Europa. Xin bước theo đèn dẫn đường trên băng.",
+  "en": "Welcome to Europa Rift Station. Follow the guide lights across the ice."
+ },
+ {
+  "id": "land-rm14",
+  "key": "RM14",
+  "realm": "titanmind",
+  "arrival": true,
+  "home": {
+   "vi": "Đài Thiên Văn Ganymede",
+   "en": "Ganymede Observatory"
+  },
+  "vi": "Đã đến Đài Thiên Văn Ganymede. Vòm đài đã mở cho ca ngắm sao.",
+  "en": "Welcome to Ganymede Observatory. The observatory dome is open for stargazing."
+ },
+ {
+  "id": "land-rm15",
+  "key": "RM15",
+  "realm": "cryovault",
+  "arrival": true,
+  "home": {
+   "vi": "Suối Băng Enceladus",
+   "en": "Enceladus Geysers"
+  },
+  "vi": "Đã đến Suối Băng Enceladus. Mời phi hành đoàn sang đài ngắm cột băng.",
+  "en": "Welcome to Enceladus Geysers. Crew, step onto the geyser viewing platform."
+ },
+ {
+  "id": "land-rm16",
+  "key": "RM16",
+  "realm": "marsforge",
+  "arrival": true,
+  "home": {
+   "vi": "Mỏ Đá Ceres",
+   "en": "Ceres Canyon Mine"
+  },
+  "vi": "Đã đến Mỏ Đá Ceres. Thang nâng đã sẵn sàng đón các bạn xuống mỏ.",
+  "en": "Welcome to Ceres Canyon Mine. The lift is ready to take you into the mine."
+ },
+ {
+  "id": "land-rm17",
+  "key": "RM17",
+  "realm": "titanmind",
+  "arrival": true,
+  "home": {
+   "vi": "Thành Vành Sao Thổ",
+   "en": "Saturn Ring City"
+  },
+  "vi": "Đã đến Thành Vành Sao Thổ. Mời các bạn ngắm vành sáng từ cầu kính.",
+  "en": "Welcome to Saturn Ring City. See the bright rings from the glass walkway."
+ },
+ {
+  "id": "land-rm18",
+  "key": "RM18",
+  "realm": "xenoreef",
+  "arrival": true,
+  "home": {
+   "vi": "Vịnh Lam Triton",
+   "en": "Triton Blue Bay"
+  },
+  "vi": "Đã đến Vịnh Lam Triton. Mời các bạn bước ra đài ngắm Hải Vương Tinh.",
+  "en": "Welcome to Triton Blue Bay. Step out onto the Neptune lookout."
+ },
+ {
+  "id": "land-rm19",
+  "key": "RM19",
+  "realm": "cryovault",
+  "arrival": true,
+  "home": {
+   "vi": "Bến Băng Sao Diêm Vương",
+   "en": "Pluto Glacier Port"
+  },
+  "vi": "Đã đến Bến Băng Sao Diêm Vương. Hãy cài kín áo giữ nhiệt trước khi xuống bến.",
+  "en": "Welcome to Pluto Glacier Port. Seal your thermal suit before stepping outside."
+ },
+ {
+  "id": "land-rm20",
+  "key": "RM20",
+  "realm": "xenoreef",
+  "arrival": true,
+  "home": {
+   "vi": "Tiền Đồn Sao Chổi Song Thùy",
+   "en": "Twin Lobe Comet Outpost"
+  },
+  "vi": "Đã đến Tiền Đồn Sao Chổi Song Thùy. Nhớ móc dây neo khi đi qua cầu nối.",
+  "en": "Welcome to Twin Lobe Comet Outpost. Clip your tether before crossing the bridge."
+ },
+ {
+  "id": "land-rm21",
+  "key": "RM21",
+  "realm": "jadegate",
+  "arrival": true,
+  "home": {
+   "vi": "Nguyệt Kính Hồ",
+   "en": "Moonmirror Lake"
+  },
+  "vi": "Đã đến Nguyệt Kính Hồ. Mời chư vị theo đèn ngọc xuống thủy đình.",
+  "en": "Welcome to Moonmirror Lake. Follow the jade lanterns to the lakeside pavilion."
+ },
+ {
+  "id": "land-rm22",
+  "key": "RM22",
+  "realm": "jadegate",
+  "arrival": true,
+  "home": {
+   "vi": "Hỏa Liên Đài",
+   "en": "Ember Lotus Altar"
+  },
+  "vi": "Đã đến Hỏa Liên Đài. Xin thu pháp bảo và bước lên đài sen.",
+  "en": "Welcome to Ember Lotus Altar. Gather your talismans and step onto the lotus dais."
+ },
+ {
+  "id": "land-rm23",
+  "key": "RM23",
+  "realm": "cranehaven",
+  "arrival": true,
+  "home": {
+   "vi": "Trúc Ảnh Thiền Lâm",
+   "en": "Bamboo Shadow Monastery"
+  },
+  "vi": "Đã đến Trúc Ảnh Thiền Lâm. Chư vị nghe tiếng chuông thì qua cầu trúc.",
+  "en": "Welcome to Bamboo Shadow Monastery. Cross the bamboo bridge when the temple bell rings."
+ },
+ {
+  "id": "land-rm24",
+  "key": "RM24",
+  "realm": "swordpeak",
+  "arrival": true,
+  "home": {
+   "vi": "Lôi Minh Kiếm Đài",
+   "en": "Thunderblade Altar"
+  },
+  "vi": "Đã đến Lôi Minh Kiếm Đài. Mời kiếm hữu thu kiếm trước thềm đá.",
+  "en": "Welcome to Thunderblade Altar. Sword companions, sheathe your blades at the stone steps."
+ },
+ {
+  "id": "land-rm25",
+  "key": "RM25",
+  "realm": "swordpeak",
+  "arrival": true,
+  "home": {
+   "vi": "Hồng Phong Kiếm Cốc",
+   "en": "Red Maple Sword Vale"
+  },
+  "vi": "Đã đến Hồng Phong Kiếm Cốc. Mời chư vị qua kiếm kiều ngắm rừng phong.",
+  "en": "Welcome to Red Maple Sword Vale. Cross the sword bridge to see the red maples."
+ },
+ {
+  "id": "land-rm26",
+  "key": "RM26",
+  "realm": "swordpeak",
+  "arrival": true,
+  "home": {
+   "vi": "Hàn Ngọc Kiếm Cung",
+   "en": "Frostjade Sword Palace"
+  },
+  "vi": "Đã đến Hàn Ngọc Kiếm Cung. Xin đặt chân vào vòng ngọc trước cung môn.",
+  "en": "Welcome to Frostjade Sword Palace. Step into the jade circle before the palace gate."
+ },
+ {
+  "id": "land-rm27",
+  "key": "RM27",
+  "realm": "cloudsea",
+  "arrival": true,
+  "home": {
+   "vi": "Thác Vân Ẩn",
+   "en": "Cloudveil Falls"
+  },
+  "vi": "Đã đến Thác Vân Ẩn. Mời chư vị vén màn mây vào đảo.",
+  "en": "Welcome to Cloudveil Falls. Pass through the cloud curtain to reach the island."
+ },
+ {
+  "id": "land-rm28",
+  "key": "RM28",
+  "realm": "cloudsea",
+  "arrival": true,
+  "home": {
+   "vi": "Kim Hà Thiên Giai",
+   "en": "Golden Dawn Terraces"
+  },
+  "vi": "Đã đến Kim Hà Thiên Giai. Mời đạo hữu theo bậc vàng lên tầng mây.",
+  "en": "Welcome to Golden Dawn Terraces. Follow the golden steps into the clouds."
+ },
+ {
+  "id": "land-rm29",
+  "key": "RM29",
+  "realm": "jadegate",
+  "arrival": true,
+  "home": {
+   "vi": "Tinh Đồ Thiên Môn",
+   "en": "Star Atlas Gate"
+  },
+  "vi": "Đã đến Tinh Đồ Thiên Môn. Xin chư vị bước theo những vì sao đang sáng.",
+  "en": "Welcome to Star Atlas Gate. Walk along the stars that have begun to glow."
+ },
+ {
+  "id": "land-rm30",
+  "key": "RM30",
+  "realm": "cranehaven",
+  "arrival": true,
+  "home": {
+   "vi": "Đào Nguyên Hạc Viên",
+   "en": "Peach Blossom Crane Garden"
+  },
+  "vi": "Đã đến Đào Nguyên Hạc Viên. Hạc tiên đã về vườn, mời chư vị ngắm hoa.",
+  "en": "Welcome to Peach Blossom Crane Garden. The cranes have returned. Enjoy the peach blossoms."
+ },
+ {
+  "id": "land-rm31",
+  "key": "RM31",
+  "realm": "cloudsea",
+  "arrival": true,
+  "home": {
+   "vi": "Long Châu Động",
+   "en": "Dragon Pearl Grotto"
+  },
+  "vi": "Đã đến Long Châu Động. Mời chư vị lần theo ánh châu vào động.",
+  "en": "Welcome to Dragon Pearl Grotto. Follow the glow of the pearls into the grotto."
+ },
+ {
+  "id": "land-rm32",
+  "key": "RM32",
+  "realm": "cranehaven",
+  "arrival": true,
+  "home": {
+   "vi": "Huyền Quy Tiên Đảo",
+   "en": "Celestial Tortoise Isle"
+  },
+  "vi": "Đã đến Huyền Quy Tiên Đảo. Linh quy đã dừng bước, mời chư vị lên đảo.",
+  "en": "Welcome to Celestial Tortoise Isle. The great tortoise has stopped. Step onto the island."
+ },
+ {
+  "id": "r-duo-0",
+  "realm": "duo",
+  "key": "welcome",
+  "vi": "Xin chú ý. Chuyến {flight} đi {city} đang đón khách tại cửa {gate}.",
+  "en": "May I have your attention. Flight {flight} to {city} is boarding at gate {gate}."
+ },
+ {
+  "id": "r-duo-1",
+  "realm": "duo",
+  "key": "last",
+  "vi": "Thông báo cuối. Mời hành khách đi {city} đến cửa {gate}.",
+  "en": "Final call for {city}. Please proceed to gate {gate}."
+ },
+ {
+  "id": "r-duo-2",
+  "realm": "duo",
+  "key": "depart",
+  "vi": "Hai quầy đã hoàn tất thủ tục. Mời quý khách theo lối ra máy bay.",
+  "en": "Check-in is complete. Please follow the marked path to your aircraft."
+ },
+ {
+  "id": "r-duo-3",
+  "realm": "duo",
+  "key": "takeoff",
+  "vi": "Máy bay đã được phép cất cánh. Xin quý khách thắt dây an toàn.",
+  "en": "We are cleared for takeoff. Please fasten your seat belts."
+ },
+ {
+  "id": "r-duo-4",
+  "realm": "duo",
+  "key": "cruise",
+  "vi": "Chúc quý khách có một chuyến bay êm đẹp.",
+  "en": "We wish you a pleasant flight."
+ },
+ {
+  "id": "r-duo-5",
+  "realm": "duo",
+  "key": "economy",
+  "vi": "Mời quý khách tiếp theo!",
+  "en": "Next, please!"
+ },
+ {
+  "id": "r-duo-6",
+  "realm": "duo",
+  "key": "business",
+  "vi": "Vé ưu tiên đã sẵn sàng.",
+  "en": "Your priority boarding pass is ready."
+ },
+ {
+  "id": "land-tpe",
+  "key": "TPE",
+  "arrival": true,
+  "en": "Welcome to Taipei. We have landed. Please take your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Đài Bắc. Máy bay đã hạ cánh. Xin mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-jfk",
+  "key": "JFK",
+  "arrival": true,
+  "en": "Welcome to New York. We have landed. Please take your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến New York. Máy bay đã hạ cánh. Xin mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-hkg",
+  "key": "HKG",
+  "arrival": true,
+  "en": "Welcome to Hong Kong. We have landed. Please take your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Hồng Kông. Máy bay đã hạ cánh. Xin mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "land-cun",
+  "key": "CUN",
+  "arrival": true,
+  "en": "Welcome to Cancún. We have landed. Please take your belongings as you leave the aircraft.",
+  "vi": "Chào mừng quý khách đến Cancún. Máy bay đã hạ cánh. Xin mời quý khách mang theo hành lý và xuống máy bay.",
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "r-duo-7",
+  "realm": "duo",
+  "key": "economy",
+  "vi": "Cho tôi xem vé của quý khách nhé.",
+  "en": "Your ticket, please."
+ },
+ {
+  "id": "r-duo-8",
+  "realm": "duo",
+  "key": "economy",
+  "vi": "Cảm ơn quý khách. Chúc quý khách một chuyến bay vui vẻ!",
+  "en": "Thank you. Welcome aboard!"
+ }
+,
+{"id": "r-duo-91", "realm": "duo", "key": "advisory", "liveSpeech": true, "vi": "Xin chú ý. Quý khách đi {city} vui lòng kiểm tra số cửa trên bảng khởi hành.", "en": "Attention please. Guests travelling to {city}, please check the gate on the departure board."},
+{"id": "r-duo-92", "realm": "duo", "key": "advisory", "liveSpeech": true, "vi": "Chuyến {flight} vẫn đang đón khách. Xin chuẩn bị vé để nhân viên hỗ trợ.", "en": "Flight {flight} is still boarding. Please have your pass ready for our crew."}
+]
